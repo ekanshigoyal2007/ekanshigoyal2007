@@ -263,6 +263,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://codepen.io/ekanshigoyal2007">CODEPEN ↗</a> &nbsp;·&nbsp;
 <a href="https://www.codewars.com/users/ekanshigoyal2007">CODEWARS ↗</a> &nbsp;·&nbsp;
 <a href="https://hub.docker.com/u/ekanshigoyal">DOCKER HUB ↗</a> &nbsp;·&nbsp;
+<a href="https://skillsprofile.skillbuilder.aws/user/EkanshiGoyal">AWS SKILLS PROFILE ↗</a> &nbsp;·&nbsp;
 <a href="https://takeuforward.org/">TAKEUFORWARD ↗</a> &nbsp;·&nbsp;
 <a href="https://github.com/ekanshigoyal2007">GITHUB ↗</a>
 
@@ -288,6 +289,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://codepen.io/ekanshigoyal2007"><img src="https://img.shields.io/badge/CodePen-Frontend%20Experiments-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="View CodePen profile"/></a>
 <a href="https://www.codewars.com/users/ekanshigoyal2007"><img src="https://img.shields.io/badge/Codewars-Coding%20Challenges-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="View Codewars profile"/></a>
 <a href="https://hub.docker.com/u/ekanshigoyal"><img src="https://img.shields.io/badge/Docker%20Hub-Container%20Profile-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="View Docker Hub profile"/></a>
+<a href="https://skillsprofile.skillbuilder.aws/user/EkanshiGoyal"><img src="https://img.shields.io/badge/AWS%20Skill%20Builder-Learning%20Profile-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="View AWS Skills Profile"/></a>
 <a href="https://takeuforward.org/"><img src="https://img.shields.io/badge/TakeUForward-Striver%20DSA%20Learning-151515?style=for-the-badge" alt="TakeUForward DSA learning"/></a>
 
 <sub>TakeUForward referral code: <strong>EKANSHI_GOYAL</strong></sub>

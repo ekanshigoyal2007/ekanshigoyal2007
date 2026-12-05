@@ -27,10 +27,52 @@ I'm particularly interested in **software engineering, backend development, Agen
 
 ## 02 / EXPERIENCE
 
-| ROLE | ORGANIZATION | WORK |
-|:--|:--|:--|
-| **Frontend Developer Intern** · Remote · Apr 2025 – Present | **PunchX** | Frontend development and UI implementation |
-| **Frontend Developer Intern** · Remote · Oct 2026 – Present | **Naplid.AI** | Contributing to frontend development initiatives |
+### FRONTEND DEVELOPER INTERN — PUNCHX
+**Remote · Dec 2025 – Present**
+
+Contributing to the frontend of a home-services discovery and booking platform.
+
+- Develop and refine customer-facing UI components using **React.js and TypeScript**.
+- Worked on the Citizen Home Catalog, including hero sections, page layouts, animations, and visual styling.
+- Improved UI/UX consistency across service discovery, professional listings, and booking flows.
+- Reviewed frontend validation issues and TypeScript errors as part of ongoing code-quality improvements.
+
+**Tech:** React.js · TypeScript · Tailwind CSS · GitHub
+
+### FRONTEND DEVELOPER INTERN — NAPLID.AI
+**Remote · Oct 2026 – Present**
+
+Contributing to frontend development initiatives.
+
+### AI CONTENT REVIEW INTERN — MIRAQUILL (FORMERLY MIRAKEE)
+**Remote · Dec 2026 – Present**
+
+- Review AI-generated educational lessons for quality and clarity.
+- Work with Claude and Claude Code to refine learning materials.
+- Provide structured feedback and suggestions for content improvement.
+- Explore practical AI-assisted content creation workflows.
+
+### PRODUCT MANAGEMENT INTERN — CONVITRUST
+**Remote · Oct 2026 – Present**
+
+Exploring product strategy and user-centred product development.
+
+- Explore product discovery, research, and feature planning.
+- Analyse user needs and identify opportunities for product improvement.
+- Contribute to product documentation, feature ideas, and requirements definition.
+- Explore onboarding and navigation improvements, career-insight concepts, and a character-led brand experience.
+
+### COMMUNITY & STUDENT ENGAGEMENT
+
+**Internshala Student Partner** · Remote · Dec 2026 – Present
+
+Selected to represent student-focused initiatives and help students discover internship and online-learning opportunities.
+
+**Gyan Setu — Content Specialist** · Freelance · Jun 2026 – Nov 2026
+
+Created and curated community updates, including hackathons, internships, competitions, and learning opportunities.
+
+---
 
 ## 03 / TECH STACK
 

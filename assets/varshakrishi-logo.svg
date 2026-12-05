@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="119" viewBox="0 0 143 119" role="img" aria-labelledby="title desc">
+<title id="title">VarshaKrishi logo</title>
+<desc id="desc">A navy geometric V mark, a gold rising diagonal, a wheat stalk, and a gold curved ground line, recreated from the supplied VarshaKrishi logo.</desc>
+<g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 8 L63 91 L119 9" stroke="#123B58" stroke-width="7.5"/>
+  <path d="M35 8 L76 69" stroke="#123B58" stroke-width="7.5"/>
+  <path d="M64 8 L91 49" stroke="#123B58" stroke-width="7.5"/>
+  <path d="M81 91 L123 8" stroke="#C99A18" stroke-width="7.5"/>
+  <path d="M96 91 L123 63 L139 91" stroke="#C99A18" stroke-width="7.5"/>
+  <path d="M3 103 Q63 84 140 96" stroke="#C99A18" stroke-width="6" stroke-linecap="round"/>
+  <path d="M127 49 L127 113" stroke="#C99A18" stroke-width="5"/>
+</g>
+<g fill="#C99A18">
+  <path d="M126 52 C115 47 112 39 115 31 C123 35 128 42 126 52Z"/>
+  <path d="M128 52 C139 47 142 39 139 31 C131 35 126 42 128 52Z"/>
+  <path d="M126 67 C115 62 112 54 115 46 C123 50 128 57 126 67Z"/>
+  <path d="M128 67 C139 62 142 54 139 46 C131 50 126 57 128 67Z"/>
+  <path d="M126 81 C116 77 113 70 116 62 C123 65 128 72 126 81Z"/>
+  <path d="M128 81 C138 77 141 70 138 62 C131 65 126 72 128 81Z"/>
+  <path d="M127 29 C119 24 120 16 127 10 C134 16 135 24 127 29Z"/>
+</g>
+</svg>

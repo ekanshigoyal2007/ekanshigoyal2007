@@ -179,7 +179,33 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <sub>Currently strengthening my foundations in C and Java.</sub>
 
-<h2>05 / MISSION TELEMETRY <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
+<h2>05 / CERTIFICATIONS & TECHNICAL ACHIEVEMENTS <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/galaxy-accent.svg" alt="Small spiral galaxy"/></h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/learning-credentials.svg" width="100%" alt="AI learning credentials from Anthropic Claude Academy and OpenAI Academy, plus technical internship selection and competition milestones"/>
+
+</div>
+
+**Featured learning credentials:** 6 Claude Academy badges · OpenAI AI Foundations · Claude AI Quiz Challenge achievement.
+
+**Technical opportunities:** 9 Internshala internship selections across software development, frontend, Python, Java, AI and data analytics.
+
+**Competition milestones:** SETU 2026 Round 1 qualification · FutureStack Round 1 completion · CodeAxis Round 1 completion.
+
+<sub>
+<strong>VERIFY BADGES:</strong>
+<a href="https://academy.claude.com/verify/633d603ee1d2dfed0ff5ec23859403f3">Claude Code in Action</a> ·
+<a href="https://academy.claude.com/verify/73bc73cefe17bc75462d0a85e0b9e58e">Claude Platform 101</a> ·
+<a href="https://academy.claude.com/verify/ed9b499c5b739a917174e3d8509a0977">Claude Tag</a> ·
+<a href="https://academy.claude.com/verify/47731c9d4cc7ac4e6b376b200cd343d6">Claude Cowork</a> ·
+<a href="https://academy.claude.com/verify/7ebf64d0feedd763eff1f4f04ba9b098">Claude Code 101</a> ·
+<a href="https://academy.claude.com/verify/a89f84b4c331105fa5d8be050b75a77e">Claude 101</a>
+</sub>
+
+[OPEN THE FULL CREDENTIAL ARCHIVE ↗](CREDENTIALS.md)
+
+<h2>06 / MISSION TELEMETRY <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 
 <div align="center">
 
@@ -189,7 +215,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 </div>
 
-<h2>06 / COMPANIES I'D LOVE TO WORK WITH <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
+<h2>07 / COMPANIES I'D LOVE TO WORK WITH <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 
 <div align="center">
 
@@ -197,7 +223,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 </div>
 
-<h2>07 / CONNECT <img align="right" width="56" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/star-cluster.svg" alt="Distant star cluster"/></h2>
+<h2>08 / CONNECT <img align="right" width="56" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/star-cluster.svg" alt="Distant star cluster"/></h2>
 
 I’m interested in **software engineering, AI-integrated applications, backend/frontend development, and meaningful technical collaboration**.
 

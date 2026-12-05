@@ -72,7 +72,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>DEC 2025<br/>— PRESENT</sub></td>
 <td align="center"><sub>◉<br/>│</sub></td>
-<td><strong>FRONTEND DEVELOPER</strong> · PUNCHX<br/><sub>ENGINEERING · INTERNSHIP · REMOTE</sub><br/>React.js & TypeScript · Citizen Home Catalog · Service discovery · Professional listings · Booking flows · Tailwind CSS</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/punchx-logo.svg" width="30" height="30" align="absmiddle" alt="PunchX logo"/> &nbsp; <strong>FRONTEND DEVELOPER</strong> · PUNCHX<br/><sub>ENGINEERING · INTERNSHIP · REMOTE</sub><br/>React.js & TypeScript · Citizen Home Catalog · Service discovery · Professional listings · Booking flows · Tailwind CSS</td>
 </tr>
 <tr>
 <td align="right"><sub>JAN 2026<br/>— NOV 2026</sub></td>

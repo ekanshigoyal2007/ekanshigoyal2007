@@ -122,7 +122,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>
 <td align="center"><sub>◉<br/>│</sub></td>
-<td><strong>INTERNSHALA STUDENT PARTNER</strong> · INTERNSHALA<br/><sub>STUDENT PROGRAMME · REMOTE</sub><br/>Internship and learning opportunity discovery · Student engagement · Career resource awareness</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/internshala-logo.svg" width="30" height="30" align="absmiddle" alt="Internshala logo"/> &nbsp; <strong>INTERNSHALA STUDENT PARTNER</strong> · INTERNSHALA<br/><sub>STUDENT PROGRAMME · REMOTE</sub><br/>Internship and learning opportunity discovery · Student engagement · Career resource awareness</td>
 </tr>
 <tr>
 <td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>

@@ -259,6 +259,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://www.npmjs.com/~ekanshigoyal">NPM ↗</a> &nbsp;·&nbsp;
 <a href="https://learn.microsoft.com/en-us/users/ekanshigoyal-5082">MICROSOFT LEARN ↗</a> &nbsp;·&nbsp;
 <a href="https://pypi.org/user/ekanshigoyal_rockstar/">PYPI ↗</a> &nbsp;·&nbsp;
+<a href="https://gitlab.com/ekanshigoyal2007">GITLAB ↗</a> &nbsp;·&nbsp;
 <a href="https://takeuforward.org/">TAKEUFORWARD ↗</a> &nbsp;·&nbsp;
 <a href="https://github.com/ekanshigoyal2007">GITHUB ↗</a>
 
@@ -280,6 +281,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://www.npmjs.com/~ekanshigoyal"><img src="https://img.shields.io/badge/npm-Package%20Profile-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="View npm profile"/></a>
 <a href="https://learn.microsoft.com/en-us/users/ekanshigoyal-5082"><img src="https://img.shields.io/badge/Microsoft%20Learn-Learning%20Profile-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white" alt="View Microsoft Learn profile"/></a>
 <a href="https://pypi.org/user/ekanshigoyal_rockstar/"><img src="https://img.shields.io/badge/PyPI-Python%20Packages-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="View PyPI profile"/></a>
+<a href="https://gitlab.com/ekanshigoyal2007"><img src="https://img.shields.io/badge/GitLab-Developer%20Profile-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="View GitLab profile"/></a>
 <a href="https://takeuforward.org/"><img src="https://img.shields.io/badge/TakeUForward-Striver%20DSA%20Learning-151515?style=for-the-badge" alt="TakeUForward DSA learning"/></a>
 
 <sub>TakeUForward referral code: <strong>EKANSHI_GOYAL</strong></sub>

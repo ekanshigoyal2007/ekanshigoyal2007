@@ -97,7 +97,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>OCT 2026<br/>— PRESENT</sub></td>
 <td align="center"><sub>◉<br/>│</sub></td>
-<td><strong>PRODUCT MANAGEMENT INTERN</strong> · CONVITRUST<br/><sub>PRODUCT · INTERNSHIP · REMOTE</sub><br/>Product discovery · User needs · Feature planning · Requirements · Onboarding & navigation concepts · Brand experience</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/convitrust-logo.svg" width="30" height="30" align="absmiddle" alt="ConviTrust logo"/> &nbsp; <strong>PRODUCT MANAGEMENT INTERN</strong> · CONVITRUST<br/><sub>PRODUCT · INTERNSHIP · REMOTE</sub><br/>Product discovery · User needs · Feature planning · Requirements · Onboarding & navigation concepts · Brand experience</td>
 </tr>
 <tr>
 <td align="right"><sub>NOV 2026<br/>— 1 MONTH</sub></td>

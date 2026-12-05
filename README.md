@@ -27,50 +27,80 @@ I'm particularly interested in **software engineering, backend development, Agen
 
 ## 02 / EXPERIENCE
 
-### FRONTEND DEVELOPER INTERN — PUNCHX
-**Remote · Dec 2025 – Present**
+### ENGINEERING & AI
+
+**Frontend Developer Intern — PunchX**  
+*Remote · Dec 2025 – Present*
 
 Contributing to the frontend of a home-services discovery and booking platform.
 
 - Develop and refine customer-facing UI components using **React.js and TypeScript**.
-- Worked on the Citizen Home Catalog, including hero sections, page layouts, animations, and visual styling.
-- Improved UI/UX consistency across service discovery, professional listings, and booking flows.
-- Reviewed frontend validation issues and TypeScript errors as part of ongoing code-quality improvements.
+- Worked on the Citizen Home Catalog: hero sections, layouts, animations, and visual styling.
+- Contributed to UI/UX consistency across service discovery, professional listings, and booking flows.
+- Reviewed frontend validation issues and TypeScript errors as part of code-quality improvements.
 
 **Tech:** React.js · TypeScript · Tailwind CSS · GitHub
 
-### FRONTEND DEVELOPER INTERN — NAPLID.AI
-**Remote · Oct 2026 – Present**
+**Frontend Developer Intern — Naplid.AI**  
+*Remote · Oct 2026 – Present*
 
 Contributing to frontend development initiatives.
 
-### AI CONTENT REVIEW INTERN — MIRAQUILL (FORMERLY MIRAKEE)
-**Remote · Dec 2026 – Present**
+**Frontend Developer Apprentice — Naplid.AI**  
+*Remote · Nov 2025 – Jul 2026*
+
+- Developed and refined user-facing web interfaces with a focus on usability and responsive design.
+- Translated design concepts into functional web components using HTML, CSS, and JavaScript.
+- Worked on layout structure, UI consistency, debugging, and interface enhancements.
+
+**AI Content Review Intern — Miraquill (formerly Mirakee)**  
+*Remote · Dec 2026 – Present*
 
 - Review AI-generated educational lessons for quality and clarity.
-- Work with Claude and Claude Code to refine learning materials.
+- Use Claude and Claude Code to refine learning materials.
 - Provide structured feedback and suggestions for content improvement.
-- Explore practical AI-assisted content creation workflows.
 
-### PRODUCT MANAGEMENT INTERN — CONVITRUST
-**Remote · Oct 2026 – Present**
+### PRODUCT & STARTUP EXPERIENCE
 
-Exploring product strategy and user-centred product development.
+**Product Management Intern — ConviTrust**  
+*Remote · Oct 2026 – Present*
 
 - Explore product discovery, research, and feature planning.
 - Analyse user needs and identify opportunities for product improvement.
 - Contribute to product documentation, feature ideas, and requirements definition.
-- Explore onboarding and navigation improvements, career-insight concepts, and a character-led brand experience.
+- Explore onboarding, navigation, career insights, and a character-led brand experience.
+
+**Founder's Office Intern — VarshaKrishi**  
+*Remote · Apr 2026 – Nov 2026*
+
+Supported founder-led initiatives around partnerships with Krishi Vigyan Kendras (KVKs), Farmer Producer Organizations (FPOs), and NGOs to expand access to satellite-based crop advisory solutions for smallholder farmers.
+
+**Co-Founder — Soraivy**  
+*Remote · Feb 2026 – Nov 2026*
+
+Contributed to early-stage venture development through strategic planning, ideation, positioning, and collaborative execution.
+
+**Co-Founder — Refpo**  
+*Remote · Jan 2026 – Nov 2026*
+
+Contributed to early-stage planning, opportunity exploration, team collaboration, and the development of actionable business initiatives.
 
 ### COMMUNITY & STUDENT ENGAGEMENT
 
-**Internshala Student Partner** · Remote · Dec 2026 – Present
+**Internshala Student Partner**  
+*Remote · Dec 2026 – Present*
 
-Selected to represent student-focused initiatives and help students discover internship and online-learning opportunities.
+Selected for the Internshala Student Partner programme, helping students discover internship and online-learning opportunities.
 
-**Gyan Setu — Content Specialist** · Freelance · Jun 2026 – Nov 2026
+**Quiz Coordinator — OptSkill.community**  
+*Remote · Nov 2026 – Present*
 
-Created and curated community updates, including hackathons, internships, competitions, and learning opportunities.
+Support quiz-based learning activities, participant engagement, and community-driven knowledge sharing.
+
+**Content Specialist — Gyan Setu**  
+*Freelance · Jun 2026 – Nov 2026*
+
+Created and curated student-community updates, including hackathons, internships, competitions, and learning opportunities.
 
 ---
 

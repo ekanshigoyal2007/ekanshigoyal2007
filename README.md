@@ -193,7 +193,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <div align="center">
 
-<img src="assets/companies-network.svg" width="100%" alt="Curated company logos across AI, global technology, developer tools and India's technology ecosystem"/>
+<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/companies-network.svg" width="100%" alt="Curated company logos across AI, global technology, developer tools and India's technology ecosystem"/>
 
 </div>
 

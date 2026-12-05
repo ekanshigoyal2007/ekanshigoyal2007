@@ -59,37 +59,81 @@ Developing responsive interfaces and improving user flows.
 </tr>
 </table>
 
-## 02 / SELECTED EXPERIENCE
+## 02 / EXPERIENCE TIMELINE
 
-**Frontend Developer Intern — PunchX**  
-*Remote · Dec 2025 – Present*
+<sub>CAREER LOG · NOV 2025 — PRESENT · 13 ROLES ACROSS ENGINEERING, AI, PRODUCT, STARTUPS & COMMUNITY</sub>
 
-Contribute to the frontend of a home-services discovery and booking platform. Work includes React.js and TypeScript UI components, the Citizen Home Catalog, service discovery layouts, professional listings, booking flows, and interface quality improvements.
+<table>
+<tr>
+<td align="right" width="118"><sub>NOV 2025<br/>— JUL 2026</sub></td>
+<td align="center" width="34"><sub>●<br/>│</sub></td>
+<td><strong>FRONTEND DEVELOPER APPRENTICE</strong> · NAPLID.AI<br/><sub>ENGINEERING · APPRENTICESHIP · REMOTE</sub><br/>HTML, CSS & JavaScript · Responsive interfaces · UI consistency · Debugging</td>
+</tr>
+<tr>
+<td align="right"><sub>DEC 2025<br/>— PRESENT</sub></td>
+<td align="center"><sub>◉<br/>│</sub></td>
+<td><strong>FRONTEND DEVELOPER</strong> · PUNCHX<br/><sub>ENGINEERING · INTERNSHIP · REMOTE</sub><br/>React.js & TypeScript · Citizen Home Catalog · Service discovery · Professional listings · Booking flows · Tailwind CSS</td>
+</tr>
+<tr>
+<td align="right"><sub>JAN 2026<br/>— NOV 2026</sub></td>
+<td align="center"><sub>●<br/>│</sub></td>
+<td><strong>CO-FOUNDER</strong> · REFPO<br/><sub>STARTUP · FREELANCE · REMOTE</sub><br/>Early-stage planning · Product and business strategy · Opportunity exploration · Team coordination</td>
+</tr>
+<tr>
+<td align="right"><sub>FEB 2026<br/>— NOV 2026</sub></td>
+<td align="center"><sub>●<br/>│</sub></td>
+<td><strong>CO-FOUNDER</strong> · SORAIVY<br/><sub>STARTUP · REMOTE</sub><br/>Venture ideation · Strategic planning · Positioning · Early-stage development</td>
+</tr>
+<tr>
+<td align="right"><sub>APR 2026<br/>— NOV 2026</sub></td>
+<td align="center"><sub>●<br/>│</sub></td>
+<td><strong>FOUNDER’S OFFICE INTERN</strong> · VARSHAKRISHI<br/><sub>AGRITECH · INTERNSHIP · REMOTE</sub><br/>Partnership coordination with KVKs, FPOs & NGOs · Satellite-based crop advisory initiatives</td>
+</tr>
+<tr>
+<td align="right"><sub>JUN 2026<br/>— NOV 2026</sub></td>
+<td align="center"><sub>●<br/>│</sub></td>
+<td><strong>CONTENT SPECIALIST</strong> · GYAN SETU<br/><sub>COMMUNITY · FREELANCE · REMOTE</sub><br/>Student opportunity updates · Hackathons · Internships · Competitions · Learning resources</td>
+</tr>
+<tr>
+<td align="right"><sub>OCT 2026<br/>— PRESENT</sub></td>
+<td align="center"><sub>◉<br/>│</sub></td>
+<td><strong>PRODUCT MANAGEMENT INTERN</strong> · CONVITRUST<br/><sub>PRODUCT · INTERNSHIP · REMOTE</sub><br/>Product discovery · User needs · Feature planning · Requirements · Onboarding & navigation concepts · Brand experience</td>
+</tr>
+<tr>
+<td align="right"><sub>NOV 2026<br/>— 1 MONTH</sub></td>
+<td align="center"><sub>●<br/>│</sub></td>
+<td><strong>SECRETARY</strong> · NEXUSLINK<br/><sub>LEADERSHIP · REMOTE</sub><br/>Team coordination · Meeting schedules · Documentation · Internal communication · Follow-ups</td>
+</tr>
+<tr>
+<td align="right"><sub>NOV 2026<br/>— PRESENT</sub></td>
+<td align="center"><sub>◉<br/>│</sub></td>
+<td><strong>QUIZ COORDINATOR</strong> · OPTSKILL.COMMUNITY<br/><sub>LEARNING COMMUNITY · REMOTE</sub><br/>Quiz activities · Participant engagement · Interactive and collaborative learning</td>
+</tr>
+<tr>
+<td align="right"><sub>NOV 2026<br/>— PRESENT</sub></td>
+<td align="center"><sub>◉<br/>│</sub></td>
+<td><strong>HEAD OF MARKETING</strong> · OPTQVO<br/><sub>MARKETING · FULL-TIME · REMOTE</sub><br/>Brand positioning · Campaign planning · Audience research · Growth initiatives</td>
+</tr>
+<tr>
+<td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>
+<td align="center"><sub>◉<br/>│</sub></td>
+<td><strong>AI CONTENT REVIEW INTERN</strong> · MIRAQUILL (FORMERLY MIRAKEE)<br/><sub>AI & EDUCATION · INTERNSHIP · REMOTE</sub><br/>AI-generated lesson review · Clarity checks · Structured feedback · Claude & Claude Code workflows</td>
+</tr>
+<tr>
+<td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>
+<td align="center"><sub>◉<br/>│</sub></td>
+<td><strong>INTERNShALA STUDENT PARTNER</strong> · INTERNSHALA<br/><sub>STUDENT PROGRAMME · REMOTE</sub><br/>Internship and learning opportunity discovery · Student engagement · Career resource awareness</td>
+</tr>
+<tr>
+<td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>
+<td align="center"><sub>◉</sub></td>
+<td><strong>LINKEDIN MARKETING INTERN</strong> · HORTIZI SOLUTIONS<br/><sub>MARKETING · INTERNSHIP · REMOTE</sub></td>
+</tr>
+</table>
 
-<sub>React.js · TypeScript · Tailwind CSS</sub>
+<sub>◉ CURRENT &nbsp;&nbsp; ● COMPLETED · Role details condensed from the experience entries on LinkedIn.</sub>
 
-**Frontend Developer — Naplid.AI**  
-*Remote · Oct 2026 – Present*
-
-Contributing to frontend development initiatives.
-
-**Frontend Developer Apprentice — Naplid.AI**  
-*Remote · Nov 2025 – Jul 2026*
-
-Built and refined web interfaces using HTML, CSS, and JavaScript, with attention to responsive layouts, usability, and UI consistency.
-
-**Product Management Intern — ConviTrust**  
-*Remote · Oct 2026 – Present*
-
-Explore product discovery, user needs, feature planning, requirements, and product documentation for an early-stage product.
-
-**AI Content Review Intern — Miraquill**  
-*Remote · Dec 2026 – Present*
-
-Review AI-generated educational lessons and use Claude and Claude Code to refine learning materials and provide structured feedback.
-
-<sub>Additional experience: Founder’s Office Intern — VarshaKrishi · Co-Founder — Soraivy and Refpo · Internshala Student Partner · Quiz Coordinator — OptSkill.community · Content Specialist — Gyan Setu. More context on <a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LinkedIn</a>.</sub>
-
+---
 ## 03 / FEATURED BUILDS
 
 <div align="center">

@@ -4,8 +4,6 @@
 
 # 𝐄𝐊𝐀𝐍𝐒𝐇𝐈 𝐆𝐎𝐘𝐀𝐋
 
-<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/cosmic-divider.svg" width="100%" alt="Subtle starfield with miniature spiral galaxies"/>
-
 ### MULTI-DISCIPLINARY TECH BUILDER
 
 **SOFTWARE ENGINEERING · AI INTEGRATION · PRODUCT-MINDED DEVELOPMENT**

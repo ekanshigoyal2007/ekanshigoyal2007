@@ -12,7 +12,7 @@
 
 *Exploring the unbuilt.*
 
-[GitHub](https://github.com/ekanshigoyal2007) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ekanshi-goyal-3a4881426/)
+[GitHub](https://github.com/ekanshigoyal2007) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ekanshi-goyal-3a4881426/) &nbsp;·&nbsp; [Email](mailto:ekanshigoyal2007@gmail.com)
 
 </div>
 
@@ -80,11 +80,32 @@ A personal bio-card experience built with core web technologies, bringing profil
 - Strengthening software engineering and programming fundamentals.
 - Learning by experimenting, documenting, and iterating.
 
-## 06 / TRANSMISSION CHANNEL
+## 06 / GITHUB TELEMETRY
+
+<div align="center">
+
+<a href="https://github.com/ekanshigoyal2007">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ekanshigoyal2007&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050711&title_color=75D9F2&icon_color=75D9F2&text_color=F2F4FF&custom_title=MISSION%20TELEMETRY" alt="Ekanshi's GitHub statistics"/>
+</a>
+<a href="https://github.com/ekanshigoyal2007">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekanshigoyal2007&layout=compact&langs_count=6&hide_border=true&bg_color=050711&title_color=75D9F2&text_color=F2F4FF&custom_title=CODE%20FOOTPRINT" alt="Most used languages in Ekanshi's public repositories"/>
+</a>
+
+<br/>
+
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=ekanshigoyal2007&theme=github-dark-blue&hide_border=true&background=050711&ring=75D9F2&fire=75D9F2&currStreakLabel=75D9F2&sideLabels=9FB3D9&currStreakNum=F2F4FF&sideNums=F2F4FF&dates=8293B6" alt="Ekanshi's GitHub contribution streak"/>
+</a>
+
+</div>
+
+<sub>Stats are generated from public GitHub activity and may be cached by the card providers. Language share reflects code volume in public repositories, not a measure of proficiency.</sub>
+
+## 07 / TRANSMISSION CHANNEL
 
 Have an interesting engineering idea or want to build something meaningful together?
 
-[CONNECT ON LINKEDIN](https://www.linkedin.com/in/ekanshi-goyal-3a4881426/) &nbsp;·&nbsp; [FIND ME ON GITHUB](https://github.com/ekanshigoyal2007)
+[CONNECT ON LINKEDIN](https://www.linkedin.com/in/ekanshi-goyal-3a4881426/) &nbsp;·&nbsp; [EMAIL ME](mailto:ekanshigoyal2007@gmail.com) &nbsp;·&nbsp; [FIND ME ON GITHUB](https://github.com/ekanshigoyal2007)
 
 ---
 

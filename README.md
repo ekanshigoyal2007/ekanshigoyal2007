@@ -193,35 +193,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <div align="center">
 
-<sub>GLOBAL TECHNOLOGY · AI · CLOUD · DEVELOPER ECOSYSTEM</sub>
-
-<img src="https://cdn.simpleicons.org/google" height="30" alt="Google" title="Google"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/microsoft" height="30" alt="Microsoft" title="Microsoft"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/openai/FFFFFF" height="30" alt="OpenAI" title="OpenAI"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/nvidia" height="30" alt="NVIDIA" title="NVIDIA"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/anthropic" height="30" alt="Anthropic" title="Anthropic"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/amazon" height="30" alt="Amazon" title="Amazon"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/meta" height="30" alt="Meta" title="Meta"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/apple/FFFFFF" height="30" alt="Apple" title="Apple"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/adobe" height="30" alt="Adobe" title="Adobe"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/github/FFFFFF" height="30" alt="GitHub" title="GitHub"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/huggingface" height="30" alt="Hugging Face" title="Hugging Face"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/atlassian" height="30" alt="Atlassian" title="Atlassian"/>
-
-<br/><br/>
-
-<sub>INDIA TECHNOLOGY ECOSYSTEM</sub>
-
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/zoho" height="30" alt="Zoho" title="Zoho"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/razorpay" height="30" alt="Razorpay" title="Razorpay"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/postman" height="30" alt="Postman" title="Postman"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/freshworks" height="30" alt="Freshworks" title="Freshworks"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/phonepe" height="30" alt="PhonePe" title="PhonePe"/>
-&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/flipkart" height="30" alt="Flipkart" title="Flipkart"/>
-
-<br/><br/>
-
-<sub>An aspirational list of companies I'd be excited to learn, contribute, and build with — not current or previous affiliations.</sub>
+<img src="assets/companies-network.svg" width="100%" alt="Curated company logos across AI, global technology, developer tools and India's technology ecosystem"/>
 
 </div>
 

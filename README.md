@@ -77,7 +77,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>JAN 2026<br/>— NOV 2026</sub></td>
 <td align="center"><sub>●<br/>│</sub></td>
-<td><strong>CO-FOUNDER</strong> · REFPO<br/><sub>STARTUP · FREELANCE · REMOTE</sub><br/>Early-stage planning · Product and business strategy · Opportunity exploration · Team coordination</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/refpo-logo.svg" width="30" height="30" align="absmiddle" alt="Refpo logo"/> &nbsp; <strong>CO-FOUNDER</strong> · REFPO<br/><sub>STARTUP · FREELANCE · REMOTE</sub><br/>Early-stage planning · Product and business strategy · Opportunity exploration · Team coordination</td>
 </tr>
 <tr>
 <td align="right"><sub>FEB 2026<br/>— NOV 2026</sub></td>

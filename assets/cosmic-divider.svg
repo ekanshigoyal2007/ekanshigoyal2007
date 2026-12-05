@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="112" viewBox="0 0 1920 112" role="img" aria-labelledby="title desc">
+<title id="title">Interstellar starfield divider</title>
+<desc id="desc">A fine decorative cosmic divider with tiny stars, delicate orbital arcs and two miniature spiral galaxies in icy cyan and muted violet.</desc>
+<defs>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#75D9F2" stop-opacity="0"/>
+    <stop offset=".25" stop-color="#75D9F2" stop-opacity=".34"/>
+    <stop offset=".5" stop-color="#B7A0FF" stop-opacity=".5"/>
+    <stop offset=".75" stop-color="#75D9F2" stop-opacity=".34"/>
+    <stop offset="1" stop-color="#75D9F2" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="nebula">
+    <stop offset="0" stop-color="#8D82F5" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#8D82F5" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+</defs>
+<path d="M80 56H1840" stroke="url(#rule)" stroke-width="1"/>
+<g fill="#B9C9EB">
+  <circle cx="120" cy="38" r="1.7"/><circle cx="208" cy="72" r="1.1"/><circle cx="326" cy="45" r="1.3"/>
+  <circle cx="428" cy="80" r="1.5"/><circle cx="560" cy="29" r="1.1"/><circle cx="690" cy="67" r="1.3"/>
+  <circle cx="812" cy="39" r="1.5"/><circle cx="934" cy="83" r="1.1"/><circle cx="1068" cy="30" r="1.4"/>
+  <circle cx="1188" cy="72" r="1.2"/><circle cx="1310" cy="42" r="1.6"/><circle cx="1430" cy="78" r="1.1"/>
+  <circle cx="1554" cy="30" r="1.3"/><circle cx="1680" cy="68" r="1.5"/><circle cx="1795" cy="39" r="1.1"/>
+</g>
+<g fill="#75D9F2">
+  <path d="M265 24l2.6 7.4 7.4 2.6-7.4 2.6-2.6 7.4-2.6-7.4-7.4-2.6 7.4-2.6z" opacity=".72"/>
+  <path d="M748 64l2 5.8 5.8 2-5.8 2-2 5.8-2-5.8-5.8-2 5.8-2z" opacity=".66"/>
+  <path d="M1138 22l2.3 6.7 6.7 2.3-6.7 2.3-2.3 6.7-2.3-6.7-6.7-2.3 6.7-2.3z" opacity=".7"/>
+  <path d="M1642 47l2 5.8 5.8 2-5.8 2-2 5.8-2-5.8-5.8-2 5.8-2z" opacity=".58"/>
+</g>
+<g fill="none" stroke-linecap="round">
+  <g transform="translate(510 54)">
+    <ellipse rx="39" ry="13" transform="rotate(-22)" stroke="#75D9F2" stroke-opacity=".44" stroke-width="1"/>
+    <ellipse rx="30" ry="9" transform="rotate(28)" stroke="#B7A0FF" stroke-opacity=".42" stroke-width="1"/>
+    <path d="M-20 2C-8-19 20-17 22-1C24 12 2 19-7 8C-13 1-7-8 1-8C8-8 11-2 8 3" stroke="#75D9F2" stroke-width="1.6" stroke-opacity=".82"/>
+    <circle r="3" fill="#B7A0FF" opacity=".88"/>
+    <circle r="14" fill="url(#nebula)" filter="url(#softGlow)"/>
+  </g>
+  <g transform="translate(1405 56) rotate(16)">
+    <ellipse rx="36" ry="12" transform="rotate(25)" stroke="#75D9F2" stroke-opacity=".42" stroke-width="1"/>
+    <ellipse rx="27" ry="9" transform="rotate(-31)" stroke="#B7A0FF" stroke-opacity=".4" stroke-width="1"/>
+    <path d="M-18-1C-11-17 13-20 20-6C27 8 10 18-2 12C-11 8-9-3-2-7C5-10 11-4 8 2" stroke="#B7A0FF" stroke-width="1.5" stroke-opacity=".82"/>
+    <circle r="2.8" fill="#75D9F2" opacity=".9"/>
+    <circle r="14" fill="url(#nebula)" filter="url(#softGlow)"/>
+  </g>
+</g>
+<g stroke="#75D9F2" fill="none" opacity=".32">
+  <path d="M80 56c30-24 62-24 95 0M1740 56c33-24 65-24 95 0" stroke-width="1"/>
+  <path d="M880 56c18-11 42-11 60 0M980 56c18 11 42 11 60 0" stroke-dasharray="2 7" stroke-width="1"/>
+</g>
+</svg>

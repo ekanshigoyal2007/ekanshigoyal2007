@@ -14,22 +14,10 @@
   <img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/mission-scan.gif" width="72%" alt="Animated Interstellar scanning beam"/>
 </p>
 
-<a href="https://github.com/ekanshigoyal2007">GITHUB</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN</a> &nbsp;·&nbsp;
-<a href="https://leetcode.com/u/ekanshigoyal2007/">LEETCODE</a> &nbsp;·&nbsp;
-<a href="https://www.hackerrank.com/profile/ekanshigoyal2007">HACKERRANK</a> &nbsp;·&nbsp;
-<a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z">GEEKSFORGEEKS</a> &nbsp;·&nbsp;
-<a href="https://neetcode.io/profile/BlazingPirate259">NEETCODE</a> &nbsp;·&nbsp;
-<a href="https://codeforces.com/profile/ekanshigoyal2007">CODEFORCES</a> &nbsp;·&nbsp;
-<a href="https://www.kaggle.com/ekanshigoyal">KAGGLE</a> &nbsp;·&nbsp;
-<a href="https://www.skills.google/public_profiles/61e139d1-ce25-4e09-820f-a9edfa2bca3">GOOGLE SKILLS</a> &nbsp;·&nbsp;
-<a href="https://huggingface.co/EkanshiGoyal">HUGGING FACE</a> &nbsp;·&nbsp;
-<a href="https://www.codechef.com/users/cuddly_list_35">CODECHEF</a> &nbsp;·&nbsp;
-<a href="https://stackoverflow.com/users/33358791/ekanshi-goyal">STACK OVERFLOW</a> &nbsp;·&nbsp;
-<a href="https://dev.to/ekanshigoyal2007">DEV.TO</a> &nbsp;·&nbsp;
-<a href="https://takeuforward.org/">TAKEUFORWARD</a> &nbsp;·&nbsp;
-<a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;
-<a href="mailto:ekanshigoyal2007@gmail.com">EMAIL</a>
+<a href="https://github.com/ekanshigoyal2007">GITHUB ↗</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN ↗</a> &nbsp;·&nbsp;
+<a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO ↗</a> &nbsp;·&nbsp;
+<a href="mailto:ekanshigoyal2007@gmail.com">EMAIL ↗</a>
 
 </div>
 
@@ -245,54 +233,10 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 
 <div align="center">
 
-<a href="mailto:ekanshigoyal2007@gmail.com">✉ EMAIL</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN ↗</a> &nbsp;·&nbsp;
-<a href="https://leetcode.com/u/ekanshigoyal2007/">LEETCODE ↗</a> &nbsp;·&nbsp;
-<a href="https://www.hackerrank.com/profile/ekanshigoyal2007">HACKERRANK ↗</a> &nbsp;·&nbsp;
-<a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z">GEEKSFORGEEKS ↗</a> &nbsp;·&nbsp;
-<a href="https://neetcode.io/profile/BlazingPirate259">NEETCODE ↗</a> &nbsp;·&nbsp;
-<a href="https://dev.to/ekanshigoyal2007">DEV.TO ↗</a> &nbsp;·&nbsp;
-<a href="https://devpost.com/ekanshigoyal2007">DEVPOST ↗</a> &nbsp;·&nbsp;
-<a href="https://vercel.com/ekanshigoyal2007-1439">VERCEL ↗</a> &nbsp;·&nbsp;
-<a href="https://www.credly.com/users/ekanshi-goyal">CREDLY ↗</a> &nbsp;·&nbsp;
-<a href="https://www.freecodecamp.org/ekanshigoyal">FREECODECAMP ↗</a> &nbsp;·&nbsp;
-<a href="https://www.npmjs.com/~ekanshigoyal">NPM ↗</a> &nbsp;·&nbsp;
-<a href="https://learn.microsoft.com/en-us/users/ekanshigoyal-5082">MICROSOFT LEARN ↗</a> &nbsp;·&nbsp;
-<a href="https://pypi.org/user/ekanshigoyal_rockstar/">PYPI ↗</a> &nbsp;·&nbsp;
-<a href="https://gitlab.com/ekanshigoyal2007">GITLAB ↗</a> &nbsp;·&nbsp;
-<a href="https://codepen.io/ekanshigoyal2007">CODEPEN ↗</a> &nbsp;·&nbsp;
-<a href="https://www.codewars.com/users/ekanshigoyal2007">CODEWARS ↗</a> &nbsp;·&nbsp;
-<a href="https://hub.docker.com/u/ekanshigoyal">DOCKER HUB ↗</a> &nbsp;·&nbsp;
-<a href="https://skillsprofile.skillbuilder.aws/user/EkanshiGoyal">AWS SKILLS PROFILE ↗</a> &nbsp;·&nbsp;
-<a href="https://takeuforward.org/">TAKEUFORWARD ↗</a> &nbsp;·&nbsp;
-<a href="https://github.com/ekanshigoyal2007">GITHUB ↗</a>
-
-<a href="https://leetcode.com/u/ekanshigoyal2007/"><img src="https://img.shields.io/badge/LeetCode-View%20Coding%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="View LeetCode profile"/></a>
-<a href="https://www.hackerrank.com/profile/ekanshigoyal2007"><img src="https://img.shields.io/badge/HackerRank-View%20Coding%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="View HackerRank profile"/></a>
-<a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z"><img src="https://img.shields.io/badge/GeeksforGeeks-View%20Coding%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="View GeeksforGeeks profile"/></a>
-<a href="https://neetcode.io/profile/BlazingPirate259"><img src="https://img.shields.io/badge/NeetCode-View%20Coding%20Profile-7C6CFF?style=for-the-badge" alt="View NeetCode profile"/></a>
-<a href="https://www.kaggle.com/ekanshigoyal"><img src="https://img.shields.io/badge/Kaggle-View%20Data%20Science%20Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="View Kaggle profile"/></a>
-<a href="https://www.skills.google/public_profiles/61e139d1-ce25-4e09-820f-a9edfa2bca3"><img src="https://img.shields.io/badge/Google%20Skills-Public%20Learning%20Profile-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="View Google Skills public profile"/></a>
-<a href="https://huggingface.co/EkanshiGoyal"><img src="https://img.shields.io/badge/Hugging%20Face-View%20AI%20Profile-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="View Hugging Face profile"/></a>
-<a href="https://codeforces.com/profile/ekanshigoyal2007"><img src="https://img.shields.io/badge/Codeforces-View%20Competitive%20Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="View Codeforces profile"/></a>
-<a href="https://www.codechef.com/users/cuddly_list_35"><img src="https://img.shields.io/badge/CodeChef-View%20Competitive%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="View CodeChef profile"/></a>
-<a href="https://stackoverflow.com/users/33358791/ekanshi-goyal"><img src="https://img.shields.io/badge/Stack%20Overflow-View%20Developer%20Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="View Stack Overflow profile"/></a>
-<a href="https://dev.to/ekanshigoyal2007"><img src="https://img.shields.io/badge/DEV.TO-Developer%20Writing-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="View DEV Community profile"/></a>
-<a href="https://devpost.com/ekanshigoyal2007"><img src="https://img.shields.io/badge/Devpost-Hackathon%20Portfolio-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="View Devpost profile"/></a>
-<a href="https://vercel.com/ekanshigoyal2007-1439"><img src="https://img.shields.io/badge/Vercel-Developer%20Profile-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Vercel profile"/></a>
-<a href="https://www.credly.com/users/ekanshi-goyal"><img src="https://img.shields.io/badge/Credly-Digital%20Credentials-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View Credly profile"/></a>
-<a href="https://www.freecodecamp.org/ekanshigoyal"><img src="https://img.shields.io/badge/freeCodeCamp-Learning%20Profile-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" alt="View freeCodeCamp profile"/></a>
-<a href="https://www.npmjs.com/~ekanshigoyal"><img src="https://img.shields.io/badge/npm-Package%20Profile-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="View npm profile"/></a>
-<a href="https://learn.microsoft.com/en-us/users/ekanshigoyal-5082"><img src="https://img.shields.io/badge/Microsoft%20Learn-Learning%20Profile-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white" alt="View Microsoft Learn profile"/></a>
-<a href="https://pypi.org/user/ekanshigoyal_rockstar/"><img src="https://img.shields.io/badge/PyPI-Python%20Packages-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="View PyPI profile"/></a>
-<a href="https://gitlab.com/ekanshigoyal2007"><img src="https://img.shields.io/badge/GitLab-Developer%20Profile-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="View GitLab profile"/></a>
-<a href="https://codepen.io/ekanshigoyal2007"><img src="https://img.shields.io/badge/CodePen-Frontend%20Experiments-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="View CodePen profile"/></a>
-<a href="https://www.codewars.com/users/ekanshigoyal2007"><img src="https://img.shields.io/badge/Codewars-Coding%20Challenges-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="View Codewars profile"/></a>
-<a href="https://hub.docker.com/u/ekanshigoyal"><img src="https://img.shields.io/badge/Docker%20Hub-Container%20Profile-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="View Docker Hub profile"/></a>
-<a href="https://skillsprofile.skillbuilder.aws/user/EkanshiGoyal"><img src="https://img.shields.io/badge/AWS%20Skill%20Builder-Learning%20Profile-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="View AWS Skills Profile"/></a>
-<a href="https://takeuforward.org/"><img src="https://img.shields.io/badge/TakeUForward-Striver%20DSA%20Learning-151515?style=for-the-badge" alt="TakeUForward DSA learning"/></a>
-
-<sub>TakeUForward referral code: <strong>EKANSHI_GOYAL</strong></sub>
+<a href="https://github.com/ekanshigoyal2007"><img src="https://img.shields.io/badge/GitHub-View%20My%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
+<a href="https://ekanshigoyal2007.github.io/My_Bio_Card/"><img src="https://img.shields.io/badge/Portfolio-BioCard-7C6CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="BioCard portfolio"/></a>
+<a href="mailto:ekanshigoyal2007@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ekanshi"/></a>
 
 <br/><br/>
 

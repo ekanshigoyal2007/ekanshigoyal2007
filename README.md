@@ -203,7 +203,7 @@ A single-page personal profile experience with custom styling, an interactive do
 <a href="https://academy.claude.com/verify/a89f84b4c331105fa5d8be050b75a77e">Claude 101</a>
 </sub>
 
-[OPEN THE FULL CREDENTIAL ARCHIVE ↗](CREDENTIALS.md)
+[OPEN THE FULL CREDENTIAL ARCHIVE ↗](CREDENTIALS.md) · [BROWSE / DOWNLOAD THE COMPLETE GOOGLE DRIVE COLLECTION ↗](https://drive.google.com/drive/folders/1jeH-cVMDcA9ob7UC2TMcDx5eWYUzxLoG?usp=sharing)
 
 <h2>06 / MISSION TELEMETRY <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 

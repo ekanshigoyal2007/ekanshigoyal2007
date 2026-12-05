@@ -22,6 +22,7 @@
 <a href="https://neetcode.io/profile/BlazingPirate259">NEETCODE</a> &nbsp;·&nbsp;
 <a href="https://codeforces.com/profile/ekanshigoyal2007">CODEFORCES</a> &nbsp;·&nbsp;
 <a href="https://www.kaggle.com/ekanshigoyal">KAGGLE</a> &nbsp;·&nbsp;
+<a href="https://huggingface.co/EkanshiGoyal">HUGGING FACE</a> &nbsp;·&nbsp;
 <a href="https://www.codechef.com/users/cuddly_list_35">CODECHEF</a> &nbsp;·&nbsp;
 <a href="https://stackoverflow.com/users/33358791/ekanshi-goyal">STACK OVERFLOW</a> &nbsp;·&nbsp;
 <a href="https://dev.to/ekanshigoyal2007">DEV.TO</a> &nbsp;·&nbsp;
@@ -258,6 +259,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z"><img src="https://img.shields.io/badge/GeeksforGeeks-View%20Coding%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="View GeeksforGeeks profile"/></a>
 <a href="https://neetcode.io/profile/BlazingPirate259"><img src="https://img.shields.io/badge/NeetCode-View%20Coding%20Profile-7C6CFF?style=for-the-badge" alt="View NeetCode profile"/></a>
 <a href="https://www.kaggle.com/ekanshigoyal"><img src="https://img.shields.io/badge/Kaggle-View%20Data%20Science%20Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="View Kaggle profile"/></a>
+<a href="https://huggingface.co/EkanshiGoyal"><img src="https://img.shields.io/badge/Hugging%20Face-View%20AI%20Profile-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="View Hugging Face profile"/></a>
 <a href="https://codeforces.com/profile/ekanshigoyal2007"><img src="https://img.shields.io/badge/Codeforces-View%20Competitive%20Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="View Codeforces profile"/></a>
 <a href="https://www.codechef.com/users/cuddly_list_35"><img src="https://img.shields.io/badge/CodeChef-View%20Competitive%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="View CodeChef profile"/></a>
 <a href="https://stackoverflow.com/users/33358791/ekanshi-goyal"><img src="https://img.shields.io/badge/Stack%20Overflow-View%20Developer%20Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="View Stack Overflow profile"/></a>

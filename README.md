@@ -12,7 +12,7 @@
 
 <a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN</a> &nbsp;·&nbsp;
-<a href="mailto:ekanshigoyal2007@gmail.com" title="Email Ekanshi Goyal">✉ EMAIL</a> &nbsp;·&nbsp;
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ekanshigoyal2007%40gmail.com" title="Compose an email to Ekanshi in Gmail">✉ EMAIL</a> &nbsp;·&nbsp;
 <a href="https://github.com/ekanshigoyal2007">GITHUB</a>
 
 </div>
@@ -124,9 +124,9 @@ I'm interested in **software engineering, AI-integrated applications, backend/fr
 
 <div align="center">
 
-<a href="mailto:ekanshigoyal2007@gmail.com" title="Email Ekanshi Goyal" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">✉ &nbsp; EMAIL ME</a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ekanshigoyal2007%40gmail.com" title="Open Gmail compose addressed to Ekanshi" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">✉ &nbsp; EMAIL ME</a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/" title="Connect with Ekanshi on LinkedIn" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">LINKEDIN ↗</a>
+<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/" title="Connect with Ekanshi on LinkedIn" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">LINKEDIN ↗</a><br/><sub>Or email directly: <a href="mailto:ekanshigoyal2007@gmail.com">ekanshigoyal2007@gmail.com</a></sub>
 
 </div>
 

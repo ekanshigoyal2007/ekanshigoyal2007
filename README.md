@@ -255,6 +255,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://devpost.com/ekanshigoyal2007">DEVPOST ↗</a> &nbsp;·&nbsp;
 <a href="https://vercel.com/ekanshigoyal2007-1439">VERCEL ↗</a> &nbsp;·&nbsp;
 <a href="https://www.credly.com/users/ekanshi-goyal">CREDLY ↗</a> &nbsp;·&nbsp;
+<a href="https://www.freecodecamp.org/ekanshigoyal">FREECODECAMP ↗</a> &nbsp;·&nbsp;
 <a href="https://takeuforward.org/">TAKEUFORWARD ↗</a> &nbsp;·&nbsp;
 <a href="https://github.com/ekanshigoyal2007">GITHUB ↗</a>
 
@@ -272,6 +273,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://devpost.com/ekanshigoyal2007"><img src="https://img.shields.io/badge/Devpost-Hackathon%20Portfolio-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="View Devpost profile"/></a>
 <a href="https://vercel.com/ekanshigoyal2007-1439"><img src="https://img.shields.io/badge/Vercel-Developer%20Profile-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View Vercel profile"/></a>
 <a href="https://www.credly.com/users/ekanshi-goyal"><img src="https://img.shields.io/badge/Credly-Digital%20Credentials-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View Credly profile"/></a>
+<a href="https://www.freecodecamp.org/ekanshigoyal"><img src="https://img.shields.io/badge/freeCodeCamp-Learning%20Profile-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" alt="View freeCodeCamp profile"/></a>
 <a href="https://takeuforward.org/"><img src="https://img.shields.io/badge/TakeUForward-Striver%20DSA%20Learning-151515?style=for-the-badge" alt="TakeUForward DSA learning"/></a>
 
 <sub>TakeUForward referral code: <strong>EKANSHI_GOYAL</strong></sub>

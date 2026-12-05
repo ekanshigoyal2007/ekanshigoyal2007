@@ -112,7 +112,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>NOV 2026<br/>— PRESENT</sub></td>
 <td align="center"><sub>◉<br/>│</sub></td>
-<td><strong>HEAD OF MARKETING</strong> · OPTQVO<br/><sub>MARKETING · FULL-TIME · REMOTE</sub><br/>Brand positioning · Campaign planning · Audience research · Growth initiatives</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/optqvo-logo.svg" width="30" height="30" align="absmiddle" alt="OPTQVO logo"/> &nbsp; <strong>HEAD OF MARKETING</strong> · OPTQVO<br/><sub>MARKETING · FULL-TIME · REMOTE</sub><br/>Brand positioning · Campaign planning · Audience research · Growth initiatives</td>
 </tr>
 <tr>
 <td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>

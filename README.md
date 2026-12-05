@@ -82,7 +82,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>FEB 2026<br/>— NOV 2026</sub></td>
 <td align="center"><sub>●<br/>│</sub></td>
-<td><strong>CO-FOUNDER</strong> · SORAIVY<br/><sub>STARTUP · REMOTE</sub><br/>Venture ideation · Strategic planning · Positioning · Early-stage development</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/soraivy-logo.svg" width="30" height="30" align="absmiddle" alt="Soraivy logo"/> &nbsp; <strong>CO-FOUNDER</strong> · SORAIVY<br/><sub>STARTUP · REMOTE</sub><br/>Venture ideation · Strategic planning · Positioning · Early-stage development</td>
 </tr>
 <tr>
 <td align="right"><sub>APR 2026<br/>— NOV 2026</sub></td>

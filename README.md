@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/interstellar-banner.svg" width="100%" alt="Interstellar — Ekanshi Goyal"/>
 
-<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/cosmic-divider.svg" width="100%" alt="Subtle starfield with miniature spiral galaxies"/>
-
 # 𝐄𝐊𝐀𝐍𝐒𝐇𝐈 𝐆𝐎𝐘𝐀𝐋
+
+<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/cosmic-divider.svg" width="100%" alt="Subtle starfield with miniature spiral galaxies"/>
 
 ### MULTI-DISCIPLINARY TECH BUILDER
 

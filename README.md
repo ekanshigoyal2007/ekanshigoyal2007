@@ -84,22 +84,21 @@ A personal bio-card experience built with core web technologies, bringing profil
 
 <div align="center">
 
-<a href="https://github.com/ekanshigoyal2007">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ekanshigoyal2007&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050711&title_color=75D9F2&icon_color=75D9F2&text_color=F2F4FF&custom_title=MISSION%20TELEMETRY" alt="Ekanshi's GitHub statistics"/>
-</a>
-<a href="https://github.com/ekanshigoyal2007">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekanshigoyal2007&layout=compact&langs_count=6&hide_border=true&bg_color=050711&title_color=75D9F2&text_color=F2F4FF&custom_title=CODE%20FOOTPRINT" alt="Most used languages in Ekanshi's public repositories"/>
-</a>
+### CONTRIBUTION STREAK
 
-<br/>
+<sub>Consistency in motion. Every commit is another point on the orbit.</sub>
 
 <a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=ekanshigoyal2007&theme=github-dark-blue&hide_border=true&background=050711&ring=75D9F2&fire=75D9F2&currStreakLabel=75D9F2&sideLabels=9FB3D9&currStreakNum=F2F4FF&sideNums=F2F4FF&dates=8293B6" alt="Ekanshi's GitHub contribution streak"/>
+  <img
+    src="https://streak-stats.demolab.com/?user=ekanshigoyal2007&theme=github-dark-blue&hide_border=true&border_radius=12&background=050711&stroke=263858&ring=75D9F2&fire=75D9F2&currStreakLabel=75D9F2&sideLabels=9FB3D9&currStreakNum=F2F4FF&sideNums=F2F4FF&dates=8293B6&card_width=700&card_height=190&timezone=Asia%2FKolkata&disable_animations=true"
+    width="700"
+    alt="GitHub contribution streak for Ekanshi Goyal"
+  />
 </a>
 
-</div>
+<sub>Live contribution data · India Standard Time</sub>
 
-<sub>Stats are generated from public GitHub activity and may be cached by the card providers. Language share reflects code volume in public repositories, not a measure of proficiency.</sub>
+</div>
 
 ## 07 / TRANSMISSION CHANNEL
 

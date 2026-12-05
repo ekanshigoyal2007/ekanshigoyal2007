@@ -19,13 +19,13 @@
 
 ---
 
-## 00 / PROFILE
+<h2>00 / PROFILE <img align="right" width="64" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/galaxy-accent.svg" alt="Small spiral galaxy"/></h2>
 
 I’m a **B.Tech Computer Science and Business Systems** student at **K J Somaiya College of Engineering, Mumbai**. I build practical software with Python, develop user-facing web experiences, and explore how AI can make everyday workflows more useful.
 
 My interests sit at the intersection of **software engineering, backend systems, AI-enabled applications, and product thinking**. I like turning a problem into a working prototype, understanding the trade-offs, and making the implementation clear enough for others to build on.
 
-## 01 / ENGINEERING FOCUS
+<h2>01 / ENGINEERING FOCUS <img align="right" width="62" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 
 <table>
 <tr>
@@ -59,7 +59,7 @@ Developing responsive interfaces and improving user flows.
 </tr>
 </table>
 
-## 02 / EXPERIENCE TIMELINE
+<h2>02 / EXPERIENCE TIMELINE <img align="right" width="64" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/star-cluster.svg" alt="Distant star cluster"/></h2>
 
 <sub>CAREER LOG · NOV 2025 — PRESENT · 13 ROLES ACROSS ENGINEERING, AI, PRODUCT, STARTUPS & COMMUNITY</sub>
 
@@ -134,7 +134,7 @@ Developing responsive interfaces and improving user flows.
 <sub>◉ CURRENT &nbsp;&nbsp; ● COMPLETED · Role details condensed from the experience entries on LinkedIn.</sub>
 
 ---
-## 03 / FEATURED BUILDS
+<h2>03 / FEATURED BUILDS <img align="right" width="66" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/nebula-accent.svg" alt="Faint nebula swirl"/></h2>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/eduloop-feature.svg" width="100%" alt="EduLoop — AI-assisted academic book discovery and exchange"/>
@@ -166,7 +166,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 [OPEN LIVE DEMO ↗](https://ekanshigoyal2007.github.io/My_Bio_Card/) &nbsp;·&nbsp; [SOURCE CODE ↗](https://github.com/ekanshigoyal2007/My_Bio_Card)
 
-## 04 / TOOLKIT
+<h2>04 / TOOLKIT <img align="right" width="56" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/galaxy-accent.svg" alt="Small spiral galaxy"/></h2>
 
 | AREA | TOOLS & TECHNOLOGIES |
 |:--|:--|
@@ -179,7 +179,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <sub>Currently strengthening my foundations in C and Java.</sub>
 
-## 05 / MISSION TELEMETRY
+<h2>05 / MISSION TELEMETRY <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 
 <div align="center">
 
@@ -189,7 +189,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 </div>
 
-## 06 / CONNECT
+<h2>06 / CONNECT <img align="right" width="56" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/star-cluster.svg" alt="Distant star cluster"/></h2>
 
 I’m interested in **software engineering, AI-integrated applications, backend/frontend development, and meaningful technical collaboration**.
 

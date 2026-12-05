@@ -10,6 +10,10 @@
 
 *Exploring the unbuilt.*
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/mission-scan.gif" width="72%" alt="Animated Interstellar scanning beam"/>
+</p>
+
 <a href="https://github.com/ekanshigoyal2007">GITHUB</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN</a> &nbsp;·&nbsp;
 <a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;

@@ -1,5 +1,9 @@
 # Credentials & Technical Achievements
 
+**Complete source collection:** [Browse or download the full public Google Drive collection ↗](https://drive.google.com/drive/folders/1jeH-cVMDcA9ob7UC2TMcDx5eWYUzxLoG?usp=sharing)
+
+The Drive collection contains the original badge images, certificates, participation records, and related documents.
+
 A curated index of learning credentials, internship selection records, and technical competition milestones held by Ekanshi Goyal.
 
 > This page separates **course/badge completion**, **internship selection**, **competition progression**, and **event participation**. A selection or participation certificate is not described as an internship completion or competition win.

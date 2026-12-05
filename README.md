@@ -19,6 +19,7 @@
 <a href="https://leetcode.com/u/ekanshigoyal2007/">LEETCODE</a> &nbsp;·&nbsp;
 <a href="https://www.hackerrank.com/profile/ekanshigoyal2007">HACKERRANK</a> &nbsp;·&nbsp;
 <a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z">GEEKSFORGEEKS</a> &nbsp;·&nbsp;
+<a href="https://neetcode.io/profile/BlazingPirate259">NEETCODE</a> &nbsp;·&nbsp;
 <a href="https://takeuforward.org/">TAKEUFORWARD</a> &nbsp;·&nbsp;
 <a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;
 <a href="mailto:ekanshigoyal2007@gmail.com">EMAIL</a>
@@ -248,6 +249,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://leetcode.com/u/ekanshigoyal2007/"><img src="https://img.shields.io/badge/LeetCode-View%20Coding%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="View LeetCode profile"/></a>
 <a href="https://www.hackerrank.com/profile/ekanshigoyal2007"><img src="https://img.shields.io/badge/HackerRank-View%20Coding%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="View HackerRank profile"/></a>
 <a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z"><img src="https://img.shields.io/badge/GeeksforGeeks-View%20Coding%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="View GeeksforGeeks profile"/></a>
+<a href="https://neetcode.io/profile/BlazingPirate259"><img src="https://img.shields.io/badge/NeetCode-View%20Coding%20Profile-7C6CFF?style=for-the-badge" alt="View NeetCode profile"/></a>
 <a href="https://takeuforward.org/"><img src="https://img.shields.io/badge/TakeUForward-Striver%20DSA%20Learning-151515?style=for-the-badge" alt="TakeUForward DSA learning"/></a>
 
 <sub>TakeUForward referral code: <strong>EKANSHI_GOYAL</strong></sub>

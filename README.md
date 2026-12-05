@@ -20,6 +20,7 @@
 <a href="https://www.hackerrank.com/profile/ekanshigoyal2007">HACKERRANK</a> &nbsp;·&nbsp;
 <a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z">GEEKSFORGEEKS</a> &nbsp;·&nbsp;
 <a href="https://neetcode.io/profile/BlazingPirate259">NEETCODE</a> &nbsp;·&nbsp;
+<a href="https://codeforces.com/profile/ekanshigoyal2007">CODEFORCES</a> &nbsp;·&nbsp;
 <a href="https://stackoverflow.com/users/33358791/ekanshi-goyal">STACK OVERFLOW</a> &nbsp;·&nbsp;
 <a href="https://dev.to/ekanshigoyal2007">DEV.TO</a> &nbsp;·&nbsp;
 <a href="https://takeuforward.org/">TAKEUFORWARD</a> &nbsp;·&nbsp;
@@ -254,6 +255,7 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <a href="https://www.hackerrank.com/profile/ekanshigoyal2007"><img src="https://img.shields.io/badge/HackerRank-View%20Coding%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="View HackerRank profile"/></a>
 <a href="https://www.geeksforgeeks.org/profile/ekanshigogo3z"><img src="https://img.shields.io/badge/GeeksforGeeks-View%20Coding%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="View GeeksforGeeks profile"/></a>
 <a href="https://neetcode.io/profile/BlazingPirate259"><img src="https://img.shields.io/badge/NeetCode-View%20Coding%20Profile-7C6CFF?style=for-the-badge" alt="View NeetCode profile"/></a>
+<a href="https://codeforces.com/profile/ekanshigoyal2007"><img src="https://img.shields.io/badge/Codeforces-View%20Competitive%20Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="View Codeforces profile"/></a>
 <a href="https://stackoverflow.com/users/33358791/ekanshi-goyal"><img src="https://img.shields.io/badge/Stack%20Overflow-View%20Developer%20Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="View Stack Overflow profile"/></a>
 <a href="https://dev.to/ekanshigoyal2007"><img src="https://img.shields.io/badge/DEV.TO-Developer%20Writing-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="View DEV Community profile"/></a>
 <a href="https://takeuforward.org/"><img src="https://img.shields.io/badge/TakeUForward-Striver%20DSA%20Learning-151515?style=for-the-badge" alt="TakeUForward DSA learning"/></a>

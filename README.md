@@ -87,7 +87,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>APR 2026<br/>— NOV 2026</sub></td>
 <td align="center"><sub>●<br/>│</sub></td>
-<td><strong>FOUNDER’S OFFICE INTERN</strong> · VARSHAKRISHI<br/><sub>AGRITECH · INTERNSHIP · REMOTE</sub><br/>Partnership coordination with KVKs, FPOs & NGOs · Satellite-based crop advisory initiatives</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/varshakrishi-logo.svg" width="36" height="30" align="absmiddle" alt="VarshaKrishi logo"/> &nbsp; <strong>FOUNDER’S OFFICE INTERN</strong> · VARSHAKRISHI<br/><sub>AGRITECH · INTERNSHIP · REMOTE</sub><br/>Partnership coordination with KVKs, FPOs & NGOs · Satellite-based crop advisory initiatives</td>
 </tr>
 <tr>
 <td align="right"><sub>JUN 2026<br/>— NOV 2026</sub></td>

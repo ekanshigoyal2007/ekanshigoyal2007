@@ -107,7 +107,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>NOV 2026<br/>— PRESENT</sub></td>
 <td align="center"><sub>◉<br/>│</sub></td>
-<td><strong>QUIZ COORDINATOR</strong> · OPTSKILL.COMMUNITY<br/><sub>LEARNING COMMUNITY · REMOTE</sub><br/>Quiz activities · Participant engagement · Interactive and collaborative learning</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/opskill-logo.svg" width="30" height="30" align="absmiddle" alt="OptSkill.community logo"/> &nbsp; <strong>QUIZ COORDINATOR</strong> · OPTSKILL.COMMUNITY<br/><sub>LEARNING COMMUNITY · REMOTE</sub><br/>Quiz activities · Participant engagement · Interactive and collaborative learning</td>
 </tr>
 <tr>
 <td align="right"><sub>NOV 2026<br/>— PRESENT</sub></td>

@@ -168,33 +168,16 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <h2>04 / TOOLKIT <img align="right" width="56" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/galaxy-accent.svg" alt="Small spiral galaxy"/></h2>
 
-<div align="center">
+| AREA | TOOLS & TECHNOLOGIES |
+|:--|:--|
+| Programming | Python · HTML · CSS · JavaScript |
+| Frontend | React.js · TypeScript · Tailwind CSS |
+| Backend & APIs | FastAPI · Streamlit |
+| AI integration | Google Gemini API · Tool calling |
+| Data | SQLite · SQL fundamentals |
+| Workflow | Git · GitHub · GitHub Actions · VS Code |
 
-**LANGUAGES & WEB FOUNDATIONS**
-
-<img src="https://skillicons.dev/icons?i=py,html,css,js,ts&theme=dark&perline=5" alt="Python, HTML, CSS, JavaScript and TypeScript" />
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark&perline=2" alt="React and Tailwind CSS" />
-
-**BACKEND, APPS & AI**
-
-<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" />
-<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48" alt="Google Gemini" />
-
-**DATA**
-
-<img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" />
-
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark&perline=4" alt="Git, GitHub, GitHub Actions and Visual Studio Code" />
-
-</div>
-
-<sub>Currently strengthening my foundations in C and Java. SQL: fundamentals.</sub>
+<sub>Currently strengthening my foundations in C and Java.</sub>
 
 <h2>05 / MISSION TELEMETRY <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 

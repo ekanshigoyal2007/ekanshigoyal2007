@@ -10,10 +10,10 @@
 
 *Exploring the unbuilt.*
 
-[PORTFOLIO](https://ekanshigoyal2007.github.io/My_Bio_Card/) &nbsp;·&nbsp;
-[LINKEDIN](https://www.linkedin.com/in/ekanshi-goyal-3a4881426/) &nbsp;·&nbsp;
-[EMAIL](mailto:ekanshigoyal2007@gmail.com) &nbsp;·&nbsp;
-[GITHUB](https://github.com/ekanshigoyal2007)
+<a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN</a> &nbsp;·&nbsp;
+<a href="mailto:ekanshigoyal2007@gmail.com" title="Email Ekanshi Goyal">✉ EMAIL</a> &nbsp;·&nbsp;
+<a href="https://github.com/ekanshigoyal2007">GITHUB</a>
 
 </div>
 
@@ -124,9 +124,9 @@ I'm interested in **software engineering, AI-integrated applications, backend/fr
 
 <div align="center">
 
-[<img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-75D9F2?style=for-the-badge&labelColor=0B1230" alt="Email Ekanshi"/>](mailto:ekanshigoyal2007@gmail.com)
-&nbsp;
-[<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-75D9F2?style=for-the-badge&labelColor=0B1230" alt="Connect on LinkedIn"/>](https://www.linkedin.com/in/ekanshi-goyal-3a4881426/)
+<a href="mailto:ekanshigoyal2007@gmail.com" title="Email Ekanshi Goyal" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">✉ &nbsp; EMAIL ME</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/" title="Connect with Ekanshi on LinkedIn" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">LINKEDIN ↗</a>
 
 </div>
 

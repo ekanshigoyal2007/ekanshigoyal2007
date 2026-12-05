@@ -92,7 +92,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>JUN 2026<br/>— NOV 2026</sub></td>
 <td align="center"><sub>●<br/>│</sub></td>
-<td><strong>CONTENT SPECIALIST</strong> · GYAN SETU<br/><sub>COMMUNITY · FREELANCE · REMOTE</sub><br/>Student opportunity updates · Hackathons · Internships · Competitions · Learning resources</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/gyansetu-logo.svg" width="30" height="30" align="absmiddle" alt="Gyan Setu logo"/> &nbsp; <strong>CONTENT SPECIALIST</strong> · GYAN SETU<br/><sub>COMMUNITY · FREELANCE · REMOTE</sub><br/>Student opportunity updates · Hackathons · Internships · Competitions · Learning resources</td>
 </tr>
 <tr>
 <td align="right"><sub>OCT 2026<br/>— PRESENT</sub></td>

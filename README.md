@@ -127,7 +127,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>
 <td align="center"><sub>◉</sub></td>
-<td><strong>LINKEDIN MARKETING INTERN</strong> · HORTIZI SOLUTIONS<br/><sub>MARKETING · INTERNSHIP · REMOTE</sub></td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/hortizi-logo.svg" width="30" height="30" align="absmiddle" alt="Hortizi logo"/> &nbsp; <strong>LINKEDIN MARKETING INTERN</strong> · HORTIZI SOLUTIONS<br/><sub>MARKETING · INTERNSHIP · REMOTE</sub></td>
 </tr>
 </table>
 

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="t d">
+<title id="t">EduLoop — AI-assisted academic book exchange</title>
+<desc id="d">A cinematic purple and deep navy project cover showing an open book inside a subtle orbital interface.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080817"/><stop offset=".55" stop-color="#171238"/><stop offset="1" stop-color="#090b1e"/></linearGradient>
+  <radialGradient id="aura" cx="72%" cy="47%" r="58%"><stop offset="0" stop-color="#8762e8" stop-opacity=".34"/><stop offset=".6" stop-color="#5b55c8" stop-opacity=".09"/><stop offset="1" stop-color="#080817" stop-opacity="0"/></radialGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7b9ff"/><stop offset="1" stop-color="#7bd9f5"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1200" height="460" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="460" rx="22" fill="url(#aura)"/>
+<g fill="#e9e7ff" opacity=".8"><circle cx="74" cy="60" r="1.5"/><circle cx="338" cy="102" r="1.2"/><circle cx="512" cy="38" r="1"/><circle cx="900" cy="72" r="1.4"/><circle cx="1110" cy="140" r="1.3"/><circle cx="1030" cy="380" r="1.2"/><circle cx="200" cy="372" r="1.3"/></g>
+<g stroke="#8f82e8" fill="none" opacity=".24"><path d="M50 35h62M50 35v42M1150 35h-62M1150 35v42M50 425h62M50 425v-42M1150 425h-62M1150 425v-42"/><ellipse cx="900" cy="230" rx="235" ry="105" transform="rotate(-20 900 230)"/><ellipse cx="900" cy="230" rx="285" ry="142" transform="rotate(-20 900 230)" stroke-dasharray="3 12"/><path d="M670 230h455" stroke-dasharray="2 10"/></g>
+<g transform="translate(835 116)">
+  <circle cx="90" cy="115" r="112" fill="#9979ff" opacity=".13" filter="url(#glow)"/>
+  <path d="M90 47C49 19 9 25 -28 40v154c44-17 80-11 118 17 38-28 74-34 118-17V40C171 25 131 19 90 47Z" fill="#101632" stroke="url(#stroke)" stroke-width="2"/>
+  <path d="M90 47v164M-28 40v154M208 40v154" stroke="#86d9f1" stroke-opacity=".7" stroke-width="1.3"/>
+  <path d="M-8 70c27-8 51-5 78 10M-8 91c26-7 51-4 78 11M-8 112c26-7 51-4 78 11M188 70c-27-8-51-5-78 10M188 91c-26-7-51-4-78 11M188 112c-26-7-51-4-78 11" stroke="#c8b5ff" stroke-opacity=".55" fill="none" stroke-width="2"/>
+  <circle cx="90" cy="47" r="4" fill="#a8edff"/>
+  <path d="M-55 220C6 270 175 281 243 220" fill="none" stroke="#75d9f2" stroke-opacity=".45" stroke-width="1.2"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="90" y="104" fill="#a8a1e8" font-size="13" font-weight="700" letter-spacing="4">FEATURED BUILD / 001</text>
+  <text x="86" y="205" fill="#f4f1ff" font-size="64" font-weight="750" letter-spacing="-2">EDULOOP</text>
+  <path d="M91 230h310" stroke="url(#stroke)" stroke-width="2"/>
+  <text x="92" y="273" fill="#e1ddff" font-size="22" font-weight="500">Pass the Book, Not the Cost.</text>
+  <text x="92" y="314" fill="#aeb6d8" font-size="15" letter-spacing=".4">AI-ASSISTED ACADEMIC BOOK DISCOVERY</text>
+  <text x="92" y="341" fill="#aeb6d8" font-size="15" letter-spacing=".4">STUDENT-TO-STUDENT EXCHANGE</text>
+  <g fill="#9ce5f6" font-size="11" font-weight="700" letter-spacing="1.4">
+    <text x="92" y="394">PYTHON</text><text x="180" y="394">STREAMLIT</text><text x="304" y="394">FASTAPI</text><text x="399" y="394">GEMINI</text><text x="491" y="394">SQLITE</text>
+  </g>
+  <text x="1100" y="420" fill="#68759d" font-size="10" text-anchor="end" letter-spacing="2">PROTOTYPE / LOCAL DATA</text>
+</g>
+</svg>

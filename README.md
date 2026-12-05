@@ -102,7 +102,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>NOV 2026<br/>— 1 MONTH</sub></td>
 <td align="center"><sub>●<br/>│</sub></td>
-<td><strong>SECRETARY</strong> · NEXUSLINK<br/><sub>LEADERSHIP · REMOTE</sub><br/>Team coordination · Meeting schedules · Documentation · Internal communication · Follow-ups</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/nexuslink-logo.svg" width="30" height="30" align="absmiddle" alt="NexusLink logo"/> &nbsp; <strong>SECRETARY</strong> · NEXUSLINK<br/><sub>LEADERSHIP · REMOTE</sub><br/>Team coordination · Meeting schedules · Documentation · Internal communication · Follow-ups</td>
 </tr>
 <tr>
 <td align="right"><sub>NOV 2026<br/>— PRESENT</sub></td>

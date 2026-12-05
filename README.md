@@ -6,42 +6,69 @@
 
 ### MULTI-DISCIPLINARY TECH BUILDER
 
-**AI-INTEGRATED SOFTWARE · BACKEND · FRONTEND**
+**SOFTWARE ENGINEERING · AI INTEGRATION · PRODUCT-MINDED DEVELOPMENT**
 
 *Exploring the unbuilt.*
 
-<a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;
+<a href="https://github.com/ekanshigoyal2007">GITHUB</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN</a> &nbsp;·&nbsp;
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ekanshigoyal2007%40gmail.com" title="Compose an email to Ekanshi in Gmail">✉ EMAIL</a> &nbsp;·&nbsp;
-<a href="https://github.com/ekanshigoyal2007">GITHUB</a>
+<a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;
+<a href="mailto:ekanshigoyal2007@gmail.com">EMAIL</a>
 
 </div>
 
 ---
 
-## 01 / PROFILE
+## 00 / PROFILE
 
-First-year **B.Tech Computer Science and Business Systems** student at **K J Somaiya College of Engineering, Mumbai**. I build Python-based applications, work with frontend interfaces, and explore practical ways to integrate AI into software.
+I’m a **B.Tech Computer Science and Business Systems** student at **K J Somaiya College of Engineering, Mumbai**. I build practical software with Python, develop user-facing web experiences, and explore how AI can make everyday workflows more useful.
 
-I'm particularly interested in **software engineering, backend development, Agentic AI, and product-minded problem solving**. I enjoy taking an idea from an initial workflow to a working prototype—and documenting the engineering decisions along the way.
+My interests sit at the intersection of **software engineering, backend systems, AI-enabled applications, and product thinking**. I like turning a problem into a working prototype, understanding the trade-offs, and making the implementation clear enough for others to build on.
 
-## 02 / EXPERIENCE
+## 01 / ENGINEERING FOCUS
 
-### ENGINEERING & AI
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**01 — APPLICATIONS**
+
+Python · Streamlit · FastAPI
+
+Building application workflows, APIs, and functional prototypes.
+
+</td>
+<td width="33%" valign="top">
+
+**02 — AI INTEGRATION**
+
+Google Gemini API · Tool calling
+
+Connecting language models to structured tasks and application data.
+
+</td>
+<td width="33%" valign="top">
+
+**03 — WEB INTERFACES**
+
+HTML · CSS · JavaScript · React · TypeScript
+
+Developing responsive interfaces and improving user flows.
+
+</td>
+</tr>
+</table>
+
+## 02 / SELECTED EXPERIENCE
 
 **Frontend Developer Intern — PunchX**  
 *Remote · Dec 2025 – Present*
 
-Contributing to the frontend of a home-services discovery and booking platform.
+Contribute to the frontend of a home-services discovery and booking platform. Work includes React.js and TypeScript UI components, the Citizen Home Catalog, service discovery layouts, professional listings, booking flows, and interface quality improvements.
 
-- Develop and refine customer-facing UI components using **React.js and TypeScript**.
-- Worked on the Citizen Home Catalog: hero sections, layouts, animations, and visual styling.
-- Contributed to UI/UX consistency across service discovery, professional listings, and booking flows.
-- Reviewed frontend validation issues and TypeScript errors as part of code-quality improvements.
+<sub>React.js · TypeScript · Tailwind CSS</sub>
 
-**Tech:** React.js · TypeScript · Tailwind CSS · GitHub
-
-**Frontend Developer Intern — Naplid.AI**  
+**Frontend Developer — Naplid.AI**  
 *Remote · Oct 2026 – Present*
 
 Contributing to frontend development initiatives.
@@ -49,138 +76,66 @@ Contributing to frontend development initiatives.
 **Frontend Developer Apprentice — Naplid.AI**  
 *Remote · Nov 2025 – Jul 2026*
 
-- Developed and refined user-facing web interfaces with a focus on usability and responsive design.
-- Translated design concepts into functional web components using HTML, CSS, and JavaScript.
-- Worked on layout structure, UI consistency, debugging, and interface enhancements.
-
-**AI Content Review Intern — Miraquill (formerly Mirakee)**  
-*Remote · Dec 2026 – Present*
-
-- Review AI-generated educational lessons for quality and clarity.
-- Use Claude and Claude Code to refine learning materials.
-- Provide structured feedback and suggestions for content improvement.
-
-### PRODUCT & STARTUP EXPERIENCE
+Built and refined web interfaces using HTML, CSS, and JavaScript, with attention to responsive layouts, usability, and UI consistency.
 
 **Product Management Intern — ConviTrust**  
 *Remote · Oct 2026 – Present*
 
-- Explore product discovery, research, and feature planning.
-- Analyse user needs and identify opportunities for product improvement.
-- Contribute to product documentation, feature ideas, and requirements definition.
-- Explore onboarding, navigation, career insights, and a character-led brand experience.
+Explore product discovery, user needs, feature planning, requirements, and product documentation for an early-stage product.
 
-**Founder's Office Intern — VarshaKrishi**  
-*Remote · Apr 2026 – Nov 2026*
-
-Supported founder-led initiatives around partnerships with Krishi Vigyan Kendras (KVKs), Farmer Producer Organizations (FPOs), and NGOs to expand access to satellite-based crop advisory solutions for smallholder farmers.
-
-**Co-Founder — Soraivy**  
-*Remote · Feb 2026 – Nov 2026*
-
-Contributed to early-stage venture development through strategic planning, ideation, positioning, and collaborative execution.
-
-**Co-Founder — Refpo**  
-*Remote · Jan 2026 – Nov 2026*
-
-Contributed to early-stage planning, opportunity exploration, team collaboration, and the development of actionable business initiatives.
-
-### COMMUNITY & STUDENT ENGAGEMENT
-
-**Internshala Student Partner**  
+**AI Content Review Intern — Miraquill**  
 *Remote · Dec 2026 – Present*
 
-Selected for the Internshala Student Partner programme, helping students discover internship and online-learning opportunities.
+Review AI-generated educational lessons and use Claude and Claude Code to refine learning materials and provide structured feedback.
 
-**Quiz Coordinator — OptSkill.community**  
-*Remote · Nov 2026 – Present*
+<sub>Additional experience: Founder’s Office Intern — VarshaKrishi · Co-Founder — Soraivy and Refpo · Internshala Student Partner · Quiz Coordinator — OptSkill.community · Content Specialist — Gyan Setu. More context on <a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LinkedIn</a>.</sub>
 
-Support quiz-based learning activities, participant engagement, and community-driven knowledge sharing.
+## 03 / FEATURED BUILDS
 
-**Content Specialist — Gyan Setu**  
-*Freelance · Jun 2026 – Nov 2026*
+<div align="center">
+<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/eduloop-feature.svg" width="100%" alt="EduLoop — AI-assisted academic book discovery and exchange"/>
+</div>
 
-Created and curated student-community updates, including hackathons, internships, competitions, and learning opportunities.
+### EDULOOP — AI-ASSISTED BOOK DISCOVERY
 
----
-
-## 03 / TECH STACK
-
-**PROGRAMMING & WEB**
-
-Python · HTML · CSS · JavaScript fundamentals
-
-**BACKEND & AI INTEGRATION**
-
-FastAPI · Streamlit · Google Gemini API
-
-**DATA & DEVELOPER TOOLS**
-
-SQLite · SQL fundamentals · Git · GitHub · VS Code
-
-<sub>Currently strengthening my foundations in C and Java.</sub>
-
-## 04 / FEATURED BUILDS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### EDULOOP
-
-**AI-enabled academic book discovery & exchange**
+**Pass the Book, Not the Cost.**
 
 An EdTech prototype exploring a student-to-student marketplace for affordable academic books.
 
-**What is implemented**
-- Streamlit application with student profile and book-listing flows
-- SQLite-backed local book catalogue
-- Gemini function-calling flow for natural-language book discovery
-- Book matching using title, subject, course and budget signals
-- Resale price guidance based on book condition and expected demand
-- FastAPI endpoint for AI-assisted book recommendations
+- Student book listings stored in a local **SQLite** catalogue.
+- Gemini function-calling workflow that can search the catalogue using book, subject, course, and budget signals.
+- Match scoring to rank relevant listings.
+- Resale price guidance based on book condition and expected demand.
+- A separate **FastAPI** endpoint for AI-assisted book recommendations.
 
-**Stack**
+**Python · Streamlit · FastAPI · Google Gemini · SQLite**
 
-Python · Streamlit · FastAPI · Gemini · SQLite
+[EXPLORE THE REPOSITORY ↗](https://github.com/ekanshigoyal2007/EduLoop)
 
-[VIEW SOURCE CODE ↗](https://github.com/ekanshigoyal2007/EduLoop)
+---
 
-</td>
-<td width="50%" valign="top">
+### MY BIO CARD — INTERACTIVE WEB PROFILE
 
-### MY BIO CARD
+A single-page personal profile experience with custom styling, an interactive dossier modal, and professional contact links.
 
-**Interactive digital identity card**
+**HTML · CSS · JavaScript**
 
-A compact personal profile experience that presents background information, interests and contact links through an interactive web interface.
+[OPEN LIVE DEMO ↗](https://ekanshigoyal2007.github.io/My_Bio_Card/) &nbsp;·&nbsp; [SOURCE CODE ↗](https://github.com/ekanshigoyal2007/My_Bio_Card)
 
-**What is implemented**
-- Single-page HTML experience
-- CSS-based visual styling and transitions
-- Interactive profile dossier modal
-- Direct links to professional profiles and email
+## 04 / TOOLKIT
 
-**Stack**
+| AREA | TOOLS & TECHNOLOGIES |
+|:--|:--|
+| Programming | Python · HTML · CSS · JavaScript |
+| Frontend | React.js · TypeScript · Tailwind CSS |
+| Backend & APIs | FastAPI · Streamlit |
+| AI integration | Google Gemini API · Tool calling |
+| Data | SQLite · SQL fundamentals |
+| Workflow | Git · GitHub · GitHub Actions · VS Code |
 
-HTML · CSS · JavaScript
+<sub>Currently strengthening my foundations in C and Java.</sub>
 
-[VIEW LIVE DEMO ↗](https://ekanshigoyal2007.github.io/My_Bio_Card/)
-
-[VIEW SOURCE CODE ↗](https://github.com/ekanshigoyal2007/My_Bio_Card)
-
-</td>
-</tr>
-</table>
-
-## 05 / ENGINEERING FOCUS
-
-- **AI integration:** connecting language-model responses to useful application workflows and structured tools.
-- **Backend development:** designing API endpoints, handling application data, and learning reliable service patterns.
-- **Frontend implementation:** translating product ideas into usable interfaces.
-- **Product thinking:** understanding the user problem before choosing the technical solution.
-
-## 06 / MISSION TELEMETRY
+## 05 / MISSION TELEMETRY
 
 <div align="center">
 
@@ -190,26 +145,20 @@ HTML · CSS · JavaScript
 
 </div>
 
-## 07 / LET'S CONNECT
+## 06 / CONNECT
 
-I'm interested in **software engineering, AI-integrated applications, backend/frontend development, and meaningful technical collaboration**.
-
-<div align="center">
-
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ekanshigoyal2007%40gmail.com" title="Open Gmail compose addressed to Ekanshi" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">✉ &nbsp; EMAIL ME</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/" title="Connect with Ekanshi on LinkedIn" style="display:inline-block;padding:12px 22px;border:1px solid #75D9F2;border-radius:8px;color:#75D9F2;text-decoration:none;font-weight:bold;">LINKEDIN ↗</a><br/><sub>Or email directly: <a href="mailto:ekanshigoyal2007@gmail.com">ekanshigoyal2007@gmail.com</a></sub>
-
-</div>
-
----
+I’m interested in **software engineering, AI-integrated applications, backend/frontend development, and meaningful technical collaboration**.
 
 <div align="center">
+
+<a href="mailto:ekanshigoyal2007@gmail.com">✉ EMAIL</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN ↗</a> &nbsp;·&nbsp;
+<a href="https://github.com/ekanshigoyal2007">GITHUB ↗</a>
+
+<br/><br/>
 
 **𝐄𝐊𝐀𝐍𝐒𝐇𝐈 𝐆𝐎𝐘𝐀𝐋**
 
 <sub>MULTI-DISCIPLINARY TECH BUILDER · EXPLORING THE UNBUILT.</sub>
 
 </div>
-
----

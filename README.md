@@ -16,6 +16,7 @@
 
 <a href="https://github.com/ekanshigoyal2007">GITHUB</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN</a> &nbsp;·&nbsp;
+<a href="https://leetcode.com/u/ekanshigoyal2007/">LEETCODE</a> &nbsp;·&nbsp;
 <a href="https://ekanshigoyal2007.github.io/My_Bio_Card/">PORTFOLIO</a> &nbsp;·&nbsp;
 <a href="mailto:ekanshigoyal2007@gmail.com">EMAIL</a>
 
@@ -235,7 +236,10 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 
 <a href="mailto:ekanshigoyal2007@gmail.com">✉ EMAIL</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ekanshi-goyal-3a4881426/">LINKEDIN ↗</a> &nbsp;·&nbsp;
+<a href="https://leetcode.com/u/ekanshigoyal2007/">LEETCODE ↗</a> &nbsp;·&nbsp;
 <a href="https://github.com/ekanshigoyal2007">GITHUB ↗</a>
+
+<a href="https://leetcode.com/u/ekanshigoyal2007/"><img src="https://img.shields.io/badge/LeetCode-View%20Coding%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="View LeetCode profile"/></a>
 
 <br/><br/>
 

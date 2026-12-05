@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="72" viewBox="0 0 120 72">
+<defs><radialGradient id="g"><stop stop-color="#D2C6FF" stop-opacity=".65"/><stop offset=".45" stop-color="#8F83E8" stop-opacity=".22"/><stop offset="1" stop-color="#8F83E8" stop-opacity="0"/></radialGradient><filter id="b"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<ellipse cx="58" cy="36" rx="34" ry="10" fill="none" stroke="#75D9F2" stroke-opacity=".44" stroke-width="1.1" transform="rotate(-24 58 36)"/>
+<ellipse cx="58" cy="36" rx="27" ry="15" fill="none" stroke="#B7A0FF" stroke-opacity=".35" stroke-width="1" transform="rotate(32 58 36)"/>
+<path d="M29 40C32 17 62 13 75 29C87 45 68 58 54 51C42 45 47 31 58 29C67 27 73 35 68 41" fill="none" stroke="#A9E9F8" stroke-width="1.7" stroke-linecap="round" opacity=".78"/>
+<circle cx="58" cy="36" r="10" fill="url(#g)" filter="url(#b)"/><circle cx="58" cy="36" r="2.2" fill="#D9D0FF"/>
+<g fill="#A9E9F8"><circle cx="12" cy="18" r="1.4"/><circle cx="98" cy="14" r="1"/><circle cx="105" cy="54" r="1.5"/><path d="M91 27l1.6 4.3 4.4 1.7-4.4 1.6-1.6 4.4-1.7-4.4-4.3-1.6 4.3-1.7z"/></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+<title id="title">NexusLink logo mark</title>
+<desc id="desc">A luminous lime green stylized N crossed by a slim orbital swoosh with a small star, recreated from the supplied NexusLink logo.</desc>
+<defs>
+  <linearGradient id="n" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#D8FF68"/>
+    <stop offset=".38" stop-color="#9BFA25"/>
+    <stop offset=".72" stop-color="#32C746"/>
+    <stop offset="1" stop-color="#0C8A55"/>
+  </linearGradient>
+  <linearGradient id="orbit" x1="0" y1="0" x2="1" y2=".4">
+    <stop offset="0" stop-color="#73E93A"/>
+    <stop offset=".58" stop-color="#C7FF44"/>
+    <stop offset="1" stop-color="#78DF35"/>
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="96" height="96" rx="14" fill="#05070D"/>
+<g filter="url(#glow)">
+  <path d="M25 69L38 24Q40 18 45 23L59 48L68 27Q71 19 77 23L63 70Q61 76 56 70L42 45L34 69Q31 76 25 69Z" fill="url(#n)"/>
+  <path d="M8 61C22 34 55 16 87 22C80 43 53 56 23 60" fill="none" stroke="url(#orbit)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M84 11L86 17L92 19L86 21L84 27L82 21L76 19L82 17Z" fill="#D8FF68"/>
+</g>
+</svg>

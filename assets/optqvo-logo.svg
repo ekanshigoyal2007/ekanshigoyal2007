@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+<title id="title">OPTQVO logo mark</title>
+<desc id="desc">A white angular hexagonal Q-like monogram on a near-black square, recreated from the supplied OPTQVO logo.</desc>
+<rect width="96" height="96" rx="13" fill="#090A0F"/>
+<path d="M30 27L61 10Q64 8 68 10L87 21Q91 23 91 28V49Q91 54 87 57L69 67V82L51 72V55L72 43V32L64 27L43 39V62L72 79V95L29 70Q25 68 25 63V34Q25 29 30 27Z" fill="#F7F8FA" stroke="#F7F8FA" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M44 39L64 27L72 32V43L51 55V72L69 82" fill="none" stroke="#090A0F" stroke-width="6" stroke-linejoin="round"/>
+</svg>

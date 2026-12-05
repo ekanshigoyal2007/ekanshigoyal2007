@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="147" viewBox="0 0 154 147" role="img" aria-labelledby="title desc">
+<title id="title">Refpo logo</title>
+<desc id="desc">Orange stylized R with a connected-node motif and a rising dark arrow.</desc>
+<g fill="none" stroke="#20252D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M26 15 L27 62 L26 109 L26 145"/>
+  <path d="M26 15 L90 55 L27 62 L85 103 L26 109"/>
+</g>
+<path d="M28 15 H80 C118 15 129 64 99 78 C95 80 90 82 84 83 L111 117 L91 117 L59 78 H28 V61 H78 C93 61 96 43 79 43 H28 Z" fill="#E66F2E"/>
+<path d="M40 132 L66 108 L91 130 L145 73" fill="none" stroke="#20252D" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 74 L149 57 L151 82 Z" fill="#20252D"/>
+<g>
+  <circle cx="26" cy="15" r="9.5" fill="#F07A32"/>
+  <circle cx="90" cy="55" r="8.7" fill="#F07A32"/>
+  <circle cx="27" cy="62" r="8.5" fill="#20252D"/>
+  <circle cx="85" cy="103" r="8.7" fill="#20252D"/>
+  <circle cx="26" cy="109" r="8.7" fill="#F07A32"/>
+  <circle cx="26" cy="145" r="8.5" fill="#20252D"/>
+</g>
+</svg>

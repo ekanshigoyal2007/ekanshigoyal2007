@@ -67,7 +67,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right" width="118"><sub>NOV 2025<br/>— JUL 2026</sub></td>
 <td align="center" width="34"><sub>●<br/>│</sub></td>
-<td><strong>FRONTEND DEVELOPER APPRENTICE</strong> · NAPLID.AI<br/><sub>ENGINEERING · APPRENTICESHIP · REMOTE</sub><br/>HTML, CSS & JavaScript · Responsive interfaces · UI consistency · Debugging</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/naplid-logo.svg" width="28" height="28" align="absmiddle" alt="Naplid.AI logo"/> &nbsp; <strong>FRONTEND DEVELOPER APPRENTICE</strong> · NAPLID.AI<br/><sub>ENGINEERING · APPRENTICESHIP · REMOTE</sub><br/>HTML, CSS & JavaScript · Responsive interfaces · UI consistency · Debugging</td>
 </tr>
 <tr>
 <td align="right"><sub>DEC 2025<br/>— PRESENT</sub></td>

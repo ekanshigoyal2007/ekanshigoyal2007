@@ -80,23 +80,13 @@ A personal bio-card experience built with core web technologies, bringing profil
 - Strengthening software engineering and programming fundamentals.
 - Learning by experimenting, documenting, and iterating.
 
-## 06 / GITHUB TELEMETRY
+## 06 / MISSION TELEMETRY
 
 <div align="center">
 
-### CONTRIBUTION STREAK
+<img src="assets/mission-telemetry.svg" width="100%" alt="Auto-updating GitHub mission telemetry for Ekanshi Goyal"/>
 
-<sub>Consistency in motion. Every commit is another point on the orbit.</sub>
-
-<a href="https://git.io/streak-stats">
-  <img
-    src="https://streak-stats.demolab.com/?user=ekanshigoyal2007&theme=github-dark-blue&hide_border=true&border_radius=12&background=050711&stroke=263858&ring=75D9F2&fire=75D9F2&currStreakLabel=75D9F2&sideLabels=9FB3D9&currStreakNum=F2F4FF&sideNums=F2F4FF&dates=8293B6&card_width=700&card_height=190&timezone=Asia%2FKolkata&disable_animations=true"
-    width="700"
-    alt="GitHub contribution streak for Ekanshi Goyal"
-  />
-</a>
-
-<sub>Live contribution data · India Standard Time</sub>
+<sub>Automatically refreshed daily by GitHub Actions · Public profile and repository data only.</sub>
 
 </div>
 

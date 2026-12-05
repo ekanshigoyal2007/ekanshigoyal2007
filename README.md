@@ -277,3 +277,35 @@ I’m interested in **software engineering, AI-integrated applications, backend/
 <sub>MULTI-DISCIPLINARY TECH BUILDER · EXPLORING THE UNBUILT.</sub>
 
 </div>
+
+
+<h2>09 / DEVELOPER TOOLKIT &amp; EXPLORATION</h2>
+
+<p><sub>Platforms and tools I'm exploring across software engineering, AI, cloud, open source, and product development. These are resource links, not claims of completed certifications or published work.</sub></p>
+
+**OPEN SOURCE &amp; CODING**  
+<a href="https://gitlab.com/">GitLab</a> ·
+<a href="https://codepen.io/">CodePen</a> ·
+<a href="https://wakatime.com/">WakaTime</a> ·
+<a href="https://www.codewars.com/">Codewars</a>
+
+**BACKEND &amp; DEVELOPER TOOLS**  
+<a href="https://pypi.org/">PyPI</a> ·
+<a href="https://hub.docker.com/">Docker Hub</a> ·
+<a href="https://www.postman.com/">Postman</a> ·
+<a href="https://www.npmjs.com/">npm</a>
+
+**CLOUD, AI &amp; LEARNING**  
+<a href="https://skillbuilder.aws/">AWS Skill Builder</a> ·
+<a href="https://learn.microsoft.com/">Microsoft Learn</a> ·
+<a href="https://www.freecodecamp.org/">freeCodeCamp</a> ·
+<a href="https://www.netacad.com/">Cisco Networking Academy</a> ·
+<a href="https://www.credly.com/">Credly</a>
+
+**PROJECTS &amp; DESIGN**  
+<a href="https://devpost.com/">Devpost</a> ·
+<a href="https://vercel.com/">Vercel</a> ·
+<a href="https://www.netlify.com/">Netlify</a> ·
+<a href="https://www.figma.com/">Figma</a>
+
+<sub>Exploring these platforms progressively; profile and project links will be added as they become available.</sub>

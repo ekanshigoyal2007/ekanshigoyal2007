@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+<title id="title">ConviTrust logo mark</title>
+<desc id="desc">A bright blue open circular C shape surrounding a blue-outlined shield with a dark verification check, recreated from the supplied ConviTrust logo.</desc>
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2F91FF"/>
+    <stop offset="1" stop-color="#1456D9"/>
+  </linearGradient>
+</defs>
+<rect width="96" height="96" rx="14" fill="#F4F8FF"/>
+<path d="M73 17A38 38 0 1 0 74 77L62 66A23 23 0 1 1 62 29Z" fill="url(#blue)"/>
+<path d="M52 29L68 35V49C68 60 61 68 52 73C43 68 36 60 36 49V35Z" fill="#FFFFFF" stroke="#1D65E5" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M44 49L50 55L61 43" fill="none" stroke="#173B67" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

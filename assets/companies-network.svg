@@ -7,7 +7,7 @@
 </defs>
 
 <path d="M232 24H305 M895 24H968" stroke="url(#line)" stroke-width="1"/>
-<text x="600" y="28" text-anchor="middle" fill="#9FB5D7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.8">AI & RESEARCH</text>
+<text x="600" y="28" text-anchor="middle" fill="#9FB5D7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.8">AI &amp; RESEARCH</text>
 <g><rect x="327" y="40" width="126" height="76" rx="11" fill="url(#tile)" stroke="#293B5B" stroke-opacity=".88"/><path d="M342 41h32" stroke="#75D9F2" stroke-opacity=".42" stroke-width="1.5" stroke-linecap="round"/>
 <g transform="translate(375 49)"><g fill="none" stroke="#DDEBFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.2a5.1 5.1 0 0 1 4.4 2.5l2.2 3.8a5.1 5.1 0 0 1-1.8 7l-4 2.3a5.1 5.1 0 0 1-7-1.8l-2.2-3.8a5.1 5.1 0 0 1 1.8-7l4-2.3a5.1 5.1 0 0 1 2.6-.7z"/><path d="M12 2.2v5.1l4.4 2.5M4.2 7.3l4.4 2.5v5.1M7.6 20l4.4-2.5v-5.1M19.7 7.3l-4.4 2.5v5.1M7.6 4.7l4.4 2.6 4.4-2.6M4.8 15.8l4.4-2.5 4.4 2.5"/></g></g>
 <text x="390" y="103" text-anchor="middle" fill="#DCE7F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" font-weight="600">OpenAI</text></g>

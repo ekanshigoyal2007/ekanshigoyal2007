@@ -117,7 +117,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>
 <td align="center"><sub>◉<br/>│</sub></td>
-<td><strong>AI CONTENT REVIEW INTERN</strong> · MIRAQUILL (FORMERLY MIRAKEE)<br/><sub>AI & EDUCATION · INTERNSHIP · REMOTE</sub><br/>AI-generated lesson review · Clarity checks · Structured feedback · Claude & Claude Code workflows</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/miraquill-logo.svg" width="30" height="30" align="absmiddle" alt="Miraquill logo"/> &nbsp; <strong>AI CONTENT REVIEW INTERN</strong> · MIRAQUILL (FORMERLY MIRAKEE)<br/><sub>AI & EDUCATION · INTERNSHIP · REMOTE</sub><br/>AI-generated lesson review · Clarity checks · Structured feedback · Claude & Claude Code workflows</td>
 </tr>
 <tr>
 <td align="right"><sub>DEC 2026<br/>— PRESENT</sub></td>

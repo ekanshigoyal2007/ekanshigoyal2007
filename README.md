@@ -211,7 +211,16 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <sub>Currently strengthening my foundations in C and Java.</sub>
 
-<h2>05 / CERTIFICATIONS & TECHNICAL ACHIEVEMENTS <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/galaxy-accent.svg" alt="Small spiral galaxy"/></h2>
+
+<h2>05 / IDENTITY CARD <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/galaxy-accent.svg" alt="Small spiral galaxy"/></h2>
+
+<div align="center">
+
+<img src="assets/ekanshi-identity-card.svg" width="100%" alt="Ekanshi Goyal's Interstellar terminal identity card with a cyan portrait visual and profile information"/>
+
+</div>
+
+<h2>06 / CERTIFICATIONS & TECHNICAL ACHIEVEMENTS <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/galaxy-accent.svg" alt="Small spiral galaxy"/></h2>
 
 <div align="center">
 
@@ -237,7 +246,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 [OPEN THE FULL CREDENTIAL ARCHIVE ↗](CREDENTIALS.md) · [BROWSE / DOWNLOAD THE COMPLETE GOOGLE DRIVE COLLECTION ↗](https://drive.google.com/drive/folders/1jeH-cVMDcA9ob7UC2TMcDx5eWYUzxLoG?usp=sharing)
 
-<h2>06 / MISSION TELEMETRY <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
+<h2>07 / MISSION TELEMETRY <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 
 <div align="center">
 
@@ -247,7 +256,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 </div>
 
-<h2>07 / COMPANIES I'D LOVE TO WORK WITH <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
+<h2>08 / COMPANIES I'D LOVE TO WORK WITH <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
 
 <div align="center">
 
@@ -255,7 +264,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 </div>
 
-<h2>08 / CONNECT <img align="right" width="56" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/star-cluster.svg" alt="Distant star cluster"/></h2>
+<h2>09 / CONNECT <img align="right" width="56" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/star-cluster.svg" alt="Distant star cluster"/></h2>
 
 I’m interested in **software engineering, AI-integrated applications, backend/frontend development, and meaningful technical collaboration**.
 

@@ -1,0 +1,37 @@
+name: Render identity card PNG
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/ekanshi-identity-card.svg"
+      - ".github/workflows/render-identity-card.yml"
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install SVG renderer
+        run: pip install cairosvg
+      - name: Render SVG to PNG
+        run: |
+          python - <<'PY'
+          import cairosvg
+          cairosvg.svg2png(
+              url="assets/ekanshi-identity-card.svg",
+              write_to="assets/ekanshi-identity-card.png",
+              output_width=1200,
+              output_height=660
+          )
+          PY
+      - name: Point README to PNG and commit
+        run: |
+          sed -i 's#https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/ekanshi-identity-card.svg#https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/ekanshi-identity-card.png#g' README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ekanshi-identity-card.png README.md
+          git diff --cached --quiet || (git commit -m "Render identity card as PNG for GitHub profile" && git push)

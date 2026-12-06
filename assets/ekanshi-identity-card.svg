@@ -18,82 +18,9 @@
 <!-- left visual panel -->
 <rect x="26" y="94" width="432" height="530" rx="20" fill="#020b16" stroke="#1cc7df" stroke-width="2.5" filter="url(#glow)"/>
 <g clip-path="url(#portrait)">
- <rect x="32" y="112" width="420" height="500" fill="#031020"/>
- <rect x="32" y="112" width="420" height="500" fill="url(#dots)"/>
- <!-- back hair silhouette -->
- <g fill="none" stroke="#1bc5df" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M119 588 C104 532 109 468 126 406 C139 354 132 298 145 245 C155 195 191 153 238 143 C284 132 329 152 351 187 C378 225 381 271 386 314 C393 364 412 411 416 466 C421 516 419 562 436 600" stroke-width="3" opacity=".75"/>
-  <path d="M132 585 C119 524 127 467 143 418 C157 373 150 322 158 265 C166 207 198 168 240 157 C285 146 323 166 345 201 C369 240 367 282 374 326 C382 379 402 423 406 474 C410 524 405 563 423 603" stroke-width="1.7" opacity=".55"/>
-  <!-- hair crown and side swept fringe -->
-  <path d="M145 282 C142 224 174 166 229 151 C281 136 333 163 357 207 C370 232 374 258 379 289 C355 254 333 226 302 207 C273 189 238 185 211 202 C183 219 170 252 164 287" stroke-width="3.2" filter="url(#glow)"/>
-  <path d="M155 263 C167 205 205 164 251 158 C299 151 339 185 357 226" stroke-width="1.4" opacity=".7"/>
-  <path d="M176 234 C204 186 250 174 287 185 C318 194 344 222 358 251" stroke-width="1.5" opacity=".65"/>
-  <path d="M188 218 C218 184 254 184 284 193 C312 202 334 225 348 249" stroke-width="1.2" opacity=".6"/>
-  <path d="M174 275 C183 236 205 211 235 203 C261 196 290 205 314 221 C330 232 344 249 356 268" stroke-width="2.4"/>
-  <path d="M160 301 C164 266 182 237 208 222 C232 208 262 210 285 222" stroke-width="1.6" opacity=".7"/>
-  <!-- left long wavy hair -->
-  <path d="M164 260 C145 302 146 340 159 370 C173 401 159 426 137 454 C117 480 112 513 126 542 C137 565 127 585 111 610" stroke-width="3"/>
-  <path d="M179 273 C164 311 166 340 179 368 C192 396 185 424 160 454 C140 478 137 505 149 531 C160 556 151 585 138 610" stroke-width="2.2"/>
-  <path d="M194 278 C182 315 187 342 201 369 C215 396 210 425 188 454 C168 481 169 511 181 535 C193 560 185 584 173 609" stroke-width="1.7" opacity=".8"/>
-  <path d="M143 374 C117 400 114 429 129 450 C143 469 141 487 121 506" stroke-width="1.5" opacity=".7"/>
-  <path d="M154 411 C133 433 132 452 148 470 C162 487 158 510 144 528" stroke-width="1.5" opacity=".65"/>
-  <path d="M179 455 C154 479 156 502 172 521 C188 541 181 565 167 584" stroke-width="1.5" opacity=".65"/>
-  <!-- right hair fall -->
-  <path d="M342 221 C373 257 378 303 367 344 C358 378 370 412 392 445 C412 475 410 519 426 554" stroke-width="2.7"/>
-  <path d="M358 249 C385 290 382 326 377 360 C371 393 391 426 408 454 C426 484 423 529 440 572" stroke-width="1.7" opacity=".7"/>
-  <path d="M370 293 C390 331 383 363 391 396 C398 430 421 449 431 483" stroke-width="1.4" opacity=".65"/>
- </g>
- <!-- face, ears and neck -->
- <g fill="none" stroke="#42e5f4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
-  <path d="M190 260 C188 291 190 330 203 359 C218 392 246 414 278 416 C311 417 340 396 356 364 C369 337 371 296 360 260" stroke-width="2.6"/>
-  <path d="M189 294 C177 282 170 291 174 312 C178 330 185 337 197 333" stroke-width="1.8" opacity=".8"/>
-  <path d="M358 294 C371 283 381 293 376 314 C373 330 367 337 356 334" stroke-width="1.8" opacity=".8"/>
-  <path d="M214 385 C229 410 238 433 236 456 C234 474 218 487 200 495" stroke-width="2.1"/>
-  <path d="M330 397 C328 426 338 451 357 466 C372 478 390 488 403 505" stroke-width="2.1"/>
-  <!-- glasses -->
-  <path d="M190 302 C210 291 242 290 262 301 C270 307 272 316 268 335 C264 355 252 367 232 367 C211 367 198 355 194 337 Z" stroke-width="2.8"/>
-  <path d="M274 307 C292 294 325 292 346 302 C354 307 355 318 351 338 C347 357 334 368 315 368 C294 368 282 355 278 337 Z" stroke-width="2.8"/>
-  <path d="M267 309 C272 306 277 306 282 309" stroke-width="2.5"/>
-  <path d="M190 307 L179 301" stroke-width="2"/>
-  <path d="M348 304 L361 297" stroke-width="2"/>
-  <!-- nose and lips -->
-  <path d="M278 329 C273 341 269 349 274 352 C279 355 286 353 290 350" stroke-width="1.7"/>
-  <path d="M253 378 C266 372 288 372 302 378 C292 389 278 395 266 390 C260 387 256 383 253 378 Z" stroke-width="2"/>
-  <path d="M259 379 C273 381 287 380 299 378" stroke-width="1.2"/>
-  <!-- neck and shoulders -->
-  <path d="M235 454 C236 474 223 490 203 502 C174 517 142 530 116 552" stroke-width="2.2"/>
-  <path d="M356 466 C356 484 372 499 394 512" stroke-width="2.2"/>
-  <!-- collarbones -->
-  <path d="M223 498 C250 518 287 522 318 507 C332 501 342 494 353 488" stroke-width="1.4" opacity=".8"/>
- </g>
- <!-- torso / outfit -->
- <g fill="none" stroke="#23cde5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M116 550 C145 523 179 510 205 500 C225 523 250 535 280 537 C312 537 339 520 358 497 C390 510 414 534 432 568 L446 612 L56 612 C68 585 87 564 116 550 Z" stroke-width="2.5"/>
-  <path d="M151 532 C175 548 202 556 231 559 C268 564 309 555 340 532" stroke-width="1.5" opacity=".75"/>
-  <path d="M194 526 C207 552 216 579 214 612 M356 514 C338 548 332 579 337 612" stroke-width="1.5" opacity=".7"/>
-  <path d="M199 546 C237 565 300 566 340 546 L326 612 H208 Z" stroke-width="1.8"/>
-  <path d="M209 575 C245 588 292 589 330 575 M210 592 C247 605 294 606 330 592" stroke-width="1.1" opacity=".6"/>
-  <!-- sheer sleeve / shoulder lines -->
-  <path d="M115 552 C99 566 87 585 78 612 M392 524 C411 548 420 578 424 612" stroke-width="1.7" opacity=".75"/>
-  <!-- bag strap over right shoulder -->
-  <path d="M365 492 C389 489 408 505 417 532 C431 572 431 593 443 612" stroke-width="4"/>
-  <path d="M375 490 C399 493 415 516 424 546 C435 579 438 599 450 612" stroke-width="1.5" opacity=".75"/>
-  <!-- chain links -->
-  <g stroke-width="1.8">
-   <ellipse cx="392" cy="508" rx="4" ry="7" transform="rotate(-20 392 508)"/>
-   <ellipse cx="399" cy="525" rx="4" ry="7" transform="rotate(-20 399 525)"/>
-   <ellipse cx="405" cy="542" rx="4" ry="7" transform="rotate(-20 405 542)"/>
-   <ellipse cx="411" cy="559" rx="4" ry="7" transform="rotate(-20 411 559)"/>
-   <ellipse cx="417" cy="576" rx="4" ry="7" transform="rotate(-20 417 576)"/>
-  </g>
-  <!-- necklace -->
-  <path d="M226 494 C244 518 270 529 295 521 C315 515 330 501 343 483" stroke-width="1.8"/>
-  <path d="M281 526 L286 535 L291 526" stroke-width="1.5"/>
-  <circle cx="286" cy="537" r="4" stroke-width="1.7"/>
- </g>
- <!-- crisp hologram scan overlay -->
- <rect x="32" y="112" width="420" height="500" fill="url(#scan)" opacity=".55"/>
+ <image href="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/ekanshi-hologram-portrait.png" x="32" y="112" width="420" height="500" preserveAspectRatio="xMidYMid slice"/>
 </g>
+
 <!-- right info panel -->
 <rect x="478" y="94" width="696" height="530" rx="20" fill="#020b16" stroke="#1cc7df" stroke-width="2.5" filter="url(#glow)"/>
 <text x="504" y="128" fill="#43ddec" font-family="monospace" font-size="16" letter-spacing="2">SYSTEM.INFO</text>

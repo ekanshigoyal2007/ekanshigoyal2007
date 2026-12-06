@@ -216,7 +216,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <div align="center">
 
-<img src="assets/ekanshi-identity-card.svg" width="100%" alt="Ekanshi Goyal's Interstellar terminal identity card with a cyan portrait visual and profile information"/>
+<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/ekanshi-identity-card.svg" width="100%" alt="Ekanshi Goyal's Interstellar terminal identity card with a cyan portrait visual and profile information"/>
 
 </div>
 

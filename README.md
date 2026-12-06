@@ -255,11 +255,3 @@ A single-page personal profile experience with custom styling, an interactive do
 <sub>Public GitHub data · Automatically refreshed by GitHub Actions.</sub>
 
 </div>
-
-<h2>08 / COMPANIES I'D LOVE TO WORK WITH <img align="right" width="58" src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/orbit-accent.svg" alt="Orbital planet"/></h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/companies-network.svg" width="100%" alt="Curated company logos across AI, global technology, developer tools and India's technology ecosystem"/>
-
-</div>

@@ -129,7 +129,7 @@ Developing responsive interfaces and improving user flows.
 <tr>
 <td align="right"><sub>OCT 16 2026<br/>— DEC 15 2026</sub></td>
 <td align="center"><sub>●<br/>│</sub></td>
-<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/convitrust-logo.svg" width="30" height="30" align="absmiddle" alt="ConviTrust logo"/> &nbsp; <strong>PRODUCT MANAGEMENT INTERN</strong> · CONVITRUST<br/><sub>PRODUCT · INTERNSHIP · REMOTE</sub><br/>Product discovery · User needs · Feature planning · Requirements · Onboarding & navigation concepts · Brand experience</td>
+<td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/convitrust-logo.svg" width="30" height="30" align="absmiddle" alt="ConviTrust logo"/> &nbsp; <strong>PRODUCT MANAGEMENT INTERN</strong> · CONVITRUST<br/><sub>PRODUCT · INTERNSHIP · REMOTE</sub><br/>Product discovery · User needs · Feature planning · Requirements · Onboarding & navigation concepts · Brand experience<br/><a href="https://drive.google.com/file/d/1b5I6BDOTN3AKjb4bTX4ZYPlpJVexVE8q/view?usp=sharing">VIEW EXPERIENCE LETTER ↗</a></td>
 </tr>
 <tr>
 <td align="right"><sub>NOV 2026<br/>— 1 MONTH</sub></td>

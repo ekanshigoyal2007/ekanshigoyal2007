@@ -34,7 +34,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate telemetry SVG
+      - name: Install dashboard renderer
+        run: python -m pip install --disable-pip-version-check Pillow
+
+      - name: Generate telemetry and dashboard
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -43,7 +46,7 @@ jobs:
 
       - name: Commit updated telemetry
         run: |
-          git add assets/mission-telemetry.svg assets/interstellar-achievements.svg
+          git add assets/mission-telemetry.svg assets/interstellar-achievements.svg assets/interstellar-achievements.png
 
           if git diff --cached --quiet; then
             echo "Telemetry has not changed; no commit needed."

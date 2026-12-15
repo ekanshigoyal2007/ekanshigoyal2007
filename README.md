@@ -250,7 +250,7 @@ A single-page personal profile experience with custom styling, an interactive do
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/interstellar-achievements.svg?v=reference-redesign-20261215" width="100%" alt="Automatically refreshed Interstellar dashboard showing public GitHub milestones, with a galaxy and astronaut backdrop"/>
+<img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/interstellar-achievements.svg?v=clean-photo-background-20261215" width="100%" alt="Automatically refreshed Interstellar dashboard showing public GitHub milestones, with a galaxy and astronaut backdrop"/>
 
 <sub>Daily refresh · Public GitHub data · Custom profile milestones, not official GitHub badges.</sub>
 

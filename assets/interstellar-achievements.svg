@@ -1,162 +1,423 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Interstellar Achievements Dashboard — ekanshigoyal2007</title>
-<desc id="desc">A live, automatically refreshed dashboard of public GitHub profile statistics and activity milestones. Custom profile signals, not official GitHub badges.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Interstellar Achievements Dashboard</title>
+<desc id="desc">A trophy-wall style live GitHub profile dashboard with a cosmic galaxy, planets, mountains and astronaut.</desc>
 <defs>
-<linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08071b"/><stop offset=".55" stop-color="#17103b"/><stop offset="1" stop-color="#08091d"/></linearGradient>
-<radialGradient id="nebula"><stop stop-color="#9b36df" stop-opacity=".48"/><stop offset="1" stop-color="#4b22a8" stop-opacity="0"/></radialGradient>
-<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#251448" stop-opacity=".9"/><stop offset="1" stop-color="#0c1029" stop-opacity=".94"/></linearGradient>
-<filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+<linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080516"/><stop offset=".5" stop-color="#1a0736"/><stop offset="1" stop-color="#05091d"/></linearGradient>
+<radialGradient id="nebula"><stop stop-color="#e04bff" stop-opacity=".7"/><stop offset=".35" stop-color="#7525d8" stop-opacity=".38"/><stop offset="1" stop-color="#33105c" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4b7"/><stop offset=".35" stop-color="#ffc45e"/><stop offset=".7" stop-color="#c66a23"/><stop offset="1" stop-color="#fff0ad"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".45" stop-color="#a7c8ff"/><stop offset="1" stop-color="#536bca"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ff"/><stop offset=".4" stop-color="#c47aff"/><stop offset="1" stop-color="#5425a9"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efffff"/><stop offset=".45" stop-color="#6edaff"/><stop offset="1" stop-color="#3548ad"/></linearGradient>
+<filter id="haze"><feGaussianBlur stdDeviation="8"/></filter>
+<linearGradient id="cup0metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#ffb65f"/><stop offset=".65" stop-color="gold"/><stop offset="1" stop-color="#ffb65f"/></linearGradient><filter id="cup0glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup1metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#d4a7ff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#d4a7ff"/></linearGradient><filter id="cup1glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup2metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#83d8ff"/><stop offset=".65" stop-color="silver"/><stop offset="1" stop-color="#83d8ff"/></linearGradient><filter id="cup2glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup3metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#db9cff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#db9cff"/></linearGradient><filter id="cup3glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup4metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#ff9c55"/><stop offset=".65" stop-color="gold"/><stop offset="1" stop-color="#ff9c55"/></linearGradient><filter id="cup4glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup5metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#79d9ff"/><stop offset=".65" stop-color="blue"/><stop offset="1" stop-color="#79d9ff"/></linearGradient><filter id="cup5glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup6metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#6cbcff"/><stop offset=".65" stop-color="blue"/><stop offset="1" stop-color="#6cbcff"/></linearGradient><filter id="cup6glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup7metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#c29aff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#c29aff"/></linearGradient><filter id="cup7glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup8metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#ffcb70"/><stop offset=".65" stop-color="gold"/><stop offset="1" stop-color="#ffcb70"/></linearGradient><filter id="cup8glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup9metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#d1a4ff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#d1a4ff"/></linearGradient><filter id="cup9glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup10metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#c99aff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#c99aff"/></linearGradient><filter id="cup10glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="cup11metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#c7a8ff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#c7a8ff"/></linearGradient><filter id="cup11glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="680" rx="22" fill="url(#space)"/>
-<ellipse cx="240" cy="130" rx="310" ry="180" fill="url(#nebula)"/>
-<ellipse cx="1020" cy="210" rx="280" ry="210" fill="url(#nebula)"/>
-<g fill="#fff"><circle cx="54" cy="64" r="1.6"/><circle cx="130" cy="32" r="1"/><circle cx="211" cy="93" r="1.3"/><circle cx="309" cy="38" r="1"/><circle cx="415" cy="77" r="1.4"/><circle cx="516" cy="26" r="1"/><circle cx="630" cy="88" r="1.4"/><circle cx="744" cy="40" r="1"/><circle cx="850" cy="72" r="1.3"/><circle cx="962" cy="31" r="1"/><circle cx="1102" cy="89" r="1.5"/><circle cx="1150" cy="42" r="1"/><circle cx="75" cy="270" r="1"/><circle cx="1120" cy="300" r="1.2"/></g>
-<g fill="none" stroke="#d9a5ff" stroke-opacity=".45"><path d="M-30 160C80 40 160 20 280 65S430 180 510 125"/><path d="M760 18C850 95 1000 110 1240 20" stroke-width="2"/><path d="M18 594C210 530 330 610 510 670"/></g>
-<circle cx="72" cy="168" r="76" fill="#172d63" stroke="#a6a7ff" stroke-opacity=".8" stroke-width="2"/>
-<path d="M8 139Q70 95 139 127M5 178Q70 145 142 171" fill="none" stroke="#b9b4ff" stroke-opacity=".5" stroke-width="5"/>
-<g transform="translate(1090 102)"><ellipse rx="76" ry="28" transform="rotate(-28)" fill="none" stroke="#a75bff" stroke-width="9" stroke-opacity=".55"/><ellipse rx="54" ry="20" transform="rotate(38)" fill="none" stroke="#e2b7ff" stroke-width="4" stroke-opacity=".5"/><circle r="13" fill="#fff0ff"/><circle r="5" fill="#fff"/></g>
-<g transform="translate(1090 520)" opacity=".56" stroke="#d7c7ff" stroke-width="3" fill="#171b3e"><path d="M-18 18Q-55 28-57 76L-49 104H-5L8 73L25 102H62L53 62Q47 30 18 17Z"/><circle cx="-2" cy="-28" r="34" fill="#27315c"/><path d="M-27 -34Q-6 -58 22 -35L23 -10Q-1 4-25 -12Z" fill="#9a7fe3" stroke="#e6d6ff"/><path d="M-43 53L-74 82L-65 94L-30 72M38 51L72 76L64 91L28 70" fill="none"/><rect x="-48" y="30" width="92" height="38" rx="9" fill="#342a68"/><path d="M-29 39H26M-28 51H19" stroke="#9bdbff" stroke-width="2"/></g>
-<rect x="28" y="18" width="1144" height="644" rx="20" fill="none" stroke="#a96bff" stroke-opacity=".52"/>
-<text x="600" y="47" text-anchor="middle" fill="#d8b7ff" font-size="12" letter-spacing="5" font-family="Arial">G I T H U B</text>
-<text x="600" y="83" text-anchor="middle" fill="#ffffff" font-size="31" font-weight="800" letter-spacing="4" font-family="Arial">ACHIEVEMENTS DASHBOARD</text>
-<text x="600" y="108" text-anchor="middle" fill="#d8b7ff" font-size="13" letter-spacing="4" font-family="Arial">ekanshigoyal2007</text>
-<path d="M80 123H1120" stroke="#b77bff" stroke-opacity=".55"/>
+<rect width="1200" height="660" rx="22" fill="url(#space)"/>
+<ellipse cx="230" cy="150" rx="390" ry="260" fill="url(#nebula)"/>
+<ellipse cx="1040" cy="175" rx="300" ry="240" fill="url(#nebula)"/>
+<ellipse cx="640" cy="610" rx="520" ry="160" fill="url(#nebula)" opacity=".55"/>
+<g fill="none" stroke-linecap="round"><path d="M760 120 C860 10 1000 25 1090 95 C1170 160 1080 240 990 215 C930 198 940 125 1000 111" stroke="#d35bff" stroke-width="22" stroke-opacity=".16"/><path d="M735 125 C850 15 1000 5 1115 100 C1205 180 1085 270 975 230" stroke="#9c54ff" stroke-width="4" stroke-opacity=".45"/><path d="M770 155 C870 55 980 45 1065 115" stroke="#ffc4ff" stroke-width="2" stroke-opacity=".55"/></g>
+<circle cx="70" cy="195" r="92" fill="#16295b" stroke="#9a9bff" stroke-width="2"/><path d="M-20 169Q65 115 158 159M-18 214Q66 168 160 211" stroke="#c7b6ff" stroke-width="5" stroke-opacity=".4" fill="none"/>
+<circle cx="175" cy="276" r="24" fill="#55447c" stroke="#c5aaff" stroke-opacity=".6"/>
+<circle cx="40" cy="490" r="0.6" fill="#fff" opacity="0.76"/>
+<circle cx="303" cy="54" r="0.8" fill="#fff" opacity="0.87"/>
+<circle cx="1111" cy="247" r="0.8" fill="#fff" opacity="0.39"/>
+<circle cx="82" cy="72" r="0.8" fill="#fff" opacity="0.44"/>
+<circle cx="931" cy="548" r="1.3" fill="#fff" opacity="0.42"/>
+<circle cx="205" cy="130" r="0.6" fill="#fff" opacity="0.76"/>
+<circle cx="840" cy="359" r="0.8" fill="#fff" opacity="0.42"/>
+<circle cx="817" cy="383" r="1.6" fill="#fff" opacity="0.87"/>
+<circle cx="445" cy="232" r="1.3" fill="#fff" opacity="0.65"/>
+<circle cx="1136" cy="71" r="0.6" fill="#fff" opacity="0.80"/>
+<circle cx="743" cy="147" r="0.8" fill="#fff" opacity="0.39"/>
+<circle cx="785" cy="41" r="0.6" fill="#fff" opacity="0.74"/>
+<circle cx="913" cy="233" r="0.8" fill="#fff" opacity="0.78"/>
+<circle cx="767" cy="208" r="1" fill="#fff" opacity="0.68"/>
+<circle cx="463" cy="503" r="0.6" fill="#fff" opacity="0.46"/>
+<circle cx="615" cy="352" r="1.6" fill="#fff" opacity="0.54"/>
+<circle cx="662" cy="228" r="0.6" fill="#fff" opacity="0.77"/>
+<circle cx="642" cy="190" r="1.6" fill="#fff" opacity="0.67"/>
+<circle cx="1132" cy="312" r="0.6" fill="#fff" opacity="0.40"/>
+<circle cx="73" cy="625" r="1" fill="#fff" opacity="0.72"/>
+<circle cx="210" cy="418" r="1" fill="#fff" opacity="0.85"/>
+<circle cx="418" cy="126" r="1.3" fill="#fff" opacity="0.42"/>
+<circle cx="698" cy="465" r="1.3" fill="#fff" opacity="0.77"/>
+<circle cx="1165" cy="130" r="1" fill="#fff" opacity="0.36"/>
+<circle cx="259" cy="208" r="0.8" fill="#fff" opacity="0.50"/>
+<circle cx="326" cy="497" r="0.6" fill="#fff" opacity="0.60"/>
+<circle cx="1063" cy="294" r="1" fill="#fff" opacity="0.89"/>
+<circle cx="1019" cy="614" r="0.6" fill="#fff" opacity="0.81"/>
+<circle cx="1009" cy="151" r="1.6" fill="#fff" opacity="0.72"/>
+<circle cx="65" cy="270" r="1.3" fill="#fff" opacity="0.76"/>
+<circle cx="977" cy="367" r="0.8" fill="#fff" opacity="0.31"/>
+<circle cx="783" cy="606" r="1" fill="#fff" opacity="0.57"/>
+<circle cx="107" cy="145" r="0.6" fill="#fff" opacity="0.64"/>
+<circle cx="117" cy="638" r="0.8" fill="#fff" opacity="0.77"/>
+<circle cx="626" cy="198" r="1.6" fill="#fff" opacity="0.57"/>
+<circle cx="1066" cy="546" r="1.6" fill="#fff" opacity="0.54"/>
+<circle cx="1088" cy="209" r="1.6" fill="#fff" opacity="0.58"/>
+<circle cx="971" cy="343" r="0.8" fill="#fff" opacity="0.52"/>
+<circle cx="1085" cy="365" r="0.8" fill="#fff" opacity="0.87"/>
+<circle cx="791" cy="603" r="0.8" fill="#fff" opacity="0.33"/>
+<circle cx="258" cy="445" r="0.8" fill="#fff" opacity="0.38"/>
+<circle cx="794" cy="324" r="0.8" fill="#fff" opacity="0.56"/>
+<circle cx="643" cy="564" r="1.6" fill="#fff" opacity="0.45"/>
+<circle cx="566" cy="48" r="0.6" fill="#fff" opacity="0.58"/>
+<circle cx="576" cy="275" r="1.6" fill="#fff" opacity="0.42"/>
+<circle cx="760" cy="225" r="1.3" fill="#fff" opacity="0.32"/>
+<circle cx="923" cy="403" r="0.8" fill="#fff" opacity="0.44"/>
+<circle cx="674" cy="363" r="1" fill="#fff" opacity="0.72"/>
+<circle cx="769" cy="125" r="0.8" fill="#fff" opacity="0.34"/>
+<circle cx="525" cy="501" r="1.3" fill="#fff" opacity="0.57"/>
+<circle cx="583" cy="195" r="1.3" fill="#fff" opacity="0.32"/>
+<circle cx="1003" cy="167" r="1" fill="#fff" opacity="0.78"/>
+<circle cx="26" cy="10" r="1" fill="#fff" opacity="0.53"/>
+<circle cx="597" cy="317" r="0.8" fill="#fff" opacity="0.65"/>
+<circle cx="841" cy="248" r="0.8" fill="#fff" opacity="0.66"/>
+<circle cx="1122" cy="337" r="0.6" fill="#fff" opacity="0.70"/>
+<circle cx="399" cy="31" r="1" fill="#fff" opacity="0.84"/>
+<circle cx="1023" cy="323" r="1.3" fill="#fff" opacity="0.61"/>
+<circle cx="546" cy="326" r="1.3" fill="#fff" opacity="0.54"/>
+<circle cx="452" cy="577" r="0.8" fill="#fff" opacity="0.76"/>
+<circle cx="113" cy="594" r="0.8" fill="#fff" opacity="0.88"/>
+<circle cx="505" cy="59" r="1.3" fill="#fff" opacity="0.71"/>
+<circle cx="677" cy="289" r="0.6" fill="#fff" opacity="0.78"/>
+<circle cx="141" cy="345" r="0.8" fill="#fff" opacity="0.74"/>
+<circle cx="890" cy="154" r="0.6" fill="#fff" opacity="0.49"/>
+<circle cx="106" cy="428" r="0.8" fill="#fff" opacity="0.62"/>
+<circle cx="917" cy="569" r="0.8" fill="#fff" opacity="0.35"/>
+<circle cx="1025" cy="494" r="1.3" fill="#fff" opacity="0.46"/>
+<circle cx="994" cy="13" r="1" fill="#fff" opacity="0.44"/>
+<circle cx="198" cy="486" r="1" fill="#fff" opacity="0.33"/>
+<circle cx="1180" cy="411" r="1" fill="#fff" opacity="0.67"/>
+<circle cx="429" cy="438" r="0.8" fill="#fff" opacity="0.87"/>
+<circle cx="928" cy="49" r="1.3" fill="#fff" opacity="0.57"/>
+<circle cx="837" cy="149" r="1.6" fill="#fff" opacity="0.85"/>
+<circle cx="891" cy="255" r="1.6" fill="#fff" opacity="0.45"/>
+<circle cx="201" cy="474" r="0.6" fill="#fff" opacity="0.38"/>
+<circle cx="643" cy="210" r="0.8" fill="#fff" opacity="0.69"/>
+<circle cx="974" cy="244" r="1" fill="#fff" opacity="0.50"/>
+<circle cx="877" cy="330" r="1" fill="#fff" opacity="0.66"/>
+<circle cx="875" cy="360" r="0.6" fill="#fff" opacity="0.41"/>
+<circle cx="478" cy="276" r="0.8" fill="#fff" opacity="0.37"/>
+<circle cx="236" cy="327" r="1" fill="#fff" opacity="0.70"/>
+<circle cx="937" cy="452" r="0.8" fill="#fff" opacity="0.35"/>
+<circle cx="208" cy="351" r="1.6" fill="#fff" opacity="0.82"/>
+<circle cx="991" cy="370" r="0.8" fill="#fff" opacity="0.71"/>
+<circle cx="1002" cy="169" r="0.6" fill="#fff" opacity="0.45"/>
+<circle cx="673" cy="331" r="1" fill="#fff" opacity="0.63"/>
+<circle cx="680" cy="133" r="1.6" fill="#fff" opacity="0.79"/>
+<circle cx="482" cy="574" r="1.6" fill="#fff" opacity="0.66"/>
+<circle cx="379" cy="280" r="0.8" fill="#fff" opacity="0.63"/>
+<circle cx="811" cy="618" r="1.3" fill="#fff" opacity="0.63"/>
+<circle cx="545" cy="86" r="1.6" fill="#fff" opacity="0.40"/>
+<circle cx="307" cy="495" r="1.6" fill="#fff" opacity="0.73"/>
+<circle cx="306" cy="446" r="1.3" fill="#fff" opacity="0.88"/>
+<circle cx="367" cy="481" r="1.6" fill="#fff" opacity="0.38"/>
+<circle cx="743" cy="408" r="1.3" fill="#fff" opacity="0.84"/>
+<circle cx="1002" cy="354" r="0.6" fill="#fff" opacity="0.60"/>
+<circle cx="399" cy="149" r="1.3" fill="#fff" opacity="0.81"/>
+<circle cx="346" cy="222" r="0.6" fill="#fff" opacity="0.74"/>
+<circle cx="1032" cy="364" r="0.8" fill="#fff" opacity="0.77"/>
+<circle cx="160" cy="624" r="1" fill="#fff" opacity="0.79"/>
+<circle cx="148" cy="110" r="0.6" fill="#fff" opacity="0.79"/>
+<circle cx="727" cy="590" r="0.8" fill="#fff" opacity="0.44"/>
+<circle cx="773" cy="433" r="1.3" fill="#fff" opacity="0.48"/>
+<circle cx="121" cy="314" r="1.3" fill="#fff" opacity="0.79"/>
+<circle cx="148" cy="108" r="1.3" fill="#fff" opacity="0.40"/>
+<circle cx="617" cy="175" r="0.6" fill="#fff" opacity="0.51"/>
+<circle cx="1126" cy="157" r="1.3" fill="#fff" opacity="0.88"/>
+<circle cx="221" cy="343" r="0.8" fill="#fff" opacity="0.45"/>
+<circle cx="982" cy="377" r="1.6" fill="#fff" opacity="0.55"/>
+<circle cx="354" cy="279" r="0.6" fill="#fff" opacity="0.68"/>
+<circle cx="508" cy="229" r="1.6" fill="#fff" opacity="0.31"/>
+<circle cx="230" cy="297" r="0.8" fill="#fff" opacity="0.59"/>
+<circle cx="719" cy="477" r="0.8" fill="#fff" opacity="0.47"/>
+<circle cx="763" cy="248" r="1" fill="#fff" opacity="0.69"/>
+<path d="M0 585L75 520L130 554L210 485L285 555L365 505L445 580L520 536L600 588L690 540L760 590L850 535L940 588L1030 520L1110 565L1200 490V660H0Z" fill="#080b20" stroke="#7865c7" stroke-opacity=".7" stroke-width="2"/>
+<path d="M0 614L90 574L170 610L280 556L390 623L500 580L620 631L740 578L850 625L970 572L1080 620L1200 566" fill="none" stroke="#a78cff" stroke-opacity=".45" stroke-width="3"/>
+<g transform="translate(1110 493)" opacity=".86" stroke="#d9caff" stroke-width="3" stroke-linejoin="round">
+<path d="M-34 0Q-78 14-83 80L-65 124L-12 118L6 74L32 119L82 111L70 48Q62 7 24 -3Z" fill="#24204b"/>
+<path d="M-27 11L-48 60L-34 88L-9 63L2 21M26 16L50 56L40 84L13 64" fill="#4a397c"/>
+<circle cx="-4" cy="-48" r="43" fill="#262b62" stroke="#f0dfff" stroke-width="4"/>
+<path d="M-37 -60Q-7 -92 29 -61L32 -35Q-4 -9-34 -31Z" fill="#7d6bcb" stroke="#b8dfff" stroke-width="3"/>
+<path d="M-29 -55Q-5 -77 22 -55" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="4"/>
+<rect x="-49" y="13" width="92" height="48" rx="10" fill="#30245f" stroke="#b9a3ff"/>
+<rect x="-35" y="24" width="28" height="18" rx="3" fill="#83dfff"/><path d="M2 27H29M2 38H25M-24 68L-42 110M28 67L49 112" fill="none" stroke="#d9caff" stroke-width="7"/>
+<path d="M-64 115L-12 115L-20 142H-72ZM34 111L79 109L91 137H43Z" fill="#171a38"/>
+</g>
+<rect x="22" y="16" width="1156" height="628" rx="22" fill="none" stroke="#b778ff" stroke-opacity=".65" stroke-width="1.5"/>
+<text x="600" y="39" text-anchor="middle" fill="#ead8ff" font-family="Arial" font-size="11" letter-spacing="6">G I T H U B</text>
+<text x="600" y="73" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="30" font-weight="800" letter-spacing="4">ACHIEVEMENTS DASHBOARD</text>
+<text x="600" y="96" text-anchor="middle" fill="#e2caff" font-family="Arial" font-size="13" letter-spacing="4">✧  e k a n s h i g o y a l 2 0 0 7  ✧</text>
+<path d="M100 108H1100" stroke="#d39bff" stroke-opacity=".65"/>
 
     <g>
-      <rect x="42" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#e6a2ff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="43" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="75" cy="178" r="22" fill="#e6a2ff" fill-opacity=".12" stroke="#e6a2ff" stroke-opacity=".7"/>
-      <text x="75" y="185" text-anchor="middle" font-size="22" fill="#e6a2ff" font-family="Segoe UI Symbol,Arial">✦</text>
-      <text x="108" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">STELLAR BUILDER</text>
-      <text x="108" y="197" font-size="19" font-weight="800" fill="#ffffff">Growing explorer</text>
-      <text x="108" y="221" font-size="10" fill="#c8b8e9">Profile activity index · 16 pts</text>
-      <path d="M58 239H290" stroke="#e6a2ff" stroke-opacity=".35"/>
+      <rect x="36" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffbf70" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="39" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M48 213H294" stroke="#ffbf70" stroke-opacity=".35"/>
+      <ellipse cx="87" cy="176" rx="42" ry="45" fill="#ffbf70" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(87 173)" filter="url(#cup0glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#ffbf70" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup0metal)" stroke="#ffbf70" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#ffbf70" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup0metal)" stroke="#ffbf70" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#ffbf70" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#ffbf70"/>
+    </g>
+      <text x="138" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Stellar Builder</text>
+      <text x="138" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Stellar Explorer</text>
+      <text x="138" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Custom activity index · 16 pts</text>
     </g>
 
     <g>
-      <rect x="322" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#d9a5ff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="323" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="355" cy="178" r="22" fill="#d9a5ff" fill-opacity=".12" stroke="#d9a5ff" stroke-opacity=".7"/>
-      <text x="355" y="185" text-anchor="middle" font-size="22" fill="#d9a5ff" font-family="Segoe UI Symbol,Arial">⌘</text>
-      <text x="388" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">MULTILANGUAGE</text>
-      <text x="388" y="197" font-size="19" font-weight="800" fill="#ffffff">2 languages</text>
-      <text x="388" y="221" font-size="10" fill="#c8b8e9">Detected in public repository code</text>
-      <path d="M338 239H570" stroke="#d9a5ff" stroke-opacity=".35"/>
+      <rect x="318" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c7a4ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="321" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M330 213H576" stroke="#c7a4ff" stroke-opacity=".35"/>
+      <ellipse cx="369" cy="176" rx="42" ry="45" fill="#c7a4ff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(369 173)" filter="url(#cup1glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#c7a4ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup1metal)" stroke="#c7a4ff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#c7a4ff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup1metal)" stroke="#c7a4ff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#c7a4ff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#c7a4ff"/>
+    </g>
+      <text x="420" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">MultiLanguage</text>
+      <text x="420" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">2 languages</text>
+      <text x="420" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Detected in public repository code</text>
     </g>
 
     <g>
-      <rect x="602" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#c9a4ff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="603" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="635" cy="178" r="22" fill="#c9a4ff" fill-opacity=".12" stroke="#c9a4ff" stroke-opacity=".7"/>
-      <text x="635" y="185" text-anchor="middle" font-size="22" fill="#c9a4ff" font-family="Segoe UI Symbol,Arial">◷</text>
-      <text x="668" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">LONGTIMEUSER</text>
-      <text x="668" y="197" font-size="19" font-weight="800" fill="#ffffff">87 days</text>
-      <text x="668" y="221" font-size="10" fill="#c8b8e9">GitHub member since Sep 2026</text>
-      <path d="M618 239H850" stroke="#c9a4ff" stroke-opacity=".35"/>
+      <rect x="600" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#86cfff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="603" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M612 213H858" stroke="#86cfff" stroke-opacity=".35"/>
+      <ellipse cx="651" cy="176" rx="42" ry="45" fill="#86cfff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(651 173)" filter="url(#cup2glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#86cfff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup2metal)" stroke="#86cfff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#86cfff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup2metal)" stroke="#86cfff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#86cfff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#86cfff"/>
+    </g>
+      <text x="702" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">LongTimeUser</text>
+      <text x="702" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">87 days</text>
+      <text x="702" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Member since Sep 2026</text>
     </g>
 
     <g>
-      <rect x="882" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#e9a4ff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="883" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="915" cy="178" r="22" fill="#e9a4ff" fill-opacity=".12" stroke="#e9a4ff" stroke-opacity=".7"/>
-      <text x="915" y="185" text-anchor="middle" font-size="22" fill="#e9a4ff" font-family="Segoe UI Symbol,Arial">✧</text>
-      <text x="948" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">NEWUSER</text>
-      <text x="948" y="197" font-size="19" font-weight="800" fill="#ffffff">Joined 2026</text>
-      <text x="948" y="221" font-size="10" fill="#c8b8e9">Your GitHub journey began here</text>
-      <path d="M898 239H1130" stroke="#e9a4ff" stroke-opacity=".35"/>
+      <rect x="882" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d6a0ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="885" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M894 213H1140" stroke="#d6a0ff" stroke-opacity=".35"/>
+      <ellipse cx="933" cy="176" rx="42" ry="45" fill="#d6a0ff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(933 173)" filter="url(#cup3glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#d6a0ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup3metal)" stroke="#d6a0ff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#d6a0ff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup3metal)" stroke="#d6a0ff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#d6a0ff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#d6a0ff"/>
+    </g>
+      <text x="984" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">NewUser</text>
+      <text x="984" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Joined 2026</text>
+      <text x="984" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Your GitHub journey began</text>
     </g>
 
     <g>
-      <rect x="42" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#ffbd8a" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="43" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="75" cy="302" r="22" fill="#ffbd8a" fill-opacity=".12" stroke="#ffbd8a" stroke-opacity=".7"/>
-      <text x="75" y="309" text-anchor="middle" font-size="22" fill="#ffbd8a" font-family="Segoe UI Symbol,Arial">⌁</text>
-      <text x="108" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">COMMITS</text>
-      <text x="108" y="321" font-size="19" font-weight="800" fill="#ffffff">144</text>
-      <text x="108" y="345" font-size="10" fill="#c8b8e9">Public commits indexed by GitHub search</text>
-      <path d="M58 363H290" stroke="#ffbd8a" stroke-opacity=".35"/>
+      <rect x="36" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffad70" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="39" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M48 332H294" stroke="#ffad70" stroke-opacity=".35"/>
+      <ellipse cx="87" cy="295" rx="42" ry="45" fill="#ffad70" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(87 292)" filter="url(#cup4glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#ffad70" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup4metal)" stroke="#ffad70" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#ffad70" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup4metal)" stroke="#ffad70" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#ffad70" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#ffad70"/>
+    </g>
+      <text x="138" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Commits</text>
+      <text x="138" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">146</text>
+      <text x="138" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public commits indexed by GitHub</text>
     </g>
 
     <g>
-      <rect x="322" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#8edcff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="323" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="355" cy="302" r="22" fill="#8edcff" fill-opacity=".12" stroke="#8edcff" stroke-opacity=".7"/>
-      <text x="355" y="309" text-anchor="middle" font-size="22" fill="#8edcff" font-family="Segoe UI Symbol,Arial">⇄</text>
-      <text x="388" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">PULL REQUESTS</text>
-      <text x="388" y="321" font-size="19" font-weight="800" fill="#ffffff">1</text>
-      <text x="388" y="345" font-size="10" fill="#c8b8e9">Public pull requests opened by you</text>
-      <path d="M338 363H570" stroke="#8edcff" stroke-opacity=".35"/>
+      <rect x="318" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#8ddfff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="321" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M330 332H576" stroke="#8ddfff" stroke-opacity=".35"/>
+      <ellipse cx="369" cy="295" rx="42" ry="45" fill="#8ddfff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(369 292)" filter="url(#cup5glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#8ddfff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup5metal)" stroke="#8ddfff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#8ddfff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup5metal)" stroke="#8ddfff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#8ddfff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#8ddfff"/>
+    </g>
+      <text x="420" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">PullRequest</text>
+      <text x="420" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">1</text>
+      <text x="420" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public pull requests opened</text>
     </g>
 
     <g>
-      <rect x="602" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#8edcff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="603" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="635" cy="302" r="22" fill="#8edcff" fill-opacity=".12" stroke="#8edcff" stroke-opacity=".7"/>
-      <text x="635" y="309" text-anchor="middle" font-size="22" fill="#8edcff" font-family="Segoe UI Symbol,Arial">◎</text>
-      <text x="668" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">ISSUES</text>
-      <text x="668" y="321" font-size="19" font-weight="800" fill="#ffffff">0</text>
-      <text x="668" y="345" font-size="10" fill="#c8b8e9">Public issues opened by you</text>
-      <path d="M618 363H850" stroke="#8edcff" stroke-opacity=".35"/>
+      <rect x="600" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#8dcaff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="603" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M612 332H858" stroke="#8dcaff" stroke-opacity=".35"/>
+      <ellipse cx="651" cy="295" rx="42" ry="45" fill="#8dcaff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(651 292)" filter="url(#cup6glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#8dcaff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup6metal)" stroke="#8dcaff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#8dcaff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup6metal)" stroke="#8dcaff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#8dcaff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#8dcaff"/>
+    </g>
+      <text x="702" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Issues</text>
+      <text x="702" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">0</text>
+      <text x="702" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public issues opened</text>
     </g>
 
     <g>
-      <rect x="882" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#c5a5ff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="883" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="915" cy="302" r="22" fill="#c5a5ff" fill-opacity=".12" stroke="#c5a5ff" stroke-opacity=".7"/>
-      <text x="915" y="309" text-anchor="middle" font-size="22" fill="#c5a5ff" font-family="Segoe UI Symbol,Arial">▣</text>
-      <text x="948" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">REPOSITORIES</text>
-      <text x="948" y="321" font-size="19" font-weight="800" fill="#ffffff">3</text>
-      <text x="948" y="345" font-size="10" fill="#c8b8e9">Public repositories you own</text>
-      <path d="M898 363H1130" stroke="#c5a5ff" stroke-opacity=".35"/>
+      <rect x="882" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c6a1ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="885" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M894 332H1140" stroke="#c6a1ff" stroke-opacity=".35"/>
+      <ellipse cx="933" cy="295" rx="42" ry="45" fill="#c6a1ff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(933 292)" filter="url(#cup7glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#c6a1ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup7metal)" stroke="#c6a1ff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#c6a1ff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup7metal)" stroke="#c6a1ff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#c6a1ff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#c6a1ff"/>
+    </g>
+      <text x="984" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Repositories</text>
+      <text x="984" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">3</text>
+      <text x="984" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public repositories you own</text>
     </g>
 
     <g>
-      <rect x="42" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#ffd18b" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="43" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="75" cy="426" r="22" fill="#ffd18b" fill-opacity=".12" stroke="#ffd18b" stroke-opacity=".7"/>
-      <text x="75" y="433" text-anchor="middle" font-size="22" fill="#ffd18b" font-family="Segoe UI Symbol,Arial">★</text>
-      <text x="108" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">STARS</text>
-      <text x="108" y="445" font-size="19" font-weight="800" fill="#ffffff">2</text>
-      <text x="108" y="469" font-size="10" fill="#c8b8e9">Stars earned across owned public repos</text>
-      <path d="M58 487H290" stroke="#ffd18b" stroke-opacity=".35"/>
+      <rect x="36" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffd37c" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="39" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M48 451H294" stroke="#ffd37c" stroke-opacity=".35"/>
+      <ellipse cx="87" cy="414" rx="42" ry="45" fill="#ffd37c" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(87 411)" filter="url(#cup8glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#ffd37c" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup8metal)" stroke="#ffd37c" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#ffd37c" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup8metal)" stroke="#ffd37c" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#ffd37c" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#ffd37c"/>
+    </g>
+      <text x="138" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Stars</text>
+      <text x="138" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">2</text>
+      <text x="138" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Stars across owned public repositories</text>
     </g>
 
     <g>
-      <rect x="322" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#d3b0ff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="323" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="355" cy="426" r="22" fill="#d3b0ff" fill-opacity=".12" stroke="#d3b0ff" stroke-opacity=".7"/>
-      <text x="355" y="433" text-anchor="middle" font-size="22" fill="#d3b0ff" font-family="Segoe UI Symbol,Arial">♧</text>
-      <text x="388" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">FOLLOWERS</text>
-      <text x="388" y="445" font-size="19" font-weight="800" fill="#ffffff">16</text>
-      <text x="388" y="469" font-size="10" fill="#c8b8e9">People following your GitHub profile</text>
-      <path d="M338 487H570" stroke="#d3b0ff" stroke-opacity=".35"/>
+      <rect x="318" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d2b1ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="321" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M330 451H576" stroke="#d2b1ff" stroke-opacity=".35"/>
+      <ellipse cx="369" cy="414" rx="42" ry="45" fill="#d2b1ff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(369 411)" filter="url(#cup9glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#d2b1ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup9metal)" stroke="#d2b1ff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#d2b1ff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup9metal)" stroke="#d2b1ff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#d2b1ff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#d2b1ff"/>
+    </g>
+      <text x="420" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Followers</text>
+      <text x="420" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">16</text>
+      <text x="420" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">People following your profile</text>
     </g>
 
     <g>
-      <rect x="602" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#c6a6ff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="603" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="635" cy="426" r="22" fill="#c6a6ff" fill-opacity=".12" stroke="#c6a6ff" stroke-opacity=".7"/>
-      <text x="635" y="433" text-anchor="middle" font-size="22" fill="#c6a6ff" font-family="Segoe UI Symbol,Arial">⌛</text>
-      <text x="668" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">ACCOUNT ERA</text>
-      <text x="668" y="445" font-size="19" font-weight="800" fill="#ffffff">Modern era</text>
-      <text x="668" y="469" font-size="10" fill="#c8b8e9">Account created 2026-09-19 · pre-2010 badge: not applicable</text>
-      <path d="M618 487H850" stroke="#c6a6ff" stroke-opacity=".35"/>
+      <rect x="600" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d5b4ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="603" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M612 451H858" stroke="#d5b4ff" stroke-opacity=".35"/>
+      <ellipse cx="651" cy="414" rx="42" ry="45" fill="#d5b4ff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(651 411)" filter="url(#cup10glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#d5b4ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup10metal)" stroke="#d5b4ff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#d5b4ff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup10metal)" stroke="#d5b4ff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#d5b4ff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#d5b4ff"/>
+    </g>
+      <text x="702" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Account Era</text>
+      <text x="702" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Modern era</text>
+      <text x="702" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Created 2026-09-19 · not a GitHub badge</text>
     </g>
 
     <g>
-      <rect x="882" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#d2aaff" stroke-opacity=".72" stroke-width="1.4"/>
-      <rect x="883" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
-      <circle cx="915" cy="426" r="22" fill="#d2aaff" fill-opacity=".12" stroke="#d2aaff" stroke-opacity=".7"/>
-      <text x="915" y="433" text-anchor="middle" font-size="22" fill="#d2aaff" font-family="Segoe UI Symbol,Arial">♙</text>
-      <text x="948" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">ORGANIZATIONS</text>
-      <text x="948" y="445" font-size="19" font-weight="800" fill="#ffffff">0</text>
-      <text x="948" y="469" font-size="10" fill="#c8b8e9">Public GitHub organizations you belong to</text>
-      <path d="M898 487H1130" stroke="#d2aaff" stroke-opacity=".35"/>
+      <rect x="882" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c6a9ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="885" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M894 451H1140" stroke="#c6a9ff" stroke-opacity=".35"/>
+      <ellipse cx="933" cy="414" rx="42" ry="45" fill="#c6a9ff" opacity=".09" filter="url(#haze)"/>
+      
+    <g transform="translate(933 411)" filter="url(#cup11glow)">
+      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#c6a9ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup11metal)" stroke="#c6a9ff" stroke-width="2"/>
+      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
+      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="#c6a9ff" stroke="#fff" stroke-opacity=".45"/>
+      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#cup11metal)" stroke="#c6a9ff" stroke-width="2"/>
+      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="#c6a9ff" stroke="#fff" stroke-opacity=".55"/>
+      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
+      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#c6a9ff"/>
     </g>
-<rect x="42" y="524" width="1116" height="94" rx="15" fill="url(#panel)" stroke="#9f71e6" stroke-opacity=".55"/>
-<text x="66" y="552" fill="#d7b7ff" font-size="11" font-weight="700" letter-spacing="2" font-family="Arial">MISSION NOTES / HOW TO READ THIS DASHBOARD</text>
-<text x="66" y="575" fill="#f3eaff" font-size="11" font-family="Arial">Profile activity index is a transparent custom score, not a programming-skill rating or official GitHub achievement.</text>
-<text x="66" y="594" fill="#cbbce8" font-size="10" font-family="Arial">Language count reflects detected code in public repos. Commit / PR / issue totals use GitHub public search and may be search-index limited.</text>
-<text x="42" y="645" fill="#c5b4e6" font-size="9" letter-spacing="1.2" font-family="Arial">PUBLIC GITHUB DATA · CUSTOM PROFILE MILESTONES · NOT OFFICIAL GITHUB BADGES</text>
-<text x="1158" y="645" text-anchor="end" fill="#c5b4e6" font-size="9" font-family="Arial">SYNCED 2026-12-15 14:53 UTC</text>
+      <text x="984" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Organizations</text>
+      <text x="984" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">0</text>
+      <text x="984" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public GitHub organizations</text>
+    </g>
+<rect x="36" y="487" width="1128" height="100" rx="14" fill="#09071d" fill-opacity=".86" stroke="#b17aff" stroke-opacity=".75"/>
+<text x="57" y="512" fill="#e7caff" font-family="Arial" font-size="11" font-weight="bold" letter-spacing="2">FEATURED BUILD / HOW TO READ YOUR TROPHIES</text>
+<text x="57" y="535" fill="#fff0ff" font-family="Georgia,serif" font-size="12">Live profile milestones · values refresh automatically from public GitHub data.</text>
+<text x="57" y="556" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">The Stellar Builder score is a custom activity indicator, not an official GitHub rank or a measure of coding skill.</text>
+<text x="57" y="573" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Language count means languages detected in public repos. Commit / PR / issue totals depend on GitHub search indexing.</text>
+<text x="36" y="620" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>
+<text x="1164" y="620" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED 2026-12-15 15:00 UTC</text>
 </svg>

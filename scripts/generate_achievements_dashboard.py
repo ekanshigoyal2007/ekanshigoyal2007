@@ -135,8 +135,8 @@ def main():
       '<desc id="desc">A trophy-wall style live GitHub profile dashboard with a cosmic galaxy, planets, mountains and astronaut.</desc>',
       *defs,
       f'<image href="data:image/webp;base64,{bg_data}" x="0" y="0" width="1200" height="660" preserveAspectRatio="xMidYMid slice"/>',
-      '<rect width="1200" height="660" rx="22" fill="#07051a" fill-opacity=".10"/>',
-      parts.extend([
+      '<rect width="1200" height="660" rx="22" fill="#07051a" fill-opacity=".10"/>']
+    parts.extend([
       '<rect x="22" y="16" width="1156" height="628" rx="22" fill="none" stroke="#b778ff" stroke-opacity=".65" stroke-width="1.5"/>',
       '<text x="600" y="39" text-anchor="middle" fill="#ead8ff" font-family="Arial" font-size="11" letter-spacing="6">G I T H U B</text>',
       '<text x="600" y="73" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="30" font-weight="800" letter-spacing="4">ACHIEVEMENTS DASHBOARD</text>',

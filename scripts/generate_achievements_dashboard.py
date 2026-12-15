@@ -72,11 +72,11 @@ def card(x,y,title,value,note,color,index):
       <rect x="{x}" y="{y}" width="270" height="94" rx="13" fill="#0a071d" fill-opacity=".82" stroke="{color}" stroke-opacity=".82" stroke-width="1.25"/>
       <rect x="{x+3}" y="{y+3}" width="264" height="88" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
       <path d="M{x+12} {y+80}H{x+258}" stroke="{color}" stroke-opacity=".35"/>
-      <ellipse cx="{x+51}" cy="{y+54}" rx="42" ry="45" fill="{color}" opacity=".09" filter="url(#haze)"/>
-      {trophy(x+51,y+51,color,index)}
-      <text x="{x+102}" y="{y+24}" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">{esc(title)}</text>
-      <text x="{x+102}" y="{y+51}" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">{esc(value)}</text>
-      <text x="{x+102}" y="{y+72}" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">{esc(note)}</text>
+      <ellipse cx="{x+51}" cy="{y+54}" rx="34" ry="36" fill="{color}" opacity=".09" filter="url(#haze)"/>
+      {trophy(x+40,y+42,color,index)}
+      <text x="{x+82}" y="{y+21}" font-family="Georgia,serif" font-size="10.5" font-weight="bold" fill="#fff7ff">{esc(title)}</text>
+      <text x="{x+82}" y="{y+43}" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#ffffff">{esc(value)}</text>
+      <text x="{x+82}" y="{y+61}" font-family="Georgia,serif" font-size="8" fill="#e0d2f4">{esc(note)}</text>
     </g>"""
 
 def main():
@@ -153,7 +153,7 @@ def main():
     ])
     for i,item in enumerate(items):
         row,col=divmod(i,4)
-        x=42+col*279
+        x=35+col*224
         y=122+row*100
         parts.append(card(x,y,item[0],item[1],item[2],item[3],i))
     parts.extend([
@@ -166,7 +166,7 @@ def main():
       '<text x="54" y="547" fill="#d6c7ec" font-family="Arial" font-size="9">PYTHON · STREAMLIT · GEMINI · SQLITE</text>',
       '<text x="390" y="513" fill="#fff0ff" font-family="Georgia,serif" font-size="11">Live GitHub milestones · refreshed automatically every 24 hours.</text>',
       '<text x="390" y="534" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Custom profile signals, not official GitHub awards or a measure of coding skill.</text>',
-      '<text x="36" y="630" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>',
+      '<text x="36" y="625" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>',
       f'<text x="1164" y="630" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED {now:%Y-%m-%d %H:%M UTC}</text>',
       '</svg>'
     ])

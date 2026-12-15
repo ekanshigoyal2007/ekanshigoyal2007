@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render the live Interstellar trophy-wall dashboard from public GitHub data."""
 from __future__ import annotations
+import base64
 import datetime as dt
 import html
 import json
@@ -89,6 +90,7 @@ def main():
 
     joined=dt.datetime.fromisoformat(profile["created_at"].replace("Z","+00:00"))
     now=dt.datetime.now(dt.timezone.utc)
+    bg_data=base64.b64encode(Path("assets/interstellar-background.webp").read_bytes()).decode("ascii")
     age_days=max(0,(now-joined).days)
     age_years=age_days//365
     age_label=f"{age_days} days" if age_days<365 else f"{age_years} years"
@@ -132,7 +134,8 @@ def main():
       '<title id="title">Interstellar Achievements Dashboard</title>',
       '<desc id="desc">A trophy-wall style live GitHub profile dashboard with a cosmic galaxy, planets, mountains and astronaut.</desc>',
       *defs,
-      '<rect width="1200" height="660" rx="22" fill="url(#space)"/>',
+      f'<image href="data:image/webp;base64,{bg_data}" x="0" y="0" width="1200" height="660" preserveAspectRatio="xMidYMid slice"/>',
+      '<rect width="1200" height="660" rx="22" fill="#07051a" fill-opacity=".30"/>',
       '<ellipse cx="230" cy="150" rx="390" ry="260" fill="url(#nebula)"/>',
       '<ellipse cx="1040" cy="175" rx="300" ry="240" fill="url(#nebula)"/>',
       '<ellipse cx="640" cy="610" rx="520" ry="160" fill="url(#nebula)" opacity=".55"/>',
@@ -150,36 +153,38 @@ def main():
     parts.extend([
       '<path d="M0 585L75 520L130 554L210 485L285 555L365 505L445 580L520 536L600 588L690 540L760 590L850 535L940 588L1030 520L1110 565L1200 490V660H0Z" fill="#080b20" stroke="#7865c7" stroke-opacity=".7" stroke-width="2"/>',
       '<path d="M0 614L90 574L170 610L280 556L390 623L500 580L620 631L740 578L850 625L970 572L1080 620L1200 566" fill="none" stroke="#a78cff" stroke-opacity=".45" stroke-width="3"/>',
-      # astronaut on right, detailed stylized vector silhouette behind cards
-      '<g transform="translate(1110 493)" opacity=".86" stroke="#d9caff" stroke-width="3" stroke-linejoin="round">',
-      '<path d="M-34 0Q-78 14-83 80L-65 124L-12 118L6 74L32 119L82 111L70 48Q62 7 24 -3Z" fill="#24204b"/>',
-      '<path d="M-27 11L-48 60L-34 88L-9 63L2 21M26 16L50 56L40 84L13 64" fill="#4a397c"/>',
-      '<circle cx="-4" cy="-48" r="43" fill="#262b62" stroke="#f0dfff" stroke-width="4"/>',
-      '<path d="M-37 -60Q-7 -92 29 -61L32 -35Q-4 -9-34 -31Z" fill="#7d6bcb" stroke="#b8dfff" stroke-width="3"/>',
-      '<path d="M-29 -55Q-5 -77 22 -55" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="4"/>',
-      '<rect x="-49" y="13" width="92" height="48" rx="10" fill="#30245f" stroke="#b9a3ff"/>',
-      '<rect x="-35" y="24" width="28" height="18" rx="3" fill="#83dfff"/><path d="M2 27H29M2 38H25M-24 68L-42 110M28 67L49 112" fill="none" stroke="#d9caff" stroke-width="7"/>',
-      '<path d="M-64 115L-12 115L-20 142H-72ZM34 111L79 109L91 137H43Z" fill="#171a38"/>',
-      '</g>',
+      # The photographic background supplies the astronaut.
       '<rect x="22" y="16" width="1156" height="628" rx="22" fill="none" stroke="#b778ff" stroke-opacity=".65" stroke-width="1.5"/>',
       '<text x="600" y="39" text-anchor="middle" fill="#ead8ff" font-family="Arial" font-size="11" letter-spacing="6">G I T H U B</text>',
       '<text x="600" y="73" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="30" font-weight="800" letter-spacing="4">ACHIEVEMENTS DASHBOARD</text>',
       '<text x="600" y="96" text-anchor="middle" fill="#e2caff" font-family="Arial" font-size="13" letter-spacing="4">✧  e k a n s h i g o y a l 2 0 0 7  ✧</text>',
-      '<path d="M100 108H1100" stroke="#d39bff" stroke-opacity=".65"/>'
+      '<path d="M100 108H1100" stroke="#d39bff" stroke-opacity=".65"/>',
+      '<rect x="35" y="25" width="145" height="66" rx="8" fill="#08051b" fill-opacity=".78" stroke="#b986ff" stroke-opacity=".7"/>',
+      '<text x="48" y="43" fill="#e8d8ff" font-family="Arial" font-size="8" letter-spacing="1">MISSION / GITHUB</text>',
+      '<text x="48" y="58" fill="#ffffff" font-family="Arial" font-size="8">PROFILE  @ekanshigoyal2007</text>',
+      '<text x="48" y="73" fill="#d6c7ec" font-family="Arial" font-size="8">THEME  /  INTERSTELLAR</text>',
+      '<rect x="1018" y="25" width="147" height="66" rx="8" fill="#08051b" fill-opacity=".78" stroke="#b986ff" stroke-opacity=".7"/>',
+      '<text x="1030" y="43" fill="#e8d8ff" font-family="Arial" font-size="8" letter-spacing="1">PUBLIC REPOSITORIES</text>',
+      f'<text x="1030" y="59" fill="#ffffff" font-family="Arial" font-size="9">{len(repos)} REPOS · {stars} STARS</text>',
+      f'<text x="1030" y="74" fill="#d6c7ec" font-family="Arial" font-size="8">{profile.get("followers",0)} FOLLOWERS</text>'
     ])
     for i,item in enumerate(items):
         row,col=divmod(i,4)
-        x=36+col*282
-        y=122+row*119
+        x=42+col*279
+        y=128+row*112
         parts.append(card(x,y,item[0],item[1],item[2],item[3],i))
     parts.extend([
-      '<rect x="36" y="487" width="1128" height="100" rx="14" fill="#09071d" fill-opacity=".86" stroke="#b17aff" stroke-opacity=".75"/>',
-      '<text x="57" y="512" fill="#e7caff" font-family="Arial" font-size="11" font-weight="bold" letter-spacing="2">FEATURED BUILD / HOW TO READ YOUR TROPHIES</text>',
-      '<text x="57" y="535" fill="#fff0ff" font-family="Georgia,serif" font-size="12">Live profile milestones · values refresh automatically from public GitHub data.</text>',
-      '<text x="57" y="556" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">The Stellar Builder score is a custom activity indicator, not an official GitHub rank or a measure of coding skill.</text>',
-      '<text x="57" y="573" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Language count means languages detected in public repos. Commit / PR / issue totals depend on GitHub search indexing.</text>',
-      '<text x="36" y="620" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>',
-      f'<text x="1164" y="620" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED {now:%Y-%m-%d %H:%M UTC}</text>',
+      '<rect x="95" y="472" width="1010" height="48" rx="11" fill="#08051b" fill-opacity=".84" stroke="#c28aff" stroke-opacity=".78"/>',
+      '<text x="118" y="491" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="2">ENGINEERING SIGNALS</text>',
+      '<text x="118" y="507" fill="#fff0ff" font-family="Arial" font-size="10">01  PYTHON + FASTAPI     02  AI · GEMINI TOOL CALLING     03  REACT · TYPESCRIPT     04  STREAMLIT · SQLITE</text>',
+      '<rect x="36" y="535" width="330" height="72" rx="12" fill="#08051b" fill-opacity=".91" stroke="#bd8cff" stroke-opacity=".8"/>',
+      '<text x="54" y="556" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="1.5">FEATURED BUILD / EDULOOP</text>',
+      '<text x="54" y="576" fill="#fff0ff" font-family="Georgia,serif" font-size="11">AI-powered student book exchange</text>',
+      '<text x="54" y="592" fill="#d6c7ec" font-family="Arial" font-size="9">PYTHON · STREAMLIT · GEMINI · SQLITE</text>',
+      '<text x="390" y="558" fill="#fff0ff" font-family="Georgia,serif" font-size="11">Live GitHub milestones · refreshed automatically every 24 hours.</text>',
+      '<text x="390" y="579" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Custom profile signals, not official GitHub awards or a measure of coding skill.</text>',
+      '<text x="36" y="630" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>',
+      f'<text x="1164" y="630" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED {now:%Y-%m-%d %H:%M UTC}</text>',
       '</svg>'
     ])
     OUT.parent.mkdir(parents=True,exist_ok=True)

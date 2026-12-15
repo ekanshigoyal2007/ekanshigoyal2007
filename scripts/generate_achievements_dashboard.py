@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 USER = "ekanshigoyal2007"
 API = "https://api.github.com"
-BACKGROUND = Path("assets/interstellar-background.webp")
+BACKGROUND = Path("assets/interstellar-background.jpg")
 OUT = Path("assets/interstellar-achievements.png")
 TOKEN = os.getenv("GITHUB_TOKEN")
 W, H = 1200, 675

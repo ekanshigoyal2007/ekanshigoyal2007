@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "scripts/generate_telemetry.py"
+      - "scripts/generate_achievements_dashboard.py"
       - ".github/workflows/update-mission-telemetry.yml"
 
 permissions:

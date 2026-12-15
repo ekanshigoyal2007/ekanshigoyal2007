@@ -69,14 +69,14 @@ def trophy(cx, cy, color, number):
 def card(x,y,title,value,note,color,index):
     return f"""
     <g>
-      <rect x="{x}" y="{y}" width="215" height="88" rx="13" fill="#0a071d" fill-opacity=".82" stroke="{color}" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="{x+3}" y="{y+3}" width="209" height="82" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M{x+10} {y+75}H{x+205}" stroke="{color}" stroke-opacity=".35"/>
-      <ellipse cx="{x+40}" cy="{y+42}" rx="34" ry="36" fill="{color}" opacity=".09" filter="url(#haze)"/>
-      {trophy(x+40,y+42,color,index)}
-      <text x="{x+82}" y="{y+21}" font-family="Georgia,serif" font-size="10.5" font-weight="bold" fill="#fff7ff">{esc(title)}</text>
-      <text x="{x+82}" y="{y+43}" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#ffffff">{esc(value)}</text>
-      <text x="{x+82}" y="{y+61}" font-family="Georgia,serif" font-size="8" fill="#e0d2f4">{esc(note)}</text>
+      <rect x="{x}" y="{y}" width="270" height="94" rx="13" fill="#0a071d" fill-opacity=".82" stroke="{color}" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="{x+3}" y="{y+3}" width="264" height="88" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M{x+12} {y+80}H{x+258}" stroke="{color}" stroke-opacity=".35"/>
+      <ellipse cx="{x+51}" cy="{y+54}" rx="34" ry="36" fill="{color}" opacity=".09" filter="url(#haze)"/>
+      {trophy(x+51,y+54,color,index)}
+      <text x="{x+102}" y="{y+24}" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">{esc(title)}</text>
+      <text x="{x+102}" y="{y+51}" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">{esc(value)}</text>
+      <text x="{x+102}" y="{y+72}" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">{esc(note)}</text>
     </g>"""
 
 def main():
@@ -153,8 +153,8 @@ def main():
     ])
     for i,item in enumerate(items):
         row,col=divmod(i,4)
-        x=35+col*224
-        y=122+row*100
+        x=35+col*279
+        y=122+row*112
         parts.append(card(x,y,item[0],item[1],item[2],item[3],i))
     parts.extend([
       '<rect x="95" y="428" width="1010" height="44" rx="11" fill="#08051b" fill-opacity=".84" stroke="#c28aff" stroke-opacity=".78"/>',

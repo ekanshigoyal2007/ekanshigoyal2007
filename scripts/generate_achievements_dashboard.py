@@ -85,6 +85,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     age_days = max(0, (now - joined).days)
     age_years = age_days // 365
+    age_label = f"{age_days} days" if age_days < 365 else f"{age_years} years"
     commits = search_count(f"author:{USER}", "commits")
     prs = search_count(f"author:{USER} type:pr", "issues")
     issues = search_count(f"author:{USER} type:issue", "issues")
@@ -109,7 +110,7 @@ def main():
     cards = [
         ("Stellar Builder", activity_label, f"Profile activity index · {activity_index} pts", "#e6a2ff", "✦"),
         ("MultiLanguage", f"{len(languages)} languages", "Detected in public repository code", "#d9a5ff", "⌘"),
-        ("LongTimeUser", f"{age_years} years", f"GitHub member since {joined:%b %Y}", "#c9a4ff", "◷"),
+        ("LongTimeUser", age_label, f"GitHub member since {joined:%b %Y}", "#c9a4ff", "◷"),
         ("NewUser", f"Joined {joined:%Y}", "Your GitHub journey began here", "#e9a4ff", "✧"),
         ("Commits", f"{commits:,}" if commits is not None else "Unavailable", "Public commits indexed by GitHub search", "#ffbd8a", "⌁"),
         ("Pull Requests", f"{prs:,}" if prs is not None else "Unavailable", "Public pull requests opened by you", "#8edcff", "⇄"),

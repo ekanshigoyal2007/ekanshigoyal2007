@@ -1,26 +1,162 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-<title id="title">Interstellar Achievements Dashboard — first sync pending</title>
-<desc id="desc">Interstellar galaxy and astronaut backdrop with twelve GitHub profile milestone cards. Live values appear after the first GitHub Actions run.</desc>
+<title id="title">Interstellar Achievements Dashboard — ekanshigoyal2007</title>
+<desc id="desc">A live, automatically refreshed dashboard of public GitHub profile statistics and activity milestones. Custom profile signals, not official GitHub badges.</desc>
 <defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07091d"/><stop offset=".55" stop-color="#211044"/><stop offset="1" stop-color="#08091d"/></linearGradient>
-<radialGradient id="neb"><stop stop-color="#9b36df" stop-opacity=".55"/><stop offset="1" stop-color="#4b22a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08071b"/><stop offset=".55" stop-color="#17103b"/><stop offset="1" stop-color="#08091d"/></linearGradient>
+<radialGradient id="nebula"><stop stop-color="#9b36df" stop-opacity=".48"/><stop offset="1" stop-color="#4b22a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#251448" stop-opacity=".9"/><stop offset="1" stop-color="#0c1029" stop-opacity=".94"/></linearGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
 </defs>
-<rect width="1200" height="680" rx="22" fill="url(#bg)"/>
-<ellipse cx="170" cy="160" rx="280" ry="180" fill="url(#neb)"/><ellipse cx="1080" cy="160" rx="280" ry="200" fill="url(#neb)"/>
-<g fill="#fff"><circle cx="40" cy="55" r="1.5"/><circle cx="120" cy="34" r="1"/><circle cx="230" cy="95" r="1.3"/><circle cx="350" cy="42" r="1"/><circle cx="480" cy="80" r="1.4"/><circle cx="650" cy="32" r="1"/><circle cx="790" cy="75" r="1.3"/><circle cx="940" cy="35" r="1"/><circle cx="1150" cy="70" r="1.5"/></g>
-<circle cx="72" cy="165" r="74" fill="#152b60" stroke="#b8a7ff" stroke-width="2"/><path d="M0 144Q70 104 143 140M0 183Q72 145 145 180" stroke="#c3b5ff" stroke-opacity=".55" stroke-width="5" fill="none"/>
-<g transform="translate(1090 105)"><ellipse rx="76" ry="27" transform="rotate(-28)" stroke="#a75bff" stroke-width="9" stroke-opacity=".7" fill="none"/><ellipse rx="54" ry="20" transform="rotate(38)" stroke="#e2b7ff" stroke-width="4" stroke-opacity=".6" fill="none"/><circle r="12" fill="#fff0ff"/></g>
-<g transform="translate(1090 520)" opacity=".75" stroke="#e0d0ff" stroke-width="3" fill="#20234c"><path d="M-18 18Q-55 28-57 76L-49 104H-5L8 73L25 102H62L53 62Q47 30 18 17Z"/><circle cx="-2" cy="-28" r="34" fill="#27315c"/><path d="M-27 -34Q-6 -58 22 -35L23 -10Q-1 4-25 -12Z" fill="#9a7fe3"/><rect x="-48" y="30" width="92" height="38" rx="9" fill="#342a68"/></g>
-<rect x="28" y="18" width="1144" height="644" rx="20" fill="none" stroke="#a96bff" stroke-opacity=".6"/>
-<text x="600" y="48" text-anchor="middle" fill="#d8b7ff" font-size="12" letter-spacing="5" font-family="Arial">G I T H U B</text>
-<text x="600" y="84" text-anchor="middle" fill="#fff" font-size="31" font-weight="800" letter-spacing="4" font-family="Arial">ACHIEVEMENTS DASHBOARD</text>
+<rect width="1200" height="680" rx="22" fill="url(#space)"/>
+<ellipse cx="240" cy="130" rx="310" ry="180" fill="url(#nebula)"/>
+<ellipse cx="1020" cy="210" rx="280" ry="210" fill="url(#nebula)"/>
+<g fill="#fff"><circle cx="54" cy="64" r="1.6"/><circle cx="130" cy="32" r="1"/><circle cx="211" cy="93" r="1.3"/><circle cx="309" cy="38" r="1"/><circle cx="415" cy="77" r="1.4"/><circle cx="516" cy="26" r="1"/><circle cx="630" cy="88" r="1.4"/><circle cx="744" cy="40" r="1"/><circle cx="850" cy="72" r="1.3"/><circle cx="962" cy="31" r="1"/><circle cx="1102" cy="89" r="1.5"/><circle cx="1150" cy="42" r="1"/><circle cx="75" cy="270" r="1"/><circle cx="1120" cy="300" r="1.2"/></g>
+<g fill="none" stroke="#d9a5ff" stroke-opacity=".45"><path d="M-30 160C80 40 160 20 280 65S430 180 510 125"/><path d="M760 18C850 95 1000 110 1240 20" stroke-width="2"/><path d="M18 594C210 530 330 610 510 670"/></g>
+<circle cx="72" cy="168" r="76" fill="#172d63" stroke="#a6a7ff" stroke-opacity=".8" stroke-width="2"/>
+<path d="M8 139Q70 95 139 127M5 178Q70 145 142 171" fill="none" stroke="#b9b4ff" stroke-opacity=".5" stroke-width="5"/>
+<g transform="translate(1090 102)"><ellipse rx="76" ry="28" transform="rotate(-28)" fill="none" stroke="#a75bff" stroke-width="9" stroke-opacity=".55"/><ellipse rx="54" ry="20" transform="rotate(38)" fill="none" stroke="#e2b7ff" stroke-width="4" stroke-opacity=".5"/><circle r="13" fill="#fff0ff"/><circle r="5" fill="#fff"/></g>
+<g transform="translate(1090 520)" opacity=".56" stroke="#d7c7ff" stroke-width="3" fill="#171b3e"><path d="M-18 18Q-55 28-57 76L-49 104H-5L8 73L25 102H62L53 62Q47 30 18 17Z"/><circle cx="-2" cy="-28" r="34" fill="#27315c"/><path d="M-27 -34Q-6 -58 22 -35L23 -10Q-1 4-25 -12Z" fill="#9a7fe3" stroke="#e6d6ff"/><path d="M-43 53L-74 82L-65 94L-30 72M38 51L72 76L64 91L28 70" fill="none"/><rect x="-48" y="30" width="92" height="38" rx="9" fill="#342a68"/><path d="M-29 39H26M-28 51H19" stroke="#9bdbff" stroke-width="2"/></g>
+<rect x="28" y="18" width="1144" height="644" rx="20" fill="none" stroke="#a96bff" stroke-opacity=".52"/>
+<text x="600" y="47" text-anchor="middle" fill="#d8b7ff" font-size="12" letter-spacing="5" font-family="Arial">G I T H U B</text>
+<text x="600" y="83" text-anchor="middle" fill="#ffffff" font-size="31" font-weight="800" letter-spacing="4" font-family="Arial">ACHIEVEMENTS DASHBOARD</text>
 <text x="600" y="108" text-anchor="middle" fill="#d8b7ff" font-size="13" letter-spacing="4" font-family="Arial">ekanshigoyal2007</text>
 <path d="M80 123H1120" stroke="#b77bff" stroke-opacity=".55"/>
-<rect x="42" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="75" cy="178" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="75" y="185" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="108" y="173" fill="#f7eaff" font-size="12" font-family="Arial">STELLAR BUILDER</text><text x="108" y="203" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="108" y="225" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="322" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="355" cy="178" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="355" y="185" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="388" y="173" fill="#f7eaff" font-size="12" font-family="Arial">MULTILANGUAGE</text><text x="388" y="203" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="388" y="225" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="602" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="635" cy="178" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="635" y="185" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="668" y="173" fill="#f7eaff" font-size="12" font-family="Arial">LONG TIME USER</text><text x="668" y="203" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="668" y="225" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="882" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="915" cy="178" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="915" y="185" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="948" y="173" fill="#f7eaff" font-size="12" font-family="Arial">NEW USER</text><text x="948" y="203" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="948" y="225" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="42" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="75" cy="302" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="75" y="309" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="108" y="297" fill="#f7eaff" font-size="12" font-family="Arial">COMMITS</text><text x="108" y="327" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="108" y="349" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="322" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="355" cy="302" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="355" y="309" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="388" y="297" fill="#f7eaff" font-size="12" font-family="Arial">PULL REQUESTS</text><text x="388" y="327" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="388" y="349" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="602" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="635" cy="302" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="635" y="309" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="668" y="297" fill="#f7eaff" font-size="12" font-family="Arial">ISSUES</text><text x="668" y="327" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="668" y="349" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="882" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="915" cy="302" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="915" y="309" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="948" y="297" fill="#f7eaff" font-size="12" font-family="Arial">REPOSITORIES</text><text x="948" y="327" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="948" y="349" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="42" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="75" cy="426" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="75" y="433" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="108" y="421" fill="#f7eaff" font-size="12" font-family="Arial">STARS</text><text x="108" y="451" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="108" y="473" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="322" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="355" cy="426" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="355" y="433" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="388" y="421" fill="#f7eaff" font-size="12" font-family="Arial">FOLLOWERS</text><text x="388" y="451" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="388" y="473" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="602" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="635" cy="426" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="635" y="433" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="668" y="421" fill="#f7eaff" font-size="12" font-family="Arial">ACCOUNT ERA</text><text x="668" y="451" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="668" y="473" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text><rect x="882" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".94" stroke="#b77bff" stroke-opacity=".7"/><circle cx="915" cy="426" r="22" fill="#b77bff" fill-opacity=".12" stroke="#d9a5ff"/><text x="915" y="433" text-anchor="middle" font-size="22" fill="#f0cfff">✦</text><text x="948" y="421" fill="#f7eaff" font-size="12" font-family="Arial">ORGANIZATIONS</text><text x="948" y="451" fill="#fff" font-size="16" font-weight="700" font-family="Arial">SYNC PENDING</text><text x="948" y="473" fill="#c8b8e9" font-size="9" font-family="Arial">First automatic refresh will populate this</text>
-<rect x="42" y="524" width="1116" height="94" rx="15" fill="#100d28" fill-opacity=".94" stroke="#9f71e6" stroke-opacity=".6"/>
-<text x="66" y="552" fill="#d7b7ff" font-size="11" font-weight="700" letter-spacing="2" font-family="Arial">MISSION NOTES</text>
-<text x="66" y="576" fill="#f3eaff" font-size="11" font-family="Arial">Live profile milestones will be calculated from public GitHub data after the first scheduled workflow run.</text>
-<text x="66" y="596" fill="#cbbce8" font-size="10" font-family="Arial">Custom profile signals — not official GitHub achievements and not a measure of programming skill.</text>
-<text x="42" y="645" fill="#c5b4e6" font-size="9" letter-spacing="1.2" font-family="Arial">GALAXY BACKDROP · ASTRONAUT · LIVE DATA PENDING</text>
-<text x="1158" y="645" text-anchor="end" fill="#c5b4e6" font-size="9" font-family="Arial">FIRST SYNC PENDING</text>
+
+    <g>
+      <rect x="42" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#e6a2ff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="43" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="75" cy="178" r="22" fill="#e6a2ff" fill-opacity=".12" stroke="#e6a2ff" stroke-opacity=".7"/>
+      <text x="75" y="185" text-anchor="middle" font-size="22" fill="#e6a2ff" font-family="Segoe UI Symbol,Arial">✦</text>
+      <text x="108" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">STELLAR BUILDER</text>
+      <text x="108" y="197" font-size="19" font-weight="800" fill="#ffffff">Growing explorer</text>
+      <text x="108" y="221" font-size="10" fill="#c8b8e9">Profile activity index · 16 pts</text>
+      <path d="M58 239H290" stroke="#e6a2ff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="322" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#d9a5ff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="323" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="355" cy="178" r="22" fill="#d9a5ff" fill-opacity=".12" stroke="#d9a5ff" stroke-opacity=".7"/>
+      <text x="355" y="185" text-anchor="middle" font-size="22" fill="#d9a5ff" font-family="Segoe UI Symbol,Arial">⌘</text>
+      <text x="388" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">MULTILANGUAGE</text>
+      <text x="388" y="197" font-size="19" font-weight="800" fill="#ffffff">2 languages</text>
+      <text x="388" y="221" font-size="10" fill="#c8b8e9">Detected in public repository code</text>
+      <path d="M338 239H570" stroke="#d9a5ff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="602" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#c9a4ff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="603" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="635" cy="178" r="22" fill="#c9a4ff" fill-opacity=".12" stroke="#c9a4ff" stroke-opacity=".7"/>
+      <text x="635" y="185" text-anchor="middle" font-size="22" fill="#c9a4ff" font-family="Segoe UI Symbol,Arial">◷</text>
+      <text x="668" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">LONGTIMEUSER</text>
+      <text x="668" y="197" font-size="19" font-weight="800" fill="#ffffff">0 years</text>
+      <text x="668" y="221" font-size="10" fill="#c8b8e9">GitHub member since Sep 2026</text>
+      <path d="M618 239H850" stroke="#c9a4ff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="882" y="143" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#e9a4ff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="883" y="144" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="915" cy="178" r="22" fill="#e9a4ff" fill-opacity=".12" stroke="#e9a4ff" stroke-opacity=".7"/>
+      <text x="915" y="185" text-anchor="middle" font-size="22" fill="#e9a4ff" font-family="Segoe UI Symbol,Arial">✧</text>
+      <text x="948" y="170" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">NEWUSER</text>
+      <text x="948" y="197" font-size="19" font-weight="800" fill="#ffffff">Joined 2026</text>
+      <text x="948" y="221" font-size="10" fill="#c8b8e9">Your GitHub journey began here</text>
+      <path d="M898 239H1130" stroke="#e9a4ff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="42" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#ffbd8a" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="43" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="75" cy="302" r="22" fill="#ffbd8a" fill-opacity=".12" stroke="#ffbd8a" stroke-opacity=".7"/>
+      <text x="75" y="309" text-anchor="middle" font-size="22" fill="#ffbd8a" font-family="Segoe UI Symbol,Arial">⌁</text>
+      <text x="108" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">COMMITS</text>
+      <text x="108" y="321" font-size="19" font-weight="800" fill="#ffffff">144</text>
+      <text x="108" y="345" font-size="10" fill="#c8b8e9">Public commits indexed by GitHub search</text>
+      <path d="M58 363H290" stroke="#ffbd8a" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="322" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#8edcff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="323" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="355" cy="302" r="22" fill="#8edcff" fill-opacity=".12" stroke="#8edcff" stroke-opacity=".7"/>
+      <text x="355" y="309" text-anchor="middle" font-size="22" fill="#8edcff" font-family="Segoe UI Symbol,Arial">⇄</text>
+      <text x="388" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">PULL REQUESTS</text>
+      <text x="388" y="321" font-size="19" font-weight="800" fill="#ffffff">1</text>
+      <text x="388" y="345" font-size="10" fill="#c8b8e9">Public pull requests opened by you</text>
+      <path d="M338 363H570" stroke="#8edcff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="602" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#8edcff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="603" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="635" cy="302" r="22" fill="#8edcff" fill-opacity=".12" stroke="#8edcff" stroke-opacity=".7"/>
+      <text x="635" y="309" text-anchor="middle" font-size="22" fill="#8edcff" font-family="Segoe UI Symbol,Arial">◎</text>
+      <text x="668" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">ISSUES</text>
+      <text x="668" y="321" font-size="19" font-weight="800" fill="#ffffff">0</text>
+      <text x="668" y="345" font-size="10" fill="#c8b8e9">Public issues opened by you</text>
+      <path d="M618 363H850" stroke="#8edcff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="882" y="267" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#c5a5ff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="883" y="268" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="915" cy="302" r="22" fill="#c5a5ff" fill-opacity=".12" stroke="#c5a5ff" stroke-opacity=".7"/>
+      <text x="915" y="309" text-anchor="middle" font-size="22" fill="#c5a5ff" font-family="Segoe UI Symbol,Arial">▣</text>
+      <text x="948" y="294" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">REPOSITORIES</text>
+      <text x="948" y="321" font-size="19" font-weight="800" fill="#ffffff">3</text>
+      <text x="948" y="345" font-size="10" fill="#c8b8e9">Public repositories you own</text>
+      <path d="M898 363H1130" stroke="#c5a5ff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="42" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#ffd18b" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="43" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="75" cy="426" r="22" fill="#ffd18b" fill-opacity=".12" stroke="#ffd18b" stroke-opacity=".7"/>
+      <text x="75" y="433" text-anchor="middle" font-size="22" fill="#ffd18b" font-family="Segoe UI Symbol,Arial">★</text>
+      <text x="108" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">STARS</text>
+      <text x="108" y="445" font-size="19" font-weight="800" fill="#ffffff">2</text>
+      <text x="108" y="469" font-size="10" fill="#c8b8e9">Stars earned across owned public repos</text>
+      <path d="M58 487H290" stroke="#ffd18b" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="322" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#d3b0ff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="323" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="355" cy="426" r="22" fill="#d3b0ff" fill-opacity=".12" stroke="#d3b0ff" stroke-opacity=".7"/>
+      <text x="355" y="433" text-anchor="middle" font-size="22" fill="#d3b0ff" font-family="Segoe UI Symbol,Arial">♧</text>
+      <text x="388" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">FOLLOWERS</text>
+      <text x="388" y="445" font-size="19" font-weight="800" fill="#ffffff">16</text>
+      <text x="388" y="469" font-size="10" fill="#c8b8e9">People following your GitHub profile</text>
+      <path d="M338 487H570" stroke="#d3b0ff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="602" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#c6a6ff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="603" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="635" cy="426" r="22" fill="#c6a6ff" fill-opacity=".12" stroke="#c6a6ff" stroke-opacity=".7"/>
+      <text x="635" y="433" text-anchor="middle" font-size="22" fill="#c6a6ff" font-family="Segoe UI Symbol,Arial">⌛</text>
+      <text x="668" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">ACCOUNT ERA</text>
+      <text x="668" y="445" font-size="19" font-weight="800" fill="#ffffff">Modern era</text>
+      <text x="668" y="469" font-size="10" fill="#c8b8e9">Account created 2026-09-19 · pre-2010 badge: not applicable</text>
+      <path d="M618 487H850" stroke="#c6a6ff" stroke-opacity=".35"/>
+    </g>
+
+    <g>
+      <rect x="882" y="391" width="264" height="112" rx="15" fill="#100d28" fill-opacity=".91" stroke="#d2aaff" stroke-opacity=".72" stroke-width="1.4"/>
+      <rect x="883" y="392" width="262" height="110" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+      <circle cx="915" cy="426" r="22" fill="#d2aaff" fill-opacity=".12" stroke="#d2aaff" stroke-opacity=".7"/>
+      <text x="915" y="433" text-anchor="middle" font-size="22" fill="#d2aaff" font-family="Segoe UI Symbol,Arial">♙</text>
+      <text x="948" y="418" font-size="12" font-weight="700" letter-spacing="1" fill="#f7eaff">ORGANIZATIONS</text>
+      <text x="948" y="445" font-size="19" font-weight="800" fill="#ffffff">0</text>
+      <text x="948" y="469" font-size="10" fill="#c8b8e9">Public GitHub organizations you belong to</text>
+      <path d="M898 487H1130" stroke="#d2aaff" stroke-opacity=".35"/>
+    </g>
+<rect x="42" y="524" width="1116" height="94" rx="15" fill="url(#panel)" stroke="#9f71e6" stroke-opacity=".55"/>
+<text x="66" y="552" fill="#d7b7ff" font-size="11" font-weight="700" letter-spacing="2" font-family="Arial">MISSION NOTES / HOW TO READ THIS DASHBOARD</text>
+<text x="66" y="575" fill="#f3eaff" font-size="11" font-family="Arial">Profile activity index is a transparent custom score, not a programming-skill rating or official GitHub achievement.</text>
+<text x="66" y="594" fill="#cbbce8" font-size="10" font-family="Arial">Language count reflects detected code in public repos. Commit / PR / issue totals use GitHub public search and may be search-index limited.</text>
+<text x="42" y="645" fill="#c5b4e6" font-size="9" letter-spacing="1.2" font-family="Arial">PUBLIC GITHUB DATA · CUSTOM PROFILE MILESTONES · NOT OFFICIAL GITHUB BADGES</text>
+<text x="1158" y="645" text-anchor="end" fill="#c5b4e6" font-size="9" font-family="Arial">SYNCED 2026-12-15 14:52 UTC</text>
 </svg>

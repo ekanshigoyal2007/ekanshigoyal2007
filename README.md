@@ -127,8 +127,8 @@ Developing responsive interfaces and improving user flows.
 <td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/gyansetu-logo.svg" width="30" height="30" align="absmiddle" alt="Gyan Setu logo"/> &nbsp; <strong>CONTENT SPECIALIST</strong> · GYAN SETU<br/><sub>COMMUNITY · FREELANCE · REMOTE</sub><br/>Student opportunity updates · Hackathons · Internships · Competitions · Learning resources</td>
 </tr>
 <tr>
-<td align="right"><sub>OCT 2026<br/>— PRESENT</sub></td>
-<td align="center"><sub>◉<br/>│</sub></td>
+<td align="right"><sub>OCT 16 2026<br/>— DEC 15 2026</sub></td>
+<td align="center"><sub>●<br/>│</sub></td>
 <td><img src="https://raw.githubusercontent.com/ekanshigoyal2007/ekanshigoyal2007/main/assets/convitrust-logo.svg" width="30" height="30" align="absmiddle" alt="ConviTrust logo"/> &nbsp; <strong>PRODUCT MANAGEMENT INTERN</strong> · CONVITRUST<br/><sub>PRODUCT · INTERNSHIP · REMOTE</sub><br/>Product discovery · User needs · Feature planning · Requirements · Onboarding & navigation concepts · Brand experience</td>
 </tr>
 <tr>

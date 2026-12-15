@@ -10,6 +10,7 @@ on:
     paths:
       - "scripts/generate_telemetry.py"
       - "scripts/generate_achievements_dashboard.py"
+      - "assets/interstellar-background.webp"
       - ".github/workflows/update-mission-telemetry.yml"
 
 permissions:

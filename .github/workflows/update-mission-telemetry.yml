@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "scripts/generate_telemetry.py"
+      - "scripts/generate_achievements_dashboard.py"
       - ".github/workflows/update-mission-telemetry.yml"
 
 permissions:
@@ -35,11 +36,13 @@ jobs:
       - name: Generate telemetry SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/generate_telemetry.py
+        run: |
+            python scripts/generate_telemetry.py
+            python scripts/generate_achievements_dashboard.py
 
       - name: Commit updated telemetry
         run: |
-          git add assets/mission-telemetry.svg
+          git add assets/mission-telemetry.svg assets/interstellar-achievements.svg
 
           if git diff --cached --quiet; then
             echo "Telemetry has not changed; no commit needed."

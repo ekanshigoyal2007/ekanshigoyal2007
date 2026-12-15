@@ -22,7 +22,8 @@
 <linearGradient id="cup10metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#c99aff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#c99aff"/></linearGradient><filter id="cup10glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <linearGradient id="cup11metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#c7a8ff"/><stop offset=".65" stop-color="violet"/><stop offset="1" stop-color="#c7a8ff"/></linearGradient><filter id="cup11glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="660" rx="22" fill="url(#space)"/>
+<image href="data:image/webp;base64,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" x="0" y="0" width="1200" height="660" preserveAspectRatio="xMidYMid slice"/>
+<rect width="1200" height="660" rx="22" fill="#07051a" fill-opacity=".30"/>
 <ellipse cx="230" cy="150" rx="390" ry="260" fill="url(#nebula)"/>
 <ellipse cx="1040" cy="175" rx="300" ry="240" fill="url(#nebula)"/>
 <ellipse cx="640" cy="610" rx="520" ry="160" fill="url(#nebula)" opacity=".55"/>
@@ -146,29 +147,27 @@
 <circle cx="763" cy="248" r="1" fill="#fff" opacity="0.69"/>
 <path d="M0 585L75 520L130 554L210 485L285 555L365 505L445 580L520 536L600 588L690 540L760 590L850 535L940 588L1030 520L1110 565L1200 490V660H0Z" fill="#080b20" stroke="#7865c7" stroke-opacity=".7" stroke-width="2"/>
 <path d="M0 614L90 574L170 610L280 556L390 623L500 580L620 631L740 578L850 625L970 572L1080 620L1200 566" fill="none" stroke="#a78cff" stroke-opacity=".45" stroke-width="3"/>
-<g transform="translate(1110 493)" opacity=".86" stroke="#d9caff" stroke-width="3" stroke-linejoin="round">
-<path d="M-34 0Q-78 14-83 80L-65 124L-12 118L6 74L32 119L82 111L70 48Q62 7 24 -3Z" fill="#24204b"/>
-<path d="M-27 11L-48 60L-34 88L-9 63L2 21M26 16L50 56L40 84L13 64" fill="#4a397c"/>
-<circle cx="-4" cy="-48" r="43" fill="#262b62" stroke="#f0dfff" stroke-width="4"/>
-<path d="M-37 -60Q-7 -92 29 -61L32 -35Q-4 -9-34 -31Z" fill="#7d6bcb" stroke="#b8dfff" stroke-width="3"/>
-<path d="M-29 -55Q-5 -77 22 -55" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="4"/>
-<rect x="-49" y="13" width="92" height="48" rx="10" fill="#30245f" stroke="#b9a3ff"/>
-<rect x="-35" y="24" width="28" height="18" rx="3" fill="#83dfff"/><path d="M2 27H29M2 38H25M-24 68L-42 110M28 67L49 112" fill="none" stroke="#d9caff" stroke-width="7"/>
-<path d="M-64 115L-12 115L-20 142H-72ZM34 111L79 109L91 137H43Z" fill="#171a38"/>
-</g>
 <rect x="22" y="16" width="1156" height="628" rx="22" fill="none" stroke="#b778ff" stroke-opacity=".65" stroke-width="1.5"/>
 <text x="600" y="39" text-anchor="middle" fill="#ead8ff" font-family="Arial" font-size="11" letter-spacing="6">G I T H U B</text>
 <text x="600" y="73" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="30" font-weight="800" letter-spacing="4">ACHIEVEMENTS DASHBOARD</text>
 <text x="600" y="96" text-anchor="middle" fill="#e2caff" font-family="Arial" font-size="13" letter-spacing="4">✧  e k a n s h i g o y a l 2 0 0 7  ✧</text>
 <path d="M100 108H1100" stroke="#d39bff" stroke-opacity=".65"/>
+<rect x="35" y="25" width="145" height="66" rx="8" fill="#08051b" fill-opacity=".78" stroke="#b986ff" stroke-opacity=".7"/>
+<text x="48" y="43" fill="#e8d8ff" font-family="Arial" font-size="8" letter-spacing="1">MISSION / GITHUB</text>
+<text x="48" y="58" fill="#ffffff" font-family="Arial" font-size="8">PROFILE  @ekanshigoyal2007</text>
+<text x="48" y="73" fill="#d6c7ec" font-family="Arial" font-size="8">THEME  /  INTERSTELLAR</text>
+<rect x="1018" y="25" width="147" height="66" rx="8" fill="#08051b" fill-opacity=".78" stroke="#b986ff" stroke-opacity=".7"/>
+<text x="1030" y="43" fill="#e8d8ff" font-family="Arial" font-size="8" letter-spacing="1">PUBLIC REPOSITORIES</text>
+<text x="1030" y="59" fill="#ffffff" font-family="Arial" font-size="9">3 REPOS · 2 STARS</text>
+<text x="1030" y="74" fill="#d6c7ec" font-family="Arial" font-size="8">16 FOLLOWERS</text>
 
     <g>
-      <rect x="36" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffbf70" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="39" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M48 213H294" stroke="#ffbf70" stroke-opacity=".35"/>
-      <ellipse cx="87" cy="176" rx="42" ry="45" fill="#ffbf70" opacity=".09" filter="url(#haze)"/>
+      <rect x="42" y="128" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffbf70" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="45" y="131" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M54 219H300" stroke="#ffbf70" stroke-opacity=".35"/>
+      <ellipse cx="93" cy="182" rx="42" ry="45" fill="#ffbf70" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(87 173)" filter="url(#cup0glow)">
+    <g transform="translate(93 179)" filter="url(#cup0glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#ffbf70" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup0metal)" stroke="#ffbf70" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -178,18 +177,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#ffbf70"/>
     </g>
-      <text x="138" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Stellar Builder</text>
-      <text x="138" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Stellar Explorer</text>
-      <text x="138" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Custom activity index · 16 pts</text>
+      <text x="144" y="152" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Stellar Builder</text>
+      <text x="144" y="179" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Stellar Explorer</text>
+      <text x="144" y="200" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Custom activity index · 16 pts</text>
     </g>
 
     <g>
-      <rect x="318" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c7a4ff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="321" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M330 213H576" stroke="#c7a4ff" stroke-opacity=".35"/>
-      <ellipse cx="369" cy="176" rx="42" ry="45" fill="#c7a4ff" opacity=".09" filter="url(#haze)"/>
+      <rect x="321" y="128" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c7a4ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="324" y="131" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M333 219H579" stroke="#c7a4ff" stroke-opacity=".35"/>
+      <ellipse cx="372" cy="182" rx="42" ry="45" fill="#c7a4ff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(369 173)" filter="url(#cup1glow)">
+    <g transform="translate(372 179)" filter="url(#cup1glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#c7a4ff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup1metal)" stroke="#c7a4ff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -199,18 +198,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#c7a4ff"/>
     </g>
-      <text x="420" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">MultiLanguage</text>
-      <text x="420" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">2 languages</text>
-      <text x="420" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Detected in public repository code</text>
+      <text x="423" y="152" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">MultiLanguage</text>
+      <text x="423" y="179" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">2 languages</text>
+      <text x="423" y="200" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Detected in public repository code</text>
     </g>
 
     <g>
-      <rect x="600" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#86cfff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="603" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M612 213H858" stroke="#86cfff" stroke-opacity=".35"/>
-      <ellipse cx="651" cy="176" rx="42" ry="45" fill="#86cfff" opacity=".09" filter="url(#haze)"/>
+      <rect x="600" y="128" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#86cfff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="603" y="131" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M612 219H858" stroke="#86cfff" stroke-opacity=".35"/>
+      <ellipse cx="651" cy="182" rx="42" ry="45" fill="#86cfff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(651 173)" filter="url(#cup2glow)">
+    <g transform="translate(651 179)" filter="url(#cup2glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#86cfff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup2metal)" stroke="#86cfff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -220,18 +219,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#86cfff"/>
     </g>
-      <text x="702" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">LongTimeUser</text>
-      <text x="702" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">87 days</text>
-      <text x="702" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Member since Sep 2026</text>
+      <text x="702" y="152" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">LongTimeUser</text>
+      <text x="702" y="179" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">87 days</text>
+      <text x="702" y="200" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Member since Sep 2026</text>
     </g>
 
     <g>
-      <rect x="882" y="122" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d6a0ff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="885" y="125" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M894 213H1140" stroke="#d6a0ff" stroke-opacity=".35"/>
-      <ellipse cx="933" cy="176" rx="42" ry="45" fill="#d6a0ff" opacity=".09" filter="url(#haze)"/>
+      <rect x="879" y="128" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d6a0ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="882" y="131" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M891 219H1137" stroke="#d6a0ff" stroke-opacity=".35"/>
+      <ellipse cx="930" cy="182" rx="42" ry="45" fill="#d6a0ff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(933 173)" filter="url(#cup3glow)">
+    <g transform="translate(930 179)" filter="url(#cup3glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#d6a0ff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup3metal)" stroke="#d6a0ff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -241,18 +240,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#d6a0ff"/>
     </g>
-      <text x="984" y="146" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">NewUser</text>
-      <text x="984" y="173" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Joined 2026</text>
-      <text x="984" y="194" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Your GitHub journey began</text>
+      <text x="981" y="152" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">NewUser</text>
+      <text x="981" y="179" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Joined 2026</text>
+      <text x="981" y="200" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Your GitHub journey began</text>
     </g>
 
     <g>
-      <rect x="36" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffad70" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="39" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M48 332H294" stroke="#ffad70" stroke-opacity=".35"/>
-      <ellipse cx="87" cy="295" rx="42" ry="45" fill="#ffad70" opacity=".09" filter="url(#haze)"/>
+      <rect x="42" y="240" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffad70" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="45" y="243" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M54 331H300" stroke="#ffad70" stroke-opacity=".35"/>
+      <ellipse cx="93" cy="294" rx="42" ry="45" fill="#ffad70" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(87 292)" filter="url(#cup4glow)">
+    <g transform="translate(93 291)" filter="url(#cup4glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#ffad70" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup4metal)" stroke="#ffad70" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -262,18 +261,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#ffad70"/>
     </g>
-      <text x="138" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Commits</text>
-      <text x="138" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">146</text>
-      <text x="138" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public commits indexed by GitHub</text>
+      <text x="144" y="264" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Commits</text>
+      <text x="144" y="291" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">148</text>
+      <text x="144" y="312" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public commits indexed by GitHub</text>
     </g>
 
     <g>
-      <rect x="318" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#8ddfff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="321" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M330 332H576" stroke="#8ddfff" stroke-opacity=".35"/>
-      <ellipse cx="369" cy="295" rx="42" ry="45" fill="#8ddfff" opacity=".09" filter="url(#haze)"/>
+      <rect x="321" y="240" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#8ddfff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="324" y="243" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M333 331H579" stroke="#8ddfff" stroke-opacity=".35"/>
+      <ellipse cx="372" cy="294" rx="42" ry="45" fill="#8ddfff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(369 292)" filter="url(#cup5glow)">
+    <g transform="translate(372 291)" filter="url(#cup5glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#8ddfff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup5metal)" stroke="#8ddfff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -283,18 +282,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#8ddfff"/>
     </g>
-      <text x="420" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">PullRequest</text>
-      <text x="420" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">1</text>
-      <text x="420" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public pull requests opened</text>
+      <text x="423" y="264" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">PullRequest</text>
+      <text x="423" y="291" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">1</text>
+      <text x="423" y="312" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public pull requests opened</text>
     </g>
 
     <g>
-      <rect x="600" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#8dcaff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="603" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M612 332H858" stroke="#8dcaff" stroke-opacity=".35"/>
-      <ellipse cx="651" cy="295" rx="42" ry="45" fill="#8dcaff" opacity=".09" filter="url(#haze)"/>
+      <rect x="600" y="240" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#8dcaff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="603" y="243" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M612 331H858" stroke="#8dcaff" stroke-opacity=".35"/>
+      <ellipse cx="651" cy="294" rx="42" ry="45" fill="#8dcaff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(651 292)" filter="url(#cup6glow)">
+    <g transform="translate(651 291)" filter="url(#cup6glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#8dcaff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup6metal)" stroke="#8dcaff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -304,18 +303,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#8dcaff"/>
     </g>
-      <text x="702" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Issues</text>
-      <text x="702" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">0</text>
-      <text x="702" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public issues opened</text>
+      <text x="702" y="264" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Issues</text>
+      <text x="702" y="291" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">0</text>
+      <text x="702" y="312" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public issues opened</text>
     </g>
 
     <g>
-      <rect x="882" y="241" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c6a1ff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="885" y="244" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M894 332H1140" stroke="#c6a1ff" stroke-opacity=".35"/>
-      <ellipse cx="933" cy="295" rx="42" ry="45" fill="#c6a1ff" opacity=".09" filter="url(#haze)"/>
+      <rect x="879" y="240" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c6a1ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="882" y="243" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M891 331H1137" stroke="#c6a1ff" stroke-opacity=".35"/>
+      <ellipse cx="930" cy="294" rx="42" ry="45" fill="#c6a1ff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(933 292)" filter="url(#cup7glow)">
+    <g transform="translate(930 291)" filter="url(#cup7glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#c6a1ff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup7metal)" stroke="#c6a1ff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -325,18 +324,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#c6a1ff"/>
     </g>
-      <text x="984" y="265" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Repositories</text>
-      <text x="984" y="292" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">3</text>
-      <text x="984" y="313" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public repositories you own</text>
+      <text x="981" y="264" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Repositories</text>
+      <text x="981" y="291" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">3</text>
+      <text x="981" y="312" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public repositories you own</text>
     </g>
 
     <g>
-      <rect x="36" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffd37c" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="39" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M48 451H294" stroke="#ffd37c" stroke-opacity=".35"/>
-      <ellipse cx="87" cy="414" rx="42" ry="45" fill="#ffd37c" opacity=".09" filter="url(#haze)"/>
+      <rect x="42" y="352" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#ffd37c" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="45" y="355" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M54 443H300" stroke="#ffd37c" stroke-opacity=".35"/>
+      <ellipse cx="93" cy="406" rx="42" ry="45" fill="#ffd37c" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(87 411)" filter="url(#cup8glow)">
+    <g transform="translate(93 403)" filter="url(#cup8glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#ffd37c" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup8metal)" stroke="#ffd37c" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -346,18 +345,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#ffd37c"/>
     </g>
-      <text x="138" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Stars</text>
-      <text x="138" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">2</text>
-      <text x="138" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Stars across owned public repositories</text>
+      <text x="144" y="376" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Stars</text>
+      <text x="144" y="403" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">2</text>
+      <text x="144" y="424" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Stars across owned public repositories</text>
     </g>
 
     <g>
-      <rect x="318" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d2b1ff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="321" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M330 451H576" stroke="#d2b1ff" stroke-opacity=".35"/>
-      <ellipse cx="369" cy="414" rx="42" ry="45" fill="#d2b1ff" opacity=".09" filter="url(#haze)"/>
+      <rect x="321" y="352" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d2b1ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="324" y="355" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M333 443H579" stroke="#d2b1ff" stroke-opacity=".35"/>
+      <ellipse cx="372" cy="406" rx="42" ry="45" fill="#d2b1ff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(369 411)" filter="url(#cup9glow)">
+    <g transform="translate(372 403)" filter="url(#cup9glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#d2b1ff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup9metal)" stroke="#d2b1ff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -367,18 +366,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#d2b1ff"/>
     </g>
-      <text x="420" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Followers</text>
-      <text x="420" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">16</text>
-      <text x="420" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">People following your profile</text>
+      <text x="423" y="376" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Followers</text>
+      <text x="423" y="403" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">16</text>
+      <text x="423" y="424" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">People following your profile</text>
     </g>
 
     <g>
-      <rect x="600" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d5b4ff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="603" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M612 451H858" stroke="#d5b4ff" stroke-opacity=".35"/>
-      <ellipse cx="651" cy="414" rx="42" ry="45" fill="#d5b4ff" opacity=".09" filter="url(#haze)"/>
+      <rect x="600" y="352" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#d5b4ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="603" y="355" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M612 443H858" stroke="#d5b4ff" stroke-opacity=".35"/>
+      <ellipse cx="651" cy="406" rx="42" ry="45" fill="#d5b4ff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(651 411)" filter="url(#cup10glow)">
+    <g transform="translate(651 403)" filter="url(#cup10glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#d5b4ff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup10metal)" stroke="#d5b4ff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -388,18 +387,18 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#d5b4ff"/>
     </g>
-      <text x="702" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Account Era</text>
-      <text x="702" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Modern era</text>
-      <text x="702" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Created 2026-09-19 · not a GitHub badge</text>
+      <text x="702" y="376" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Account Era</text>
+      <text x="702" y="403" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">Modern era</text>
+      <text x="702" y="424" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Created 2026-09-19 · not a GitHub badge</text>
     </g>
 
     <g>
-      <rect x="882" y="360" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c6a9ff" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="885" y="363" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M894 451H1140" stroke="#c6a9ff" stroke-opacity=".35"/>
-      <ellipse cx="933" cy="414" rx="42" ry="45" fill="#c6a9ff" opacity=".09" filter="url(#haze)"/>
+      <rect x="879" y="352" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="#c6a9ff" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="882" y="355" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M891 443H1137" stroke="#c6a9ff" stroke-opacity=".35"/>
+      <ellipse cx="930" cy="406" rx="42" ry="45" fill="#c6a9ff" opacity=".09" filter="url(#haze)"/>
       
-    <g transform="translate(933 411)" filter="url(#cup11glow)">
+    <g transform="translate(930 403)" filter="url(#cup11glow)">
       <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="#c6a9ff" stroke-width="5" stroke-linecap="round"/>
       <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#cup11metal)" stroke="#c6a9ff" stroke-width="2"/>
       <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
@@ -409,15 +408,19 @@
       <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
       <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#c6a9ff"/>
     </g>
-      <text x="984" y="384" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Organizations</text>
-      <text x="984" y="411" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">0</text>
-      <text x="984" y="432" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public GitHub organizations</text>
+      <text x="981" y="376" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">Organizations</text>
+      <text x="981" y="403" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">0</text>
+      <text x="981" y="424" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">Public GitHub organizations</text>
     </g>
-<rect x="36" y="487" width="1128" height="100" rx="14" fill="#09071d" fill-opacity=".86" stroke="#b17aff" stroke-opacity=".75"/>
-<text x="57" y="512" fill="#e7caff" font-family="Arial" font-size="11" font-weight="bold" letter-spacing="2">FEATURED BUILD / HOW TO READ YOUR TROPHIES</text>
-<text x="57" y="535" fill="#fff0ff" font-family="Georgia,serif" font-size="12">Live profile milestones · values refresh automatically from public GitHub data.</text>
-<text x="57" y="556" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">The Stellar Builder score is a custom activity indicator, not an official GitHub rank or a measure of coding skill.</text>
-<text x="57" y="573" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Language count means languages detected in public repos. Commit / PR / issue totals depend on GitHub search indexing.</text>
-<text x="36" y="620" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>
-<text x="1164" y="620" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED 2026-12-15 15:00 UTC</text>
+<rect x="95" y="472" width="1010" height="48" rx="11" fill="#08051b" fill-opacity=".84" stroke="#c28aff" stroke-opacity=".78"/>
+<text x="118" y="491" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="2">ENGINEERING SIGNALS</text>
+<text x="118" y="507" fill="#fff0ff" font-family="Arial" font-size="10">01  PYTHON + FASTAPI     02  AI · GEMINI TOOL CALLING     03  REACT · TYPESCRIPT     04  STREAMLIT · SQLITE</text>
+<rect x="36" y="535" width="330" height="72" rx="12" fill="#08051b" fill-opacity=".91" stroke="#bd8cff" stroke-opacity=".8"/>
+<text x="54" y="556" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="1.5">FEATURED BUILD / EDULOOP</text>
+<text x="54" y="576" fill="#fff0ff" font-family="Georgia,serif" font-size="11">AI-powered student book exchange</text>
+<text x="54" y="592" fill="#d6c7ec" font-family="Arial" font-size="9">PYTHON · STREAMLIT · GEMINI · SQLITE</text>
+<text x="390" y="558" fill="#fff0ff" font-family="Georgia,serif" font-size="11">Live GitHub milestones · refreshed automatically every 24 hours.</text>
+<text x="390" y="579" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Custom profile signals, not official GitHub awards or a measure of coding skill.</text>
+<text x="36" y="630" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>
+<text x="1164" y="630" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED 2026-12-15 15:06 UTC</text>
 </svg>

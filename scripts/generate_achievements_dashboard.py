@@ -69,9 +69,9 @@ def trophy(cx, cy, color, number):
 def card(x,y,title,value,note,color,index):
     return f"""
     <g>
-      <rect x="{x}" y="{y}" width="270" height="108" rx="13" fill="#0a071d" fill-opacity=".82" stroke="{color}" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="{x+3}" y="{y+3}" width="264" height="102" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M{x+12} {y+91}H{x+258}" stroke="{color}" stroke-opacity=".35"/>
+      <rect x="{x}" y="{y}" width="270" height="94" rx="13" fill="#0a071d" fill-opacity=".82" stroke="{color}" stroke-opacity=".82" stroke-width="1.25"/>
+      <rect x="{x+3}" y="{y+3}" width="264" height="88" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M{x+12} {y+80}H{x+258}" stroke="{color}" stroke-opacity=".35"/>
       <ellipse cx="{x+51}" cy="{y+54}" rx="42" ry="45" fill="{color}" opacity=".09" filter="url(#haze)"/>
       {trophy(x+51,y+51,color,index)}
       <text x="{x+102}" y="{y+24}" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">{esc(title)}</text>
@@ -135,25 +135,8 @@ def main():
       '<desc id="desc">A trophy-wall style live GitHub profile dashboard with a cosmic galaxy, planets, mountains and astronaut.</desc>',
       *defs,
       f'<image href="data:image/webp;base64,{bg_data}" x="0" y="0" width="1200" height="660" preserveAspectRatio="xMidYMid slice"/>',
-      '<rect width="1200" height="660" rx="22" fill="#07051a" fill-opacity=".30"/>',
-      '<ellipse cx="230" cy="150" rx="390" ry="260" fill="url(#nebula)"/>',
-      '<ellipse cx="1040" cy="175" rx="300" ry="240" fill="url(#nebula)"/>',
-      '<ellipse cx="640" cy="610" rx="520" ry="160" fill="url(#nebula)" opacity=".55"/>',
-      # galaxy spiral and luminous bands
-      '<g fill="none" stroke-linecap="round"><path d="M760 120 C860 10 1000 25 1090 95 C1170 160 1080 240 990 215 C930 198 940 125 1000 111" stroke="#d35bff" stroke-width="22" stroke-opacity=".16"/><path d="M735 125 C850 15 1000 5 1115 100 C1205 180 1085 270 975 230" stroke="#9c54ff" stroke-width="4" stroke-opacity=".45"/><path d="M770 155 C870 55 980 45 1065 115" stroke="#ffc4ff" stroke-width="2" stroke-opacity=".55"/></g>',
-      '<circle cx="70" cy="195" r="92" fill="#16295b" stroke="#9a9bff" stroke-width="2"/><path d="M-20 169Q65 115 158 159M-18 214Q66 168 160 211" stroke="#c7b6ff" stroke-width="5" stroke-opacity=".4" fill="none"/>',
-      '<circle cx="175" cy="276" r="24" fill="#55447c" stroke="#c5aaff" stroke-opacity=".6"/>',
-      # starfield deterministic
-      ]
-    random.seed(31)
-    for _ in range(115):
-        x=random.randint(15,1185); y=random.randint(10,640); r=random.choice([.6,.8,1,1.3,1.6])
-        parts.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" opacity="{random.uniform(.3,.9):.2f}"/>')
-    # mountain horizon and nebula glow
-    parts.extend([
-      '<path d="M0 585L75 520L130 554L210 485L285 555L365 505L445 580L520 536L600 588L690 540L760 590L850 535L940 588L1030 520L1110 565L1200 490V660H0Z" fill="#080b20" stroke="#7865c7" stroke-opacity=".7" stroke-width="2"/>',
-      '<path d="M0 614L90 574L170 610L280 556L390 623L500 580L620 631L740 578L850 625L970 572L1080 620L1200 566" fill="none" stroke="#a78cff" stroke-opacity=".45" stroke-width="3"/>',
-      # The photographic background supplies the astronaut.
+      '<rect width="1200" height="660" rx="22" fill="#07051a" fill-opacity=".10"/>',
+      parts.extend([
       '<rect x="22" y="16" width="1156" height="628" rx="22" fill="none" stroke="#b778ff" stroke-opacity=".65" stroke-width="1.5"/>',
       '<text x="600" y="39" text-anchor="middle" fill="#ead8ff" font-family="Arial" font-size="11" letter-spacing="6">G I T H U B</text>',
       '<text x="600" y="73" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="30" font-weight="800" letter-spacing="4">ACHIEVEMENTS DASHBOARD</text>',
@@ -171,18 +154,18 @@ def main():
     for i,item in enumerate(items):
         row,col=divmod(i,4)
         x=42+col*279
-        y=128+row*112
+        y=122+row*100
         parts.append(card(x,y,item[0],item[1],item[2],item[3],i))
     parts.extend([
-      '<rect x="95" y="472" width="1010" height="48" rx="11" fill="#08051b" fill-opacity=".84" stroke="#c28aff" stroke-opacity=".78"/>',
-      '<text x="118" y="491" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="2">ENGINEERING SIGNALS</text>',
-      '<text x="118" y="507" fill="#fff0ff" font-family="Arial" font-size="10">01  PYTHON + FASTAPI     02  AI · GEMINI TOOL CALLING     03  REACT · TYPESCRIPT     04  STREAMLIT · SQLITE</text>',
-      '<rect x="36" y="535" width="330" height="72" rx="12" fill="#08051b" fill-opacity=".91" stroke="#bd8cff" stroke-opacity=".8"/>',
-      '<text x="54" y="556" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="1.5">FEATURED BUILD / EDULOOP</text>',
-      '<text x="54" y="576" fill="#fff0ff" font-family="Georgia,serif" font-size="11">AI-powered student book exchange</text>',
-      '<text x="54" y="592" fill="#d6c7ec" font-family="Arial" font-size="9">PYTHON · STREAMLIT · GEMINI · SQLITE</text>',
-      '<text x="390" y="558" fill="#fff0ff" font-family="Georgia,serif" font-size="11">Live GitHub milestones · refreshed automatically every 24 hours.</text>',
-      '<text x="390" y="579" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Custom profile signals, not official GitHub awards or a measure of coding skill.</text>',
+      '<rect x="95" y="428" width="1010" height="44" rx="11" fill="#08051b" fill-opacity=".84" stroke="#c28aff" stroke-opacity=".78"/>',
+      '<text x="118" y="446" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="2">ENGINEERING SIGNALS</text>',
+      '<text x="118" y="461" fill="#fff0ff" font-family="Arial" font-size="10">01  PYTHON + FASTAPI     02  AI · GEMINI TOOL CALLING     03  REACT · TYPESCRIPT     04  STREAMLIT · SQLITE</text>',
+      '<rect x="36" y="490" width="330" height="72" rx="12" fill="#08051b" fill-opacity=".91" stroke="#bd8cff" stroke-opacity=".8"/>',
+      '<text x="54" y="511" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="1.5">FEATURED BUILD / EDULOOP</text>',
+      '<text x="54" y="531" fill="#fff0ff" font-family="Georgia,serif" font-size="11">AI-powered student book exchange</text>',
+      '<text x="54" y="547" fill="#d6c7ec" font-family="Arial" font-size="9">PYTHON · STREAMLIT · GEMINI · SQLITE</text>',
+      '<text x="390" y="513" fill="#fff0ff" font-family="Georgia,serif" font-size="11">Live GitHub milestones · refreshed automatically every 24 hours.</text>',
+      '<text x="390" y="534" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Custom profile signals, not official GitHub awards or a measure of coding skill.</text>',
       '<text x="36" y="630" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>',
       f'<text x="1164" y="630" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED {now:%Y-%m-%d %H:%M UTC}</text>',
       '</svg>'

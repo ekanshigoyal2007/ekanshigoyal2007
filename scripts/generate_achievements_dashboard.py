@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Render the live Interstellar trophy-wall dashboard from public GitHub data."""
+"""Rebuild the exact reference-style dashboard with live GitHub metric overlays."""
 from __future__ import annotations
-import base64
 import datetime as dt
 import html
 import json
 import os
-import random
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -14,165 +12,117 @@ from pathlib import Path
 USER = "ekanshigoyal2007"
 API = "https://api.github.com"
 OUT = Path("assets/interstellar-achievements.svg")
+REFERENCE = Path("assets/dashboard-reference.webp")
 TOKEN = os.getenv("GITHUB_TOKEN")
 
 def api(path):
-    headers = {"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","User-Agent":"interstellar-achievements-dashboard"}
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "interstellar-dashboard",
+    }
     if TOKEN:
         headers["Authorization"] = "Bearer " + TOKEN
     req = urllib.request.Request(API + path, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as res:
-        return json.loads(res.read().decode("utf-8"))
+    with urllib.request.urlopen(req, timeout=30) as response:
+        return json.loads(response.read().decode("utf-8"))
 
 def search_count(query, kind="issues"):
     try:
-        data = api("/search/" + kind + "?" + urllib.parse.urlencode({"q":query,"per_page":1}))
-        return int(data.get("total_count",0))
+        data = api("/search/" + kind + "?" + urllib.parse.urlencode({"q": query, "per_page": 1}))
+        return int(data.get("total_count", 0))
     except Exception as exc:
-        print("Search metric unavailable:", query, exc)
+        print("Metric unavailable:", query, exc)
         return None
 
-def public_repositories():
-    repos=[]
-    for page in range(1,11):
-        batch=api(f"/users/{USER}/repos?type=owner&sort=updated&per_page=100&page={page}")
-        repos.extend(batch)
-        if len(batch)<100: break
-    return [r for r in repos if not r.get("private",False)]
+def repositories():
+    result = []
+    for page in range(1, 11):
+        batch = api(f"/users/{USER}/repos?type=owner&sort=updated&per_page=100&page={page}")
+        result.extend(batch)
+        if len(batch) < 100:
+            break
+    return [repo for repo in result if not repo.get("private", False)]
 
-def public_org_count():
-    orgs=[]
-    for page in range(1,6):
-        batch=api(f"/users/{USER}/orgs?per_page=100&page={page}")
-        orgs.extend(batch)
-        if len(batch)<100: break
-    return len(orgs)
+def organizations():
+    result = []
+    for page in range(1, 6):
+        batch = api(f"/users/{USER}/orgs?per_page=100&page={page}")
+        result.extend(batch)
+        if len(batch) < 100:
+            break
+    return len(result)
 
-def esc(value):
+def safe(value):
     return html.escape(str(value), quote=True)
 
-def trophy(cx, cy, color, number):
-    # Ornate vector trophy: bowl, curled handles, stem, pedestal and glowing stars.
-    gid=f"cup{number}"
-    return f"""
-    <g transform="translate({cx} {cy})" filter="url(#{gid}glow)">
-      <path d="M-20 -28 C-24 -28 -29 -26 -30 -20 C-33 -5 -24 3 -13 4 M20 -28 C24 -28 29 -26 30 -20 C33 -5 24 3 13 4" fill="none" stroke="{color}" stroke-width="5" stroke-linecap="round"/>
-      <path d="M-21 -31 L21 -31 L17 -8 Q14 5 0 10 Q-14 5 -17 -8 Z" fill="url(#{gid}metal)" stroke="{color}" stroke-width="2"/>
-      <path d="M-14 -26 L-10 -9 Q-7 -1 0 1" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2"/>
-      <path d="M-5 10 L-5 21 L5 21 L5 10" fill="{color}" stroke="#fff" stroke-opacity=".45"/>
-      <path d="M-14 21 L14 21 L18 29 L-18 29 Z" fill="url(#{gid}metal)" stroke="{color}" stroke-width="2"/>
-      <path d="M-11 29 L11 29 L14 34 L-14 34 Z" fill="{color}" stroke="#fff" stroke-opacity=".55"/>
-      <path d="M0 -24 L2 -17 L9 -17 L4 -12 L6 -5 L0 -9 L-6 -5 L-4 -12 L-9 -17 L-2 -17 Z" fill="#fff8d7" opacity=".92"/>
-      <path d="M-34 -34 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2z M31 -10 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="{color}"/>
-    </g>"""
-
-def card(x,y,title,value,note,color,index):
-    return f"""
-    <g>
-      <rect x="{x}" y="{y}" width="270" height="94" rx="13" fill="#0a071d" fill-opacity=".82" stroke="{color}" stroke-opacity=".82" stroke-width="1.25"/>
-      <rect x="{x+3}" y="{y+3}" width="264" height="88" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-      <path d="M{x+12} {y+80}H{x+258}" stroke="{color}" stroke-opacity=".35"/>
-      <ellipse cx="{x+51}" cy="{y+54}" rx="34" ry="36" fill="{color}" opacity=".09" filter="url(#haze)"/>
-      {trophy(x+51,y+54,color,index)}
-      <text x="{x+102}" y="{y+24}" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff7ff">{esc(title)}</text>
-      <text x="{x+102}" y="{y+51}" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#ffffff">{esc(value)}</text>
-      <text x="{x+102}" y="{y+72}" font-family="Georgia,serif" font-size="9.5" fill="#e0d2f4">{esc(note)}</text>
-    </g>"""
+def metric(x, baseline, value, width, size=9):
+    """Opaque patch over the reference's old number, then print the live value."""
+    value = "—" if value is None else value
+    return (
+        f'<rect x="{x-2}" y="{baseline-10}" width="{width}" height="13" '
+        'rx="2" fill="#0b071b" fill-opacity=".98"/>'
+        f'<text x="{x}" y="{baseline}" fill="#fff" font-family="Georgia,serif" '
+        f'font-size="{size}" font-weight="bold">{safe(value)}</text>'
+    )
 
 def main():
-    profile=api("/users/"+USER)
-    repos=public_repositories()
-    languages=set()
-    stars=sum(int(r.get("stargazers_count",0)) for r in repos)
+    profile = api("/users/" + USER)
+    repos = repositories()
+    stars = sum(int(repo.get("stargazers_count", 0)) for repo in repos)
+    languages = set()
     for repo in repos:
-        try: languages.update(api("/repos/"+repo["full_name"]+"/languages").keys())
-        except Exception: pass
+        try:
+            languages.update(api("/repos/" + repo["full_name"] + "/languages").keys())
+        except Exception as exc:
+            print("Language data unavailable for", repo.get("name"), exc)
 
-    joined=dt.datetime.fromisoformat(profile["created_at"].replace("Z","+00:00"))
-    now=dt.datetime.now(dt.timezone.utc)
-    bg_data=base64.b64encode(Path("assets/interstellar-background.webp").read_bytes()).decode("ascii")
-    age_days=max(0,(now-joined).days)
-    age_years=age_days//365
-    age_label=f"{age_days} days" if age_days<365 else f"{age_years} years"
-    commits=search_count(f"author:{USER}","commits")
-    prs=search_count(f"author:{USER} type:pr")
-    issues=search_count(f"author:{USER} type:issue")
-    orgs=public_org_count()
-    score=min(len(repos),20)*2+min(stars,50)+min(prs or 0,25)*2+min(issues or 0,25)+min(len(languages),10)*3
-    rank="Stellar Explorer" if score<50 else ("Nebula Explorer" if score<100 else "Galactic Pioneer")
+    joined = dt.datetime.fromisoformat(profile["created_at"].replace("Z", "+00:00"))
+    now = dt.datetime.now(dt.timezone.utc)
+    age_days = max(0, (now - joined).days)
+    age = f"{age_days} days" if age_days < 365 else f"{age_days // 365} years"
+    commits = search_count(f"author:{USER}", "commits")
+    prs = search_count(f"author:{USER} type:pr")
+    issues = search_count(f"author:{USER} type:issue")
+    orgs = organizations()
 
-    # Every number is live data; labels describe the metric rather than claiming official badges.
-    items=[
-      ("Stellar Builder",rank,f"Custom activity index · {score} pts","#ffbf70"),
-      ("MultiLanguage",f"{len(languages)} languages","Detected in public repository code","#c7a4ff"),
-      ("LongTimeUser",age_label,f"Member since {joined:%b %Y}","#86cfff"),
-      ("NewUser",f"Joined {joined:%Y}","Your GitHub journey began","#d6a0ff"),
-      ("Commits",f"{commits:,}" if commits is not None else "Unavailable","Public commits indexed by GitHub","#ffad70"),
-      ("PullRequest",f"{prs:,}" if prs is not None else "Unavailable","Public pull requests opened","#8ddfff"),
-      ("Issues",f"{issues:,}" if issues is not None else "Unavailable","Public issues opened","#8dcaff"),
-      ("Repositories",str(len(repos)),"Public repositories you own","#c6a1ff"),
-      ("Stars",str(stars),"Stars across owned public repositories","#ffd37c"),
-      ("Followers",str(profile.get("followers",0)),"People following your profile","#d2b1ff"),
-      ("Account Era","Modern era" if joined.year>=2010 else "Legacy era",f"Created {joined:%Y-%m-%d} · not a GitHub badge","#d5b4ff"),
-      ("Organizations",str(orgs),"Public GitHub organizations","#c6a9ff"),
+    if not REFERENCE.exists():
+        raise FileNotFoundError(f"Missing exact dashboard reference artwork: {REFERENCE}")
+    import base64
+    artwork = base64.b64encode(REFERENCE.read_bytes()).decode("ascii")
+
+    # Coordinates are in the original 632 x 342 reference image's viewBox.
+    overlays = [
+        metric(228, 84, f"{len(languages)} languages", 62, 8),
+        metric(376, 84, age, 55, 8),
+        metric(523, 84, f"Joined {joined:%Y}", 67, 8),
+        metric(84, 140, f"{commits:,}" if commits is not None else None, 38, 10),
+        metric(228, 140, f"{prs:,}" if prs is not None else None, 24, 10),
+        metric(376, 140, f"{issues:,}" if issues is not None else None, 24, 10),
+        metric(523, 140, f"{len(repos)}", 22, 10),
+        metric(84, 196, f"{stars}", 20, 10),
+        metric(228, 196, f"{profile.get('followers', 0)}", 30, 10),
+        metric(523, 196, f"{orgs}", 20, 10),
+        # Keep the small mission summary in sync with the larger cards.
+        '<rect x="545" y="19" width="61" height="17" rx="2" fill="#09051b" fill-opacity=".98"/>',
+        f'<text x="548" y="26" fill="#fff" font-family="Georgia,serif" font-size="5.7">{len(repos)} REPOS · {stars} STARS</text>',
+        f'<text x="548" y="33" fill="#fff" font-family="Georgia,serif" font-size="5.7">{profile.get("followers", 0)} FOLLOWERS</text>',
+        # Replace the timestamp only; the original framing and decorative artwork remain untouched.
+        '<rect x="542" y="314" width="66" height="10" rx="2" fill="#09051b" fill-opacity=".96"/>',
+        f'<text x="606" y="321" text-anchor="end" fill="#e9d8ff" font-family="Arial" font-size="5.4">SYNCED {now:%Y-%m-%d %H:%M UTC}</text>',
     ]
-    palette=["#ffb65f","#d4a7ff","#83d8ff","#db9cff","#ff9c55","#79d9ff","#6cbcff","#c29aff","#ffcb70","#d1a4ff","#c99aff","#c7a8ff"]
-    defs=['<defs>',
-      '<linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080516"/><stop offset=".5" stop-color="#1a0736"/><stop offset="1" stop-color="#05091d"/></linearGradient>',
-      '<radialGradient id="nebula"><stop stop-color="#e04bff" stop-opacity=".7"/><stop offset=".35" stop-color="#7525d8" stop-opacity=".38"/><stop offset="1" stop-color="#33105c" stop-opacity="0"/></radialGradient>',
-      '<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4b7"/><stop offset=".35" stop-color="#ffc45e"/><stop offset=".7" stop-color="#c66a23"/><stop offset="1" stop-color="#fff0ad"/></linearGradient>',
-      '<linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".45" stop-color="#a7c8ff"/><stop offset="1" stop-color="#536bca"/></linearGradient>',
-      '<linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ff"/><stop offset=".4" stop-color="#c47aff"/><stop offset="1" stop-color="#5425a9"/></linearGradient>',
-      '<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efffff"/><stop offset=".45" stop-color="#6edaff"/><stop offset="1" stop-color="#3548ad"/></linearGradient>',
-      '<filter id="haze"><feGaussianBlur stdDeviation="8"/></filter>']
-    for i,color in enumerate(palette):
-        metal="gold" if i in (0,4,8) else ("blue" if i in (5,6) else ("silver" if i==2 else "violet"))
-        defs.append(f'<linearGradient id="cup{i}metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="{color}"/><stop offset=".65" stop-color="{metal}"/><stop offset="1" stop-color="{color}"/></linearGradient><filter id="cup{i}glow"><feGaussianBlur in="SourceGraphic" stdDeviation="2.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>')
-    defs.append('</defs>')
 
-    parts=['<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">',
-      '<title id="title">Interstellar Achievements Dashboard</title>',
-      '<desc id="desc">A trophy-wall style live GitHub profile dashboard with a cosmic galaxy, planets, mountains and astronaut.</desc>',
-      *defs,
-      f'<image href="data:image/webp;base64,{bg_data}" x="0" y="0" width="1200" height="660" preserveAspectRatio="xMidYMid slice"/>',
-      '<rect width="1200" height="660" rx="22" fill="#07051a" fill-opacity=".10"/>']
-    parts.extend([
-      '<rect x="22" y="16" width="1156" height="628" rx="22" fill="none" stroke="#b778ff" stroke-opacity=".65" stroke-width="1.5"/>',
-      '<text x="600" y="39" text-anchor="middle" fill="#ead8ff" font-family="Arial" font-size="11" letter-spacing="6">G I T H U B</text>',
-      '<text x="600" y="73" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="30" font-weight="800" letter-spacing="4">ACHIEVEMENTS DASHBOARD</text>',
-      '<text x="600" y="96" text-anchor="middle" fill="#e2caff" font-family="Arial" font-size="13" letter-spacing="4">✧  e k a n s h i g o y a l 2 0 0 7  ✧</text>',
-      '<path d="M100 108H1100" stroke="#d39bff" stroke-opacity=".65"/>',
-      '<rect x="35" y="25" width="145" height="66" rx="8" fill="#08051b" fill-opacity=".78" stroke="#b986ff" stroke-opacity=".7"/>',
-      '<text x="48" y="43" fill="#e8d8ff" font-family="Arial" font-size="8" letter-spacing="1">MISSION / GITHUB</text>',
-      '<text x="48" y="58" fill="#ffffff" font-family="Arial" font-size="8">PROFILE  @ekanshigoyal2007</text>',
-      '<text x="48" y="73" fill="#d6c7ec" font-family="Arial" font-size="8">THEME  /  INTERSTELLAR</text>',
-      '<rect x="1018" y="25" width="147" height="66" rx="8" fill="#08051b" fill-opacity=".78" stroke="#b986ff" stroke-opacity=".7"/>',
-      '<text x="1030" y="43" fill="#e8d8ff" font-family="Arial" font-size="8" letter-spacing="1">PUBLIC REPOSITORIES</text>',
-      f'<text x="1030" y="59" fill="#ffffff" font-family="Arial" font-size="9">{len(repos)} REPOS · {stars} STARS</text>',
-      f'<text x="1030" y="74" fill="#d6c7ec" font-family="Arial" font-size="8">{profile.get("followers",0)} FOLLOWERS</text>'
-    ])
-    for i,item in enumerate(items):
-        row,col=divmod(i,4)
-        x=35+col*279
-        y=122+row*112
-        parts.append(card(x,y,item[0],item[1],item[2],item[3],i))
-    parts.extend([
-      '<rect x="95" y="428" width="1010" height="44" rx="11" fill="#08051b" fill-opacity=".84" stroke="#c28aff" stroke-opacity=".78"/>',
-      '<text x="118" y="446" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="2">ENGINEERING SIGNALS</text>',
-      '<text x="118" y="461" fill="#fff0ff" font-family="Arial" font-size="10">01  PYTHON + FASTAPI     02  AI · GEMINI TOOL CALLING     03  REACT · TYPESCRIPT     04  STREAMLIT · SQLITE</text>',
-      '<rect x="36" y="490" width="330" height="72" rx="12" fill="#08051b" fill-opacity=".91" stroke="#bd8cff" stroke-opacity=".8"/>',
-      '<text x="54" y="511" fill="#e7caff" font-family="Arial" font-size="10" font-weight="bold" letter-spacing="1.5">FEATURED BUILD / EDULOOP</text>',
-      '<text x="54" y="531" fill="#fff0ff" font-family="Georgia,serif" font-size="11">AI-powered student book exchange</text>',
-      '<text x="54" y="547" fill="#d6c7ec" font-family="Arial" font-size="9">PYTHON · STREAMLIT · GEMINI · SQLITE</text>',
-      '<text x="390" y="513" fill="#fff0ff" font-family="Georgia,serif" font-size="11">Live GitHub milestones · refreshed automatically every 24 hours.</text>',
-      '<text x="390" y="534" fill="#d6c7ec" font-family="Georgia,serif" font-size="10">Custom profile signals, not official GitHub awards or a measure of coding skill.</text>',
-      '<text x="36" y="625" fill="#d8c4f1" font-family="Arial" font-size="9" letter-spacing="1.3">COSMIC PROFILE · LIVE GITHUB DATA · CUSTOM TROPHY WALL</text>',
-      f'<text x="1164" y="630" text-anchor="end" fill="#d8c4f1" font-family="Arial" font-size="9">SYNCED {now:%Y-%m-%d %H:%M UTC}</text>',
-      '</svg>'
-    ])
-    OUT.parent.mkdir(parents=True,exist_ok=True)
-    OUT.write_text("\n".join(parts),encoding="utf-8")
-    print(f"Wrote {OUT}; repos={len(repos)}, stars={stars}, followers={profile.get('followers',0)}, languages={len(languages)}")
+    svg = [
+        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="650" viewBox="0 0 632 342" role="img" aria-labelledby="title desc">',
+        '<title id="title">Interstellar Achievements Dashboard</title>',
+        '<desc id="desc">The restored reference dashboard artwork with automatically refreshed live GitHub statistics.</desc>',
+        f'<image x="0" y="0" width="632" height="342" xlink:href="data:image/webp;base64,{artwork}"/>',
+        *overlays,
+        '</svg>',
+    ]
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text("\n".join(svg), encoding="utf-8")
+    print(f"Rendered reference dashboard: {len(repos)} repos, {stars} stars, {profile.get('followers', 0)} followers, {len(languages)} languages.")
 
-if __name__=="__main__":
+if __name__ == "__main__":
     main()
